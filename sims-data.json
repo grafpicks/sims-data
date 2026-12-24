@@ -1,5 +1,5 @@
 {
- "updatedAt": "Thu Dec 24, 2026, 2:53 PM CT",
+ "updatedAt": "Thu Dec 24, 2026, 3:50 PM CT",
  "games": [
   {
    "id": "nfl-hou-phi",
@@ -9,11 +9,11 @@
    "home": "PHI",
    "hn": "Eagles",
    "when": "Thu Dec 24 \u00b7 7:15 PM CT \u00b7 Week 16",
-   "spread": 7,
+   "spread": 6.5,
    "total": 35.5,
    "ml": [
-    -338,
-    272
+    -296,
+    241
    ]
   },
   {
@@ -24,11 +24,11 @@
    "home": "CHI",
    "hn": "Bears",
    "when": "Fri Dec 25 \u00b7 12:00 PM CT \u00b7 Week 16",
-   "spread": -3.5,
-   "total": 48,
+   "spread": -3,
+   "total": 47.5,
    "ml": [
-    155,
-    -177
+    143,
+    -170
    ]
   },
   {
@@ -42,8 +42,8 @@
    "spread": 3,
    "total": 52.5,
    "ml": [
-    -175,
-    150
+    -179,
+    151
    ]
   },
   {
@@ -55,10 +55,10 @@
    "hn": "Seahawks",
    "when": "Fri Dec 25 \u00b7 7:15 PM CT \u00b7 Week 16",
    "spread": -3.5,
-   "total": 40.5,
+   "total": 38.5,
    "ml": [
-    165,
-    -190
+    175,
+    -210
    ]
   },
   {
@@ -72,8 +72,8 @@
    "spread": 7.5,
    "total": 53.5,
    "ml": [
-    -371,
-    296
+    -398,
+    315
    ]
   },
   {
@@ -102,8 +102,8 @@
    "spread": 3,
    "total": 42.5,
    "ml": [
-    -153,
-    130
+    -152,
+    129
    ]
   },
   {
@@ -117,8 +117,8 @@
    "spread": 3,
    "total": 42.5,
    "ml": [
-    -156,
-    132
+    -150,
+    127
    ]
   },
   {
@@ -130,10 +130,10 @@
    "hn": "Ravens",
    "when": "Sun Dec 27 \u00b7 Week 16",
    "spread": -3,
-   "total": 41,
+   "total": 41.5,
    "ml": [
-    131,
-    -155
+    135,
+    -160
    ]
   },
   {
@@ -145,10 +145,10 @@
    "hn": "Dolphins",
    "when": "Sun Dec 27 \u00b7 12:00 PM CT \u00b7 Week 16",
    "spread": 4.5,
-   "total": 41.5,
+   "total": 42.5,
    "ml": [
-    -211,
-    176
+    -209,
+    175
    ]
   },
   {
@@ -159,11 +159,11 @@
    "home": "NYJ",
    "hn": "Jets",
    "when": "Sun Dec 27 \u00b7 Week 16",
-   "spread": -2.5,
-   "total": 40.5,
+   "spread": -3,
+   "total": 41.5,
    "ml": [
-    122,
-    -142
+    127,
+    -150
    ]
   },
   {
@@ -177,8 +177,8 @@
    "spread": -6.5,
    "total": 44.5,
    "ml": [
-    227,
-    -276
+    237,
+    -291
    ]
   },
   {
@@ -192,8 +192,8 @@
    "spread": -3,
    "total": 51.5,
    "ml": [
-    132,
-    -157
+    130,
+    -154
    ]
   },
   {
@@ -205,10 +205,10 @@
    "hn": "Chiefs",
    "when": "Sun Dec 27 \u00b7 Week 16",
    "spread": 3,
-   "total": 46.5,
+   "total": 47.5,
    "ml": [
-    -175,
-    153
+    -177,
+    148
    ]
   },
   {
@@ -219,11 +219,11 @@
    "home": "DAL",
    "hn": "Cowboys",
    "when": "Sun Dec 27 \u00b7 7:20 PM CT \u00b7 Week 16",
-   "spread": 4,
-   "total": 55,
+   "spread": 3.5,
+   "total": 54.5,
    "ml": [
-    -210,
-    180
+    -204,
+    171
    ]
   },
   {
@@ -235,10 +235,10 @@
    "hn": "Lions",
    "when": "Mon Dec 28 \u00b7 7:15 PM CT \u00b7 Week 16",
    "spread": -6,
-   "total": 50,
+   "total": 50.5,
    "ml": [
-    215,
-    -261
+    224,
+    -273
    ]
   },
   {
@@ -252,8 +252,8 @@
    "spread": 1.5,
    "total": 45.5,
    "ml": [
-    -118,
-    -102
+    -117,
+    106
    ]
   },
   {
@@ -264,11 +264,11 @@
    "home": "UNLV",
    "hn": "Rebels",
    "when": "Thu Dec 24 \u00b7 6:00 PM CT \u00b7 Hawaii Bowl",
-   "spread": -3,
+   "spread": -3.0,
    "total": 50.5,
    "ml": [
-    125,
-    -148
+    140,
+    -165
    ]
   },
   {
@@ -280,7 +280,7 @@
    "hn": "Wildcats",
    "when": "Sat Dec 26 \u00b7 11:00 AM CT \u00b7 Pinstripe Bowl",
    "spread": -2.5,
-   "total": 43.5,
+   "total": 42.5,
    "ml": [
     120,
     -142
@@ -339,11 +339,11 @@
    "home": "UCF",
    "hn": "Knights",
    "when": "Sat Dec 26 \u00b7 6:30 PM CT \u00b7 Cactus Bowl",
-   "spread": -3,
+   "spread": -3.5,
    "total": 41.5,
    "ml": [
-    136,
-    -162
+    140,
+    -160
    ]
   }
  ],
@@ -1196,29 +1196,6 @@
     }
    ],
    [
-    "Zach Charbonnet",
-    1,
-    "RB",
-    0.08,
-    0.66,
-    0.32,
-    0.72,
-    {
-     "rush": [
-      74.5,
-      71.3
-     ],
-     "rec": [
-      null,
-      14
-     ]
-    },
-    {
-     "inj": "Q",
-     "injNote": "Concussion, missed Wed practice"
-    }
-   ],
-   [
     "Jaxon Smith-Njigba",
     1,
     "WR",
@@ -1294,10 +1271,6 @@
       null,
       12
      ]
-    },
-    {
-     "inj": "Q",
-     "injNote": "Questionable per ESPN injury report roundup"
     }
    ],
    [
@@ -1317,6 +1290,10 @@
       26.5,
       24
      ]
+    },
+    {
+     "inj": "Q",
+     "injNote": "Expected questionable - ankle (RotoBaller Dec 24)"
     }
    ],
    [
@@ -1626,29 +1603,6 @@
     }
    ],
    [
-    "Treylon Burks",
-    0,
-    "WR",
-    0.13,
-    0,
-    0.1,
-    0.74,
-    {
-     "rec": [
-      null,
-      30
-     ],
-     "receptions": [
-      null,
-      1.7
-     ]
-    },
-    {
-     "inj": "Q",
-     "injNote": "Doubtful (wiseguy)"
-    }
-   ],
-   [
     "Kirk Cousins",
     1,
     "QB",
@@ -1818,7 +1772,7 @@
     },
     {
      "inj": "Q",
-     "injNote": "Doubtful - ankle/personal, DNP Wed"
+     "injNote": "Doubtful - ankle/personal, DNP Wed+Thu, not expected to play (Buccaneers.com/SIC Dec 24)"
     }
    ],
    [
@@ -1917,7 +1871,7 @@
     }
    ],
    [
-    "Andy Dalton",
+    "Daniel Jones",
     1,
     "QB",
     0,
@@ -1955,7 +1909,7 @@
     },
     {
      "inj": "Q",
-     "injNote": "Knee, missed Wed practice"
+     "injNote": "Knee, DNP Wed+Thu, trending out - high risk (Falcons Wire/NBC Dec 24)"
     }
    ],
    [
@@ -1978,7 +1932,7 @@
     },
     {
      "inj": "Q",
-     "injNote": "Concussion, questionable per depth roundup"
+     "injNote": "Concussion protocol - LP Wed+Thu, still in protocol (Dec 24)"
     }
    ],
    [
@@ -2522,7 +2476,7 @@
     },
     {
      "inj": "OUT",
-     "injNote": "Out (wiseguy)"
+     "injNote": "Out - Commissioner Exempt List (ESPN Dec 24)"
     }
    ],
    [
@@ -2718,7 +2672,7 @@
     },
     {
      "inj": "Q",
-     "injNote": "Back, questionable"
+     "injNote": "Back, DNP Wed+Thu, trending to 3rd straight absence (RotoBaller Dec 24)"
     }
    ],
    [
@@ -2779,7 +2733,7 @@
     },
     {
      "inj": "Q",
-     "injNote": "Ankle, limited Wed"
+     "injNote": "Ankle, LP Wed+Thu, hopeful to return per Hafley (NBC Dec 24)"
     }
    ],
    [
@@ -2802,7 +2756,7 @@
     },
     {
      "inj": "Q",
-     "injNote": "Shoulder, limited Wed"
+     "injNote": "Shoulder, LP Thu, hopeful per Hafley (NBC Dec 24)"
     }
    ],
    [
@@ -3812,7 +3766,7 @@
   ],
   "nfl-jax-dal": [
    [
-    "Quinn Ewers",
+    "Trevor Lawrence",
     0,
     "QB",
     0,
@@ -3980,29 +3934,6 @@
       5.5,
       5.3
      ]
-    }
-   ],
-   [
-    "Jake Ferguson",
-    1,
-    "TE",
-    0.16,
-    0,
-    0.2,
-    0.82,
-    {
-     "rec": [
-      null,
-      20
-     ],
-     "receptions": [
-      null,
-      4
-     ]
-    },
-    {
-     "inj": "Q",
-     "injNote": "Knee (MCL) - reports conflict, doubtful at best"
     }
    ]
   ],
@@ -4648,14 +4579,14 @@
    ]
   ]
  },
- "sharpSrc": "Lines refreshed Thu Dec 24, 2026 morning CT: NFL Week 16 via VegasOdds/BetOnline cross-checked with betwatch.io consensus (Dec 24) and DraftKings lines on the splits boards; CFB bowls via DraftKings (Dec 24). DraftKings spread bet % published for all 16 NFL games - 80%+ of bets flags: NE 95% of bets at NYJ, CLE 90% at BAL (Circa money 94% the other way on BAL - reverse setup), DET 86%, CIN 85% (91% of money), SF 84%, CAR 81-82%. TB at ATL is the sharp-money outlier the other way: TB 34% of bets but 83% of money. NBA: NO games Thu Dec 24 (league Christmas Eve rest day, verified) - the 5-game Christmas slate is Dec 25. NHL: no games Dec 24 (Christmas break Dec 23-25, resumes Dec 26). CBB: no AP Top 25 games Dec 24 (verified). Bowl bet/money splits not published.",
+ "sharpSrc": "Lines refreshed Thu Dec 24, 2026 AFTERNOON CT (VegasInsider consensus, cross-checked DraftKings splits boards via EducatedBets/WiseguyTeam Dec 24 4:46 PM ET; bowls via DraftKings/AP/TheSpread Dec 24). Moves vs morning: HOU -7 -> -6.5 tonight (total still 35.5); LAR@SEA total 40.5 -> 38.5; GB@CHI -3.5 -> -3, total 48 -> 47.5; NE@NYJ -2.5 -> -3, total 40.5 -> 41.5; JAX@DAL +4 -> +3.5; UVA-Northwestern bowl total 43.5 -> 42.5; Minnesota-UCF bowl UCF -3 -> -3.5 at most books; Hawaii Bowl ML drifted to UNLV -165. DraftKings spread bets 80%+ flags: NE 94% of bets (99% of money) at NYJ, CLE 89% at BAL, CIN 85% (91% of money) at IND, DET 82%, SF 80%; Hawaii Bowl UNLV 86% of bets but only 53% of handle. Money-only: TB 80% of money on 40% of bets at ATL. Tonight at PHI, Circa money is 97% on PHI +6.5 against the DraftKings flow. Availability changes since morning: Charbonnet OUT (removed), Burks OUT (removed), Ferguson to IR (removed), Burrow CLEARED (flag removed), Lawrence CLEARED to start (pool QB1 fixed), Daniel Jones CONFIRMED Atlanta starter (pool QB1 fixed), Chase Brown newly Q. NBA: NO games Thu Dec 24 (Christmas Eve rest day, re-verified afternoon) - Christmas slate is Dec 25 and is not on this board. NHL: no games Dec 24 (break Dec 23-25, resumes Dec 26). CBB: no AP Top 25 games Dec 24 (re-verified afternoon).",
  "sharp": {
   "nfl-hou-phi": {
-   "ls": 7,
+   "ls": 6.5,
    "lt": 35.5,
    "sp": [
-    48,
-    52
+    63,
+    37
    ],
    "tot": [
     null,
@@ -4668,14 +4599,14 @@
    "circa": null,
    "openSp": 6.5,
    "openTot": 42.5,
-   "note": "Total crashed: opened 42.5, board 36.5, now 35.5 at DraftKings/betwatch consensus (BetOnline 36). Spread steady HOU -7 (opened -6.5, peaked -8.5 on Milton news). DK ML -338/+272 (betwatch Dec 24 7:56 AM ET); BetOnline -350/+280. FINAL report (Wed Dec 23): HOU OUT: OG Ed Ingram (ankle), TE Marlin Klein (concussion), LB Henry To'oTo'o, DT Tommy Togiai; WR Tank Dell (abdomen) QUESTIONABLE. PHI OUT: RB Saquon Barkley (neck/IR per splits board), QB Joe Milton III (ankle, IR), WR Darius Cooper (knee), RB Will Shipley, CB Riq Woolen, DT Byron Young; DT Jalen Carter, DB Jonathan Jones, CB Kelee Ringo QUESTIONABLE. PHI QB is Tanner McKee with Milton out. Splits (DraftKings, Dec 24 morning): educatedbets DK Dec 24 5:15 AM ET spread bets/money; wiseguy DK spread money HOU 56%. Circa spread money: PHI 99% / HOU 1% - extreme reverse split vs DK. Darius Cooper (OUT) removed from the Eagles pool."
+   "note": "Spread HOU -7 -> -6.5 (consensus), ML softened HOU -338 -> ~-296/-301; total unchanged 35.5 Afternoon splits (DraftKings, Dec 24): 63% of bets / 76% of money on HOU. TONIGHT 7:15 PM CT: inactives NOT yet released at the afternoon check (due 5:45 PM CT). Final report: HOU OUT Ingram, To'oTo'o, Togiai, Klein; Tank Dell (abdomen) Q, game-time decision (not in the sim pool). PHI: Saquon Barkley on IR (season over), Tanner McKee starts at QB, Goedert and DeVonta Smith cleared with no designation; Jalen Carter Q (DNP all week). Circa sharp money 97% on PHI +6.5, opposite the DraftKings money - reverse setup."
   },
   "nfl-gb-chi": {
-   "ls": -3.5,
-   "lt": 48,
+   "ls": -3,
+   "lt": 47.5,
    "sp": [
-    38,
-    62
+    39,
+    61
    ],
    "tot": [
     null,
@@ -4688,7 +4619,7 @@
    "circa": null,
    "openSp": -4.5,
    "openTot": null,
-   "note": "Spread steady CHI -3.5 (opened -4.5). Total 48.5 -> 48. ML essentially unchanged. Bears secondary banged up (per CBS/lifeeds midweek). No QB news for Love/Williams in sources checked; final statuses not yet published (Fri game). Splits (DraftKings, Dec 24 morning): educatedbets DK Dec 24; Covers Wed: CHI 63% bets / 63% handle DK. Circa spread money CHI 90%. DK total money: Over 74%."
+   "note": "Spread CHI -3.5 -> -3, total 48 -> 47.5 (VI) [other books 48.5], ML CHI -177 -> -170 Afternoon splits (DraftKings, Dec 24): 39% of bets / 48% of money on GB."
   },
   "nfl-buf-den": {
    "ls": 3,
@@ -4708,14 +4639,14 @@
    "circa": null,
    "openSp": 3.5,
    "openTot": 47.5,
-   "note": "No spread/total move vs board. Total up 5 from open 47.5 earlier in week. DK ML -177/+149. BUF: DL Greg Gaines (ankle), DL Landon Jackson (concussion), TE Keleki Latu (thumb) missed Wed practice. DEN: DT room illness - D.J. Jones, Tyler Onyedim, Malcolm Roach missed Wed (illness). Splits (DraftKings, Dec 24 morning): educatedbets DK Dec 24; Covers: BUF >70% tickets and handle DK (71% bets / 72% handle). DK spread money BUF 77%, ML money BUF 87% (wiseguy)."
+   "note": "No material move - spread/total unchanged, ML tick BUF -175 -> -179 Afternoon splits (DraftKings, Dec 24): 69% of bets / 75% of money on BUF."
   },
   "nfl-lar-sea": {
    "ls": -3.5,
-   "lt": 40.5,
+   "lt": 38.5,
    "sp": [
-    58,
-    42
+    51,
+    49
    ],
    "tot": [
     null,
@@ -4728,7 +4659,7 @@
    "circa": null,
    "openSp": -5.5,
    "openTot": null,
-   "note": "No move vs board. Spread down from open SEA -5.5 earlier in week. DK ML LAR +174 / SEA -208. LAR: WR Davante Adams RULED OUT (limited Tue/Wed, will not return this week). SEA: RB Zach Charbonnet (concussion) and CB Josh Jobe (knee) missed Wed practice. Splits (DraftKings, Dec 24 morning): educatedbets DK Dec 24. Covers: LAR bulk of spread bets/handle as road dog DK. Circa spread money LAR 86%, Circa ML money LAR 97% vs DK ML tickets SEA 71%."
+   "note": "Spread unchanged -3.5; TOTAL DOWN 40.5 -> 38.5 (VI, -2 pts); ML SEA -190 -> -210 Afternoon splits (DraftKings, Dec 24): 51% of bets / 48% of money on LAR. Zach Charbonnet (SEA): DOWNGRADE Q->OUT - OUT - ruled out Fri vs Rams [NBC Sports / RotoWire Dec 24 13:03 PT, Bob Condotta Seattle Times via RotoWire; Brady Henderson ESPN Dec 24 3:57 PM ET; Seahawks Wire Dec 24] Zach Charbonnet (OUT, concussion) removed from the Seahawks pool."
   },
   "nfl-cin-ind": {
    "ls": 7.5,
@@ -4748,7 +4679,7 @@
    "circa": null,
    "openSp": null,
    "openTot": null,
-   "note": "DK/betwatch moved CIN to -7.5 (board -7; BetOnline still -7). Total steady 53.5. DK ML -371/+296 vs board -340/+275. CIN QB Joe Burrow QUESTIONABLE (per wiseguy splits board + depth-chart roundup: one of five QBs on ESPN injury report). Anthony Richardson is IND QB on board pool. Splits (DraftKings, Dec 24 morning): educatedbets DK Dec 24: CIN 85% bets / 91% money. Covers Wed DK: CIN 85% bets / 79% handle; DK total: Over 53.5 >90% of handle, 54% of tickets. Circa spread money CIN 70%."
+   "note": "Spread/total unchanged; ML widened CIN -371 -> -398 / IND +296 -> +315 Afternoon splits (DraftKings, Dec 24): 85% of bets / 91% of money on CIN. Joe Burrow (CIN): UPGRADE Q->CLEARED - CLEARED - no injury designation, will start Sat [RotoWire 'Cleared to play Saturday' Dec 24; Bengals.com final report Thu Dec 24 (LP Tue-Thu, no designation); Kelsey Conway / Zac Taylor Dec 24 via Cincinnati Enquirer & RotoBaller 1:00 PM ET] Chase Brown (CIN): NEW FLAG - Expected questionable (ankle) [RotoBaller Dec 24] Joe Burrow cleared with no designation - injury flag removed. Chase Brown newly flagged Q (ankle, expected)."
   },
   "nfl-wsh-min": {
    "ls": -7,
@@ -4768,14 +4699,14 @@
    "circa": null,
    "openSp": null,
    "openTot": null,
-   "note": "No spread/total move vs board. DK ML +266/-329 vs board +255/-315. WSH WR Treylon Burks DOUBTFUL (wiseguy). MIN QB Kirk Cousins per board pool; no new QB news in sources checked. Splits (DraftKings, Dec 24 morning): educatedbets/Covers DK: MIN 72% bets / 91% handle. DK ML tickets MIN 95% (wiseguy). Circa spread money MIN 99%, but Circa ML money WSH 64%."
+   "note": "No move Afternoon splits (DraftKings, Dec 24): 28% of bets / 12% of money on WSH. Treylon Burks (WSH): DOWNGRADE ->OUT - OUT - ruled out Sat vs Vikings [Commanders.com 'Burks, Omenihu, Martin ruled out vs Vikings' Dec 24 (DNP Tue-Thu, OUT); Dan Quinn via Tashan Reed Washington Post / RotoBaller Dec 24 12:46 PM ET] Stefon Diggs (WSH): Reassuring, no downgrade - Good to go per RotoBaller headline Dec 24 (despite knee/foot LP) [RotoBaller Dec 24] Treylon Burks (OUT) removed from the Washington pool."
   },
   "nfl-tb-atl": {
    "ls": 3,
    "lt": 42.5,
    "sp": [
-    34,
-    66
+    40,
+    60
    ],
    "tot": [
     null,
@@ -4788,14 +4719,14 @@
    "circa": null,
    "openSp": null,
    "openTot": null,
-   "note": "No move vs board (opened TB -3.5). DK ML -153/+129 matches board. ATL QB: depth chart lists Daniel Jones / Andy Dalton (scoresandstats, ESPN depth charts Dec 23) - Jones is the listed starter, Dalton next; Michael Penix Jr. on IR. Board pool already carries Dalton; no Dec 24 report in sources checked naming a change - treat Jones-vs-Dalton as UNCONFIRMED, final report not in yet. TB: RB Bucky Irving (ankle/personal) DNP Wed, doubtful per wiseguy; LB Alex Anzalone DNP; OT Justin Skule, S Antoine Winfield Jr. limited. ATL: RB Bijan Robinson (knee) missed Wed practice, WR Drake London questionable (concussion) per depth roundup; WR Olamide Zaccheaus (illness) DNP Wed. Splits (DraftKings, Dec 24 morning): DK via educatedbets/wiseguy Dec 24: TB 34% bets / 83% money - biggest bets-vs-money gap of the week (+49/50 pts). ATL 66% of bets. Circa spread money TB 61%. ATL QB still unconfirmed Dec 24 morning (Daniel Jones / Andy Dalton both listed; Penix on IR) - pool carries Dalton pending confirmation. Bucky Irving doubtful; Bijan Robinson missed Wed practice."
+   "note": "No material move Afternoon splits (DraftKings, Dec 24): 40% of bets / 80% of money on TB. Daniel Jones (ATL): RESOLVED - swap pool QB1 Dalton -> Daniel Jones, Dalton backup - CONFIRMED STARTER Sun vs TB [ESPN Marc Raimondi Dec 23; Buccaneers.com game preview Dec 24; HC Kevin Stefanski named Jones starter Tue Dec 22-23] Bucky Irving (TB): NO UPGRADE - trending doubtful/out, keep flagged doubtful - Still DNP Wed+Thu, no final designation yet (Sun game); SIC: not expected to play, Sean Tucker in line to start; Balladex lists Doubtful Dec 24 [Buccaneers.com injury report Dec 24; Falcons Wire Dec 24; SIC Score Dec 24] Bijan Robinson (ATL): DOWNGRADE TREND within Q - keep Q but high risk - DNP Wed AND Thu (2 straight), trending toward out; not yet ruled out; NBC: barring Fri LP likely sidelined [Falcons Wire Dec 24; Buccaneers.com Dec 24 report; NBC Sports Dec 24] Drake London (ATL): NO CLEARANCE YET - remains Q, progress (practicing) but not cleared - LP Wed AND Thu, still IN concussion protocol per Stefanski Thu, must clear before Sun [Buccaneers.com Dec 24; Falcons Wire Dec 24; SIC Score (notes London would play alongside newly named starter Daniel Jones if cleared)] Atlanta QB resolved: Daniel Jones confirmed starter (Dalton backup, Penix on IR) - pool QB1 corrected from Dalton to Jones."
   },
   "nfl-car-pit": {
    "ls": 3,
    "lt": 42.5,
    "sp": [
-    81,
-    19
+    79,
+    21
    ],
    "tot": [
     null,
@@ -4808,14 +4739,14 @@
    "circa": null,
    "openSp": null,
    "openTot": null,
-   "note": "Favorite flipped earlier in week (PIT opened -1.5, now CAR -3). DK total 42.5 matches board; BetOnline shows 43.5. DK ML -156/+132. PIT QB Mason Rudolph OUT - Will Howard starts (per board pool + wiseguy). No other headline statuses in sources checked. Splits (DraftKings, Dec 24 morning): educatedbets DK: CAR 81% bets / 85% money; wiseguy: CAR 82% DK tickets, DK spread money CAR 87%, ML money CAR 95%. Circa spread money CAR 59%."
+   "note": "Spread/total unchanged (VI); ML slight softening CAR -156 -> -150 Afternoon splits (DraftKings, Dec 24): 79% of bets / 85% of money on CAR."
   },
   "nfl-cle-bal": {
    "ls": -3,
-   "lt": 41,
+   "lt": 41.5,
    "sp": [
-    90,
-    10
+    89,
+    11
    ],
    "tot": [
     null,
@@ -4828,11 +4759,11 @@
    "circa": null,
    "openSp": null,
    "openTot": null,
-   "note": "BAL -2.5 -> -3 and total 40.5 -> 41 vs board (BetOnline ML CLE +148 / BAL -168; DK ML +131/-155 per wiseguy). Steam Wed: 4 books moved Ravens -2.5 to -3. BAL WR Rashod Bateman OUT (wiseguy). BAL QB is Jacoby Brissett per board pool (Lamar Jackson IR per fantasy rankings). CLE QB Shedeur Sanders per pool. Splits (DraftKings, Dec 24 morning): educatedbets DK Dec 24: CLE 90% bets / 81% money. CLEATZ Dec 23: Browns +3 92% bets / 97% handle. Circa spread money is the other way: BAL 94%."
+   "note": "Total 41 -> 41.5; spread unchanged; ML tick Afternoon splits (DraftKings, Dec 24): 89% of bets / 82% of money on CLE. Rashod Bateman (BAL): NO CHANGE - confirmed OUT, do not restore to pool - OUT - confirmed, on Commissioner Exempt List (indicted, Georgia grand jury, domestic case) [ESPN Jamison Hensley via multiple Dec 24 reports; Athlon Dec 23-24 (exempt list Dec 22, cannot practice/attend games)]"
   },
   "nfl-lac-mia": {
    "ls": 4.5,
-   "lt": 41.5,
+   "lt": 42.5,
    "sp": [
     52,
     48
@@ -4848,14 +4779,14 @@
    "circa": null,
    "openSp": null,
    "openTot": null,
-   "note": "Spread/total unchanged vs board at DK (wiseguy DK line LAC -4.5); BetOnline has LAC -4 / total 40.5. DK ML -211/+176 vs board -199/+167. MIA QB: depth chart Malik Willis / Kyle McCord (ESPN depth charts Dec 23) - Willis listed starter, McCord next; Willis FULL practice Wed with groin issue listed (sportswire). Board pool carries both (Willis QB1, McCord small share) - consistent. MIA Wed: S Zayne Anderson, CB Julius Brents, WR Jalen Reagor, OG Jonah Savaiinaea DNP; RB Ollie Gordon II (ankle), S Dante Trader Jr., RB Jaylen Wright limited. LAC WR Tre' Harris questionable (back). Splits (DraftKings, Dec 24 morning): wiseguy DK: LAC 52% tickets / 85% spread money; DK ML money LAC 99%. CLEATZ: LAC 49% bets / 86% handle. Circa spread money MIA 53%."
+   "note": "Total 41.5 -> 42.5 (VI, +1); spread/ML unchanged Afternoon splits (DraftKings, Dec 24): 52% of bets / 73% of money on LAC. Tre' Harris (LAC): NO UPGRADE - remains Q/DNP, high risk - Still Q - DNP Wed, missed practice again Thu per RotoBaller headline Dec 24; has missed last 2 games, trending to 3rd absence unless Fri practice [Chargers.com Wed report; RotoBaller Dec 23 7:02 PM ET and Dec 24 'Tre Harris Out of Practice Again Thursday'] Ollie Gordon II (MIA): MODEST UPGRADE TREND within Q - Still Q - LP Wed+Thu, HC Jeff Hafley 'hopeful' he will be active; missed last 2 games, trending return [NBC Sports Dec 24 (Hafley Thu); Field Level Media Dec 24] Jaylen Wright (MIA): NO MATERIAL CHANGE - remains Q, hopeful - Still Q - LP Thu, Hafley 'hopeful' he will be active; returned to Week 15 game after injury [NBC Sports Dec 24; RotoBaller Dec 24 10:53 AM ET via Marcel Louis-Jacques ESPN]"
   },
   "nfl-ne-nyj": {
-   "ls": -2.5,
-   "lt": 40.5,
+   "ls": -3,
+   "lt": 41.5,
    "sp": [
-    95,
-    5
+    94,
+    6
    ],
    "tot": [
     null,
@@ -4868,14 +4799,14 @@
    "circa": null,
    "openSp": null,
    "openTot": null,
-   "note": "NYJ -1.5 -> -2.5 vs board (opened -1, touched -3 Wed). Total steady 40.5. BetOnline ML NE +122 / NYJ -142. NE QB Drake Maye OUT - Tommy DeVito starts (board pool already carries DeVito; DeVito also flagged INJ in fantasy rankings). NYJ QB Geno Smith per pool. Splits (DraftKings, Dec 24 morning): wiseguy Dec 24: NE +2.5 is the most-bet spread side of the week - 95% of tickets / 99% of money (DK). NY Post Wed: DK 95% tickets / 99% money on NE; BetMGM 81% tickets / 79% money. Circa spread money NE 51%."
+   "note": "Spread NYJ -2.5 -> -3, total 40.5 -> 41.5, ML NYJ -142 -> -150 Afternoon splits (DraftKings, Dec 24): 94% of bets / 99% of money on NE."
   },
   "nfl-ari-no": {
    "ls": -6.5,
    "lt": 44.5,
    "sp": [
-    43,
-    57
+    49,
+    51
    ],
    "tot": [
     null,
@@ -4888,7 +4819,7 @@
    "circa": null,
    "openSp": null,
    "openTot": null,
-   "note": "NO -6 -> -6.5 vs board (opened -3.5/-4.5). Total steady. DK ML ARI +227 / NO -276. NO QB Tyler Shough OUT (IR) - Spencer Rattler starts per board pool. ARI QB Kedon Slovis flagged INJ in fantasy rankings; board pool carries Carson Beck - starter unconfirmed in sources checked. Splits (DraftKings, Dec 24 morning): educatedbets DK: NO 57% bets / 72% money. wiseguy DK spread money NO 72%; Circa spread money NO 99%. DK total money listed 100% Over (wiseguy, small-sample early read)."
+   "note": "Spread/total unchanged; ML widened NO -276 -> -291 Afternoon splits (DraftKings, Dec 24): 49% of bets / 57% of money on ARI."
   },
   "nfl-ten-lv": {
    "ls": -3,
@@ -4908,14 +4839,14 @@
    "circa": null,
    "openSp": null,
    "openTot": null,
-   "note": "LV -2.5 -> -3 at DK vs board (BetOnline still -2.5, ML TEN +127 / LV -147). Total steady 51.5. DK ML +132/-157. not published in sources checked Dec 24 morning Splits (DraftKings, Dec 24 morning): wiseguy DK: LV 63% tickets / 75% spread money; Circa LV 64%. DK total money Over 99%."
+   "note": "No material move Afternoon splits (DraftKings, Dec 24): 37% of bets / 27% of money on TEN."
   },
   "nfl-sf-kc": {
    "ls": 3,
-   "lt": 46.5,
+   "lt": 47.5,
    "sp": [
-    84,
-    16
+    80,
+    20
    ],
    "tot": [
     null,
@@ -4928,14 +4859,14 @@
    "circa": null,
    "openSp": null,
    "openTot": null,
-   "note": "SF now -3 at BetOnline (board: SF -2.5, home spread +2.5) and total 47.5 -> 46.5. BetOnline ML SF -175 / KC +153. DK line SF -3, ML -177/+149 (wiseguy). NOTE: board pool has Mahomes/Walker on KC - this is the SNF-window 4:25 PM ET game per VegasOdds. SF RB Isaac Guerendo OUT (wiseguy). No other headline statuses in sources checked. Splits (DraftKings, Dec 24 morning): wiseguy/CLEATZ DK: SF 84% bets / 84% money. Circa spread money KC 72% (at KC +3.5)."
+   "note": "Total 46.5 -> 47.5 (+1); spread unchanged +3 home; ML SF -175 -> -177 Afternoon splits (DraftKings, Dec 24): 80% of bets / 84% of money on SF."
   },
   "nfl-jax-dal": {
-   "ls": 4,
-   "lt": 55,
+   "ls": 3.5,
+   "lt": 54.5,
    "sp": [
-    72,
-    28
+    70,
+    30
    ],
    "tot": [
     null,
@@ -4948,14 +4879,14 @@
    "circa": null,
    "openSp": null,
    "openTot": null,
-   "note": "JAX -3.5 -> -4 (BetOnline) and total 54.5 -> 55 vs board. DK still JAX -3.5, ML -198/+165 (wiseguy). JAX QB Trevor Lawrence: CONFLICTING reports - official Wed report lists Lawrence (concussion) FULL practice, no game designation yet (thesportswire); ESPN depth roundup lists him QUESTIONABLE (concussion) with Quinn Ewers next; sportradar lists Lawrence OUT and Ewers also flagged questionable by wiseguy. Board pool carries Ewers as QB1. Status UNRESOLVED as of Dec 24 morning - final report pending. JAX also without top 3 OTs (Anton Harrison, Walker Little, Cole Van Lanen) per Jaguars analyst preview. DAL TE Jake Ferguson to IR / questionable knee-MCL in roundups - conflicting; treat as doubtful at best. Splits (DraftKings, Dec 24 morning): wiseguy DK: JAX 72% tickets / 84% spread money; DK ML money JAX 79%; DK total money Over 88%. Circa spread money DAL 78%. Trevor Lawrence status CONFLICTING Dec 24 (full practice/no designation vs ESPN questionable-concussion vs one source OUT) - pool carries Quinn Ewers; recheck before kickoff."
+   "note": "Spread DAL +4 -> +3.5 (VI), total 55 -> 54.5, ML JAX -210 -> -204 Afternoon splits (DraftKings, Dec 24): 70% of bets / 81% of money on JAX. Jake Ferguson (DAL): MAJOR DOWNGRADE Q->IR/OUT - OUT / INJURED RESERVE - placed on IR Wed (knee MCL) [ESPN via Balladex Dec 23; SportBusy / NFL injury reports Dec 24 listing Ferguson IR] Trevor Lawrence (JAX): MAJOR UPGRADE - RESOLVED: pool QB1 must be Lawrence, Ewers demoted to backup (do NOT carry Ewers as starter) - CLEARED concussion protocol Thu, will START Sun night at DAL [Jaguars.com 'Lawrence Clears Protocol' Dec 24; Reuters/TSN/USA Today Dec 24 20:35 UTC; Lawrence practiced full Wed+Thu, 'ready to roll'] Jake Ferguson (IR, knee MCL) removed from the Dallas pool. Trevor Lawrence cleared and starts - pool QB1 corrected from Quinn Ewers to Lawrence."
   },
   "nfl-nyg-det": {
    "ls": -6,
-   "lt": 50,
+   "lt": 50.5,
    "sp": [
-    14,
-    86
+    18,
+    82
    ],
    "tot": [
     null,
@@ -4968,7 +4899,7 @@
    "circa": null,
    "openSp": null,
    "openTot": null,
-   "note": "DET -5.5 -> -6 at DK/Circa (BetOnline -5.5) and total 50.5 -> 50 vs board. DK ML NYG +215 / DET -261. Steam Wed night: Lions -5.5 to -6 at 3 books. Giants/Lions first official reports due Thu Dec 24 - not in yet at run time. NYG QB Jaxson Dart on IR (wiseguy) - J.J. McCarthy is NYG QB per board pool. DET: no headline statuses published yet (report due Thu). Splits (DraftKings, Dec 24 morning): wiseguy DK: DET 86% tickets / 88% spread money; DK ML tickets DET 90%. CLEATZ Dec 23: Lions -5.5 86% bets / 92% handle. Circa spread money DET 95% but Circa ML money NYG 93%."
+   "note": "Total 50 -> 50.5; spread unchanged; ML widened DET -261 -> -273 Afternoon splits (DraftKings, Dec 24): 18% of bets / 17% of money on NYG."
   },
   "cfb-wyo-tul": {
    "ls": 1.5,
@@ -4988,14 +4919,14 @@
    "circa": null,
    "openSp": null,
    "openTot": null,
-   "note": "Opened WYO -2.5 / 45.5; now WYO -1.5, total 45.5 DK (46.5 consensus). WYO QB Tyler Hughes SET TO RETURN (fractured forearm Nov 7, missed final 3; school Dec 7: back at practice, on track). WYO portal-out (coach Sawvel: no announced transfers play): RB Samuel Harris, DE Esaia Bogar (team-high 5.5 sacks), RT Braylon Jenkins, LB Gary Rutherford, S Jaden DaCosta, S Brooklyn Cheek; RB Markell Holman uncertain (family funeral, listed out by SBR); TE Jake Wilson questionable. TUL: WR Anthony Brown-Stephens OUT (not with team), EDGE Warren Roberts Jr. OUT, QB Kadin Semonza portal (Trace Johnson starts), LT Ryan Mickow out for season, C/RG John Bock II out/questionable. Bowl bet/money splits were not published in sources checked Dec 24 morning. Anthony Brown-Stephens (OUT) removed from the Tulane pool."
+   "note": "Essentially unchanged at close: spread Wyoming -1 to -1.5 (morning Wyoming -1.5), total 45.5 unchanged, ML near pick'em unchanged. No new change reported. Morning flags carried: Tulane Anthony Brown-Stephens OUT (already removed from pool), Jake Wilson (Tulane) Q - no afternoon update found. Wyoming QB Tyler Hughes, who missed final 3 games, was reported ready for bowl (TheOddsBreakers / PFN). LIVE at afternoon check: Wyoming 27, Tulane 10, Q3 2:58 left in Q3 (Sportradar) - status only, NOT graded in the afternoon run. Jake Wilson Q flag: no afternoon update found Dec 24 - status not re-verified this run, treat as uncertain (game in progress)."
   },
   "cfb-sdsu-unlv": {
-   "ls": -3,
+   "ls": -3.0,
    "lt": 50.5,
    "sp": [
-    null,
-    null
+    14,
+    86
    ],
    "tot": [
     null,
@@ -5008,11 +4939,11 @@
    "circa": null,
    "openSp": null,
    "openTot": null,
-   "note": "Opened UNLV -2.5 / 51.5; now UNLV -3, total 50.5. Board was -2.5 / 50.5 / [+120,-140]. SDSU OUT: WR/KR Jaylon Hawkins (portal; 3 kick-return TDs), WR Jordan Napier (leading receiver, expected to miss), LG Kalan Ellis, TE Jackson Ford, S Josh Hunter (season), WR Bert Emanuel Jr. (season). SDSU RBs Javion Kinnard (930 yds) and Lucky Sutton (711) both go; QB Stone Saunders starts. UNLV OUT: LB/EDGE Elias Rudolph (portal opt-out), DL Kal-El Togafau (portal), DL Lucas Conti, S Tre Fulton. UNLV QB Jackson Arnold (Mountain West Offensive POY) plays. Bowl bet/money splits were not published in sources checked Dec 24 morning. Jaylon Hawkins, Jordan Napier and Bert Emanuel Jr. (all OUT) removed from the SDSU pool."
+   "note": "Spread unchanged at DK consensus -3 (some books -3.5). Total unchanged 50.5 at DK (51.0 at TheSpread book). ML drifted toward UNLV: SDSU +125 -> +140, UNLV -148 -> -165 (TheSpread). Donovan Brown (SDSU): OUT - upgraded from questionable/did-not-play [PrizePicks playbook Dec 24: 'WRs Bert Emanuel Jr, Jordan Napier, and Donovan Brown are all set to miss out' - SDSU without >50% of receiving production. Morning pool status for Brown was uncertain.] Kal-El Togafau / Lucas Conti (UNLV): QUESTIONABLE / possibly OUT portal - conflicting [TheSpread Dec 24: CBS Sports lists both as questions; OverUnderDaily Dec 24 lists both Out - Transfer portal; AP Dec 24: 'in question'. No definitive confirmation.] Jaylon Hawkins, Jordan Napier, Jackson Ford, Kalan Ellis, Mike Lindsay (SDSU): OUT - confirmed again, no change [AP / TheSpread / San Diego Union-Tribune via KOOGA, Dec 24. Hawkins/Napier already removed from morning pool.] Elias Rudolph (UNLV): OUT opt-out - no change [AP Dec 24] Jackson Arnold, Jai'Den Thomas, Kayden McGee (UNLV): AVAILABLE - confirmed [SB Nation Dec 23 via KOOGA] Splits (DraftKings via AP, Dec 24): 86% of bets on UNLV, only 53% of handle - 80%+ bets flag. Donovan Brown (SDSU WR) reported OUT Dec 24 (PrizePicks) - he was not in the published SDSU pool, no pool change; SDSU without >50% of its receiving production. TONIGHT 6:00 PM CT."
   },
   "cfb-uva-nu": {
    "ls": -2.5,
-   "lt": 43.5,
+   "lt": 42.5,
    "sp": [
     null,
     null
@@ -5028,7 +4959,7 @@
    "circa": null,
    "openSp": null,
    "openTot": null,
-   "note": "Opened NU -1.5 (FanDuel Dec 6); DK now NU -2.5, total 43.5. NU: OC Chip Kelly left for Oregon (new play-caller); QB Aidan Chiles QUESTIONABLE (missed final 4, upper body); CB Josh Fussell, DL Migo Jackson questionable. UVA OUT: DL Cazeem Moore (ineligible), CB Omillio Agard (ACL), LB Maddox Marcellus, DT Jason Hammond, LB Landon Danley, WR Rico Flores, IOL Drake Metcalf; portal: S Keke Adams, RB Noah Vaughn. POOL NOT PUBLISHED: Pool gap: no published player prop lines or verified current-roster usage/target-share data for this bowl were available from sources checked Dec 24 morning (Covers/SBR opt-out trackers carry availability only). Game header and lines are carried per the full-slate rule; pool must be built from a verified roster/usage source before sims run - do NOT carry prior-season names. Bowl bet/money splits were not published in sources checked Dec 24 morning."
+   "note": "Spread unchanged -2.5. TOTAL DOWN 1.0: 43.5 -> 42.5. ML unchanged [120, -142]. Aidan Chiles (Northwestern): OUT - confirmed [Action Network Bowl News Tracker update: 'Chiles is OUT along with Fitzgerald'; SportsHub Dec 24: return 'off the table', spread still 2.5 midday Thu. Nico/Nicco Marchiol starts.] Robert Fitzgerald (Northwestern): OUT [Action Network Bowl News Tracker: All-American safety missed finale, OUT for bowl.] Chip Kelly (OC) (Northwestern): LEFT - to Oregon, Jerry Neuheisel play-caller [Action Network Dec 26 picks / Yahoo via AskKelly Dec 24] Virginia opt-outs (Virginia): No major opt-outs as of day before game (per tracker, carried) [Action Network Bowl News Tracker] Splits (Kalshi only, not DraftKings): ML: UVA 44% bets / 68% money, NU 56% bets / 32% money. Spread: NU -2.5 88% bets / 37% money, UVA +2.5 12% bets / 63% money. Total Over 42.5: 63% bets / 99% money. Kalshi only, not DK."
   },
   "cfb-jmu-pitt": {
    "ls": 4.5,
@@ -5048,7 +4979,7 @@
    "circa": null,
    "openSp": null,
    "openTot": null,
-   "note": "Opened PITT -1.5 (FanDuel Dec 6); flipped - DK now JMU -4.5 (home spread +4.5), total 51.5. PITT QB Mason Heintschel OUT (torn ACL); also DC Cory Sanders, RG BJ Williams, DE Isaiah Neal out per SBR tracker. JMU OUT: LT DJ Fox, WR Michael Scott, WR Braeden Wisloski, TE Ke'Untae Mosley; RB George Pettaway questionable/out (conflicting tracker reads); WR Arrion Concepcion portal. POOL NOT PUBLISHED: Pool gap: no published player prop lines or verified current-roster usage/target-share data for this bowl were available from sources checked Dec 24 morning (Covers/SBR opt-out trackers carry availability only). Game header and lines are carried per the full-slate rule; pool must be built from a verified roster/usage source before sims run - do NOT carry prior-season names. Bowl bet/money splits were not published in sources checked Dec 24 morning."
+   "note": "No movement on DraftKings line vs morning. Consensus drifted 0.5-1.0 pt toward JMU at non-DK books (-5 to -5.5). Total unchanged 51.5 everywhere. Mason Heintschel (Pitt): OUT - torn ACL since early October (carried, reconfirmed) [Action Network Dec 26 picks; SlateLines Dec 24] Cruce Brookins (Pitt): OUT - leading tackler [Action Network Dec 26 picks via Polymarket preview] Pitt OL / pass rush (Pitt): Two starting linemen and two pass rushers to transfer portal [RunToYourBets Dec 24 Fenway preview]"
   },
   "cfb-ill-unc": {
    "ls": -6.5,
@@ -5068,7 +4999,7 @@
    "circa": null,
    "openSp": null,
    "openTot": null,
-   "note": "Opened UNC -2.5 (FanDuel Dec 6); DK now UNC -6.5, total 47.5. ILL: QB Katin Houser OPT-OUT (NFL Draft/injury), WR Collin Dixon opted out (NFL Draft), CB Xavier Scott out, DB Matthew Bailey out, QB Michael Clayton II portal (out, confirmed Dec 22). UNC: OC Bobby Petrino out; QB Billy Edwards Jr. questionable, TE Jelani Thurman questionable; DE Melkart Abou Jaoude probably sits; WR Jordan Shipp says he will play. POOL NOT PUBLISHED: Pool gap: no published player prop lines or verified current-roster usage/target-share data for this bowl were available from sources checked Dec 24 morning (Covers/SBR opt-out trackers carry availability only). Game header and lines are carried per the full-slate rule; pool must be built from a verified roster/usage source before sims run - do NOT carry prior-season names. Bowl bet/money splits were not published in sources checked Dec 24 morning."
+   "note": "UNCHANGED on all three DK markets. Katin Houser (Illinois): OUT - confirmed, broken/fractured hand rehab [Field Level Media Dec 24; ESPN bowl guide via EvenYourOdds updated Dec 24; SlateLines: hand fracture] Dane Eisenmenger (Illinois): ANNOUNCED STARTER at QB (freshman, first start); Carson Boyd also expected to play [Field Level Media Dec 24; Action Network Dec 26 picks] Michael Clayton II (Illinois): OUT - transfer portal (backup QB) [Field Level Media / Action Network] Collin Dixon, Matthew Bailey, Xavier Scott (Illinois): OPT-OUTS - NFL Draft (Dixon 1,179 yds / 14 TD per SlateLines) [Action Network Bowl Tracker; Field Level Media Dec 24] Travis Burgess (UNC): STARTING QB - freshman, after Billy Edwards Jr. injury [Field Level Media Dec 24; Action Network] Jelani Thurman (UNC): Declared for NFL Draft Tuesday - unclear if he will skip bowl [Field Level Media Dec 24] Melkart Abou Jaoude (UNC): MIGHT SIT - Shrine Bowl prep [Field Level Media / Action Network tracker] Jaylen McGill (UNC): OUT - transfer portal (RB) [Action Network Dec 26 picks]"
   },
   "cfb-mrsh-cmu": {
    "ls": 3.5,
@@ -5088,10 +5019,10 @@
    "circa": null,
    "openSp": null,
    "openTot": null,
-   "note": "Opened CMU -1.5 (FanDuel Dec 6); flipped - DK now MRSH -3.5, total 46.5. CMU: QB Jadyn Glasser out, WR Nasir Williams out, QB Angel Flores questionable (ankle, possible emergency option only); DL Korver Demma, LB Victor Earl, DL Hunter Zirkle, DL James Reinbold, DL Joey VanWetzinga, WR Tommy McIntosh all out (season-ending). MRSH: OC Rod Smith fired in Nov (interim OC Gunter Brewer); no confirmed player opt-outs in trackers checked. POOL NOT PUBLISHED: Pool gap: no published player prop lines or verified current-roster usage/target-share data for this bowl were available from sources checked Dec 24 morning (Covers/SBR opt-out trackers carry availability only). Game header and lines are carried per the full-slate rule; pool must be built from a verified roster/usage source before sims run - do NOT carry prior-season names. Bowl bet/money splits were not published in sources checked Dec 24 morning."
+   "note": "UNCHANGED at DraftKings on spread, total, ML. Pinnacle total ticked to 46.0. Marcus Beamon (Central Michigan): FIRST START at QB - CMU QB room emptied [MakoBets Dec 24 10:07 AM ET; SlateLines Dec 24: Jadyn Glasser in portal, Angel Flores hasn't played since Oct 17, Beamon 75 passing yards this season] Jadyn Glasser / Angel Flores (Central Michigan): OUT - Glasser portal, Flores out since Oct 17 [SlateLines Dec 24 1:36 PM ET odds page] Splits (Kalshi only, not DraftKings): ML: Marshall 65% bets / 65% money, CMU 35%/35%. Spread: Marshall -3.5 53% bets / 42% money, CMU +3.5 47% bets / 58% money. Total: Over 46.5 17% bets / 2% money, Under 46.5 83% bets / 99% money. Kalshi only."
   },
   "cfb-minn-ucf": {
-   "ls": -3,
+   "ls": -3.5,
    "lt": 41.5,
    "sp": [
     null,
@@ -5108,76 +5039,87 @@
    "circa": null,
    "openSp": null,
    "openTot": null,
-   "note": "Opened MINN -1.5 (FanDuel Dec 6); flipped - DK now UCF -3, total 41.5. MINN: QB Drake Lindsey OUT (transfer portal, announced Nov 30) - backup starts; OC Greg Harbaugh Jr. fired in Nov (Luke Schleusner hired Dec 14, bowl play-caller TBD); CB John Nestor and C/G Greg Johnson declared for NFL Draft (bowl status TBD/unlikely). UCF: CB Antione Jackson OUT (portal, first-team All-Big 12), EDGE Isaiah Nixon OUT, S Demari Henderson questionable. POOL NOT PUBLISHED: Pool gap: no published player prop lines or verified current-roster usage/target-share data for this bowl were available from sources checked Dec 24 morning (Covers/SBR opt-out trackers carry availability only). Game header and lines are carried per the full-slate rule; pool must be built from a verified roster/usage source before sims run - do NOT carry prior-season names. Bowl bet/money splits were not published in sources checked Dec 24 morning."
+   "note": "Spread ticked 0.5 toward UCF at most books: -3.0 -> -3.5. Total unchanged 41.5. ML essentially unchanged: MINN +136 -> +135/+140, UCF -162 -> -160/-163. Drake Lindsey (Minnesota): OUT - transfer portal, Max Shikenjanski in line to start (8 career pass attempts) [AdjustedStatistics Dec 23; SportsJaw Dec 24; TheZeepKnows tracker updated Dec 24 12:50 PM ET lists 23% of Minnesota offense out] Greg Johnson, John Nestor, Anthony Smith (Minnesota): Johnson/Nestor NFL Draft opt-outs expected/confirmed out; Smith opt-out watch [AdjustedStatistics Dec 23; Daily Gopher via SportsJaw (Johnson is starting center - note some previews mislabel position)] Additional Minnesota portal outs (Minnesota): Jacob Simpson TE, Andrew Marshall LB, Grant Washington RB, Jakob Lutz LS, Samuel Madu CB, Zahir Rainer S - all OUT portal [TheZeepKnows bowl tracker updated Dec 24 12:50 PM ET] Isaiah Nixon (UCF): SUSPENDED for bowl - reported (arrest earlier in month, felony charge later dropped); earlier previews had him questionable [WinnersAndWhiners Dec 24 crawl; MakoBets calls status uncertain due to reported suspension - conflicting certainty] Antione Jackson, Tackett Curtis, Waden Charles, Demari Henderson (UCF): OUT - Jackson portal, Curtis foot injury, Charles out since Wk12, Henderson out since Wk8 [PlayerIQ tracker checked Dec 24 8:30 AM ET; WFTV via SportsJaw] Alonza Barnett III / Darius Taylor (UCF / Minnesota): CONFIRMED AVAILABLE - Barnett starting QB for UCF, Taylor healthy and playing for Minnesota [Scott Frost confirmation via WFTV/SportsJaw; AdjustedStatistics] Splits (Kalshi only, not DraftKings): Kalshi spread: UCF -3.5 15% bets / 1% money, Minnesota +3.5 85% bets / 99% money. SportsJaw Dec 24 consensus: 86% support for Over 41.5. Kalshi/blended only, not DK."
   }
  },
- "weatherSrc": "Kickoff forecasts updated Thu Dec 24, 2026, ~12:35 PM CT from NWS api.weather.gov gridpoint data (kickoff-hour segments, same-segment temp+feelsLike pairs), football only (NFL + CFB), sorted worst-first on the board. New this update: Texans-Eagles tonight (57F/feels 57F, wind 9 gusting 18, precip 100%, Flood Watch through Fri 7 AM ET - High, passing trim applied), Packers-Bears Christmas (30F/feels 17F, wind 20 gusting 29 - High), Chargers-Dolphins Sun (78F/feels 78F, precip 62%, thunderstorms likely - Moderate), SDSU-UNLV Hawaii Bowl (80F/feels 82F, wind 16 gusting 22 - Moderate watch), and mild/calm same-segment pairs for Bills-Broncos, Rams-Seahawks and the Dec 26 bowls (Pinstripe, Fenway, Duke's Mayo, 68 Ventures, Cactus) plus today's New Mexico Bowl. Carried from the Dec 24 morning snapshot (fantasytools.ai / FantasyDailies Open-Meteo kickoff hour): Panthers-Steelers (37F/feels 32F, Low), Browns-Ravens (45F/feels 38F), Patriots-Jets (47F/feels 40F), 49ers-Chiefs (46F/feels 37F, gusts 22 - Moderate); six NFL games Indoor/roof-closed. Forecasts are snapshots - re-check before betting, especially wind and snow bands.",
+ "weatherSrc": "Kickoff forecasts FRESH-PULLED Thu Dec 24, 2026, ~3:50 PM CT from NWS api.weather.gov gridpoint data (kickoff-hour segments, same-segment temp+feelsLike pairs for every outdoor game - no morning forecast carried forward), football only (NFL + CFB). Tonight HOU@PHI: 56F/feels 56F, wind 12 gusting 20, 99% rain, Flood Watch + Coastal Flood Warning - High, passing trim stands. GB@CHI Christmas: 29F/feels 16F, wind 20 gusting 30 - High. CHANGED since morning: SF@KC downgraded Moderate -> Low (46F/feels 44F, gusts only 7 - the morning wind watch is gone); CAR@PIT now 42F/feels 40F with precip up to 40% light rain - Moderate slick-ball watch; LAC@MIA 77F, precip 48% - Moderate; Hawaii Bowl tonight 81F/feels 83F, trade winds 14 gusting 20 - Moderate. Seven games Indoor/roof-closed (70/70 convention; retractable-roof closures not independently live re-verified this pull). Forecasts are snapshots - re-check before betting.",
  "weather": {
-  "nfl-cin-ind": {
-   "venue": "Lucas Oil Stadium, Indianapolis",
-   "roof": "dome",
-   "temp": 70,
-   "feels": 70,
-   "wind": 0,
-   "gust": 0,
-   "precip": 0,
-   "cond": "Indoor",
-   "detail": "Retractable roof, climate controlled per FlurrySports/CLEATZ Week 16 weather boards. Indoor - no weather impact."
-  },
-  "nfl-wsh-min": {
-   "venue": "U.S. Bank Stadium, Minneapolis",
-   "roof": "dome",
-   "temp": 70,
-   "feels": 70,
-   "wind": 0,
-   "gust": 0,
-   "precip": 0,
-   "cond": "Indoor",
-   "detail": "Fixed dome. Indoor - no weather impact."
-  },
-  "nfl-tb-atl": {
-   "venue": "Mercedes-Benz Stadium, Atlanta",
-   "roof": "dome",
-   "temp": 70,
-   "feels": 70,
-   "wind": 0,
-   "gust": 0,
-   "precip": 0,
-   "cond": "Indoor",
-   "detail": "FlurrySports/sportspredictapp list roof closed for this game. Indoor - no weather impact. (Outside forecast 44F/rain is irrelevant with roof closed.)"
-  },
-  "nfl-car-pit": {
-   "venue": "Acrisure Stadium, Pittsburgh",
+  "cfb-ill-unc": {
+   "venue": "Bank of America Stadium, Charlotte (Duke's Mayo Bowl)",
    "roof": "outdoor",
-   "temp": 37,
-   "feels": 32,
-   "wind": 4,
-   "gust": 10,
-   "precip": 19,
-   "cond": "Light drizzle / overcast",
-   "detail": "Same-source kickoff pair (FantasyDailies, updated Dec 24, Open-Meteo kickoff hour): temp 37F, feelsLike 32F, wind 4 mph NNW gusts 10, precip 19% light drizzle. Cold but calm - no passing trim; note only."
+   "temp": 50,
+   "feels": 47,
+   "wind": 6,
+   "gust": 13,
+   "precip": 0,
+   "cond": "Mostly sunny",
+   "detail": "FRESH same-segment pair (NWS gridpoint GSP/118,65): temp 50F, feelsLike 47F in the same 3:30 PM ET Sat Dec 26 segment, wind 6 mph SSW gusting 13, precip 0%. No weather factor."
   },
-  "nfl-cle-bal": {
-   "venue": "M&T Bank Stadium, Baltimore",
+  "cfb-jmu-pitt": {
+   "venue": "Fenway Park, Boston (Fenway Bowl)",
    "roof": "outdoor",
-   "temp": 45,
+   "temp": 44,
    "feels": 38,
-   "wind": 8,
+   "wind": 10,
    "gust": 18,
-   "precip": 2,
-   "cond": "Overcast",
-   "detail": "Same-source kickoff pair (FantasyDailies Dec 24): temp 45F, feelsLike 38F, wind 8 mph SSW gusts 18, precip 2% overcast. No weather flag."
-  },
-  "nfl-ne-nyj": {
-   "venue": "MetLife Stadium, East Rutherford",
-   "roof": "outdoor",
-   "temp": 47,
-   "feels": 40,
-   "wind": 7,
-   "gust": 15,
    "precip": 0,
-   "cond": "Overcast",
-   "detail": "Same-source kickoff pair (FantasyDailies Dec 24): temp 47F, feelsLike 40F, wind 7 mph SW gusts 15, precip 0%. No factor."
+   "cond": "Sunny",
+   "detail": "FRESH same-segment pair (NWS gridpoint BOX/70,100): temp 44F, feelsLike 38F in the same 2 PM ET Sat Dec 26 segment, wind 10 mph SW gusting 18, precip 0%. Gust watch only \u2014 Low. (An area Wind Advisory is active in the Boston gridpoint alerts; kickoff-segment gusts are 18 mph.)"
+  },
+  "cfb-minn-ucf": {
+   "venue": "Mountain America Stadium, Tempe, AZ (Cactus Bowl)",
+   "roof": "outdoor",
+   "temp": 65,
+   "feels": 65,
+   "wind": 1,
+   "gust": 2,
+   "precip": 0,
+   "cond": "Sunny",
+   "detail": "FRESH same-segment pair (NWS gridpoint PSR/164,56): temp 65F, feelsLike 65F in the same 5:30 PM MT Sat Dec 26 segment, wind 1 mph gusting 2, precip 0%. Outdoor stadium in Tempe per the bowl listing \u2014 no weather factor either way."
+  },
+  "cfb-mrsh-cmu": {
+   "venue": "Hancock Whitney Stadium, Mobile, AL (68 Ventures Bowl)",
+   "roof": "outdoor",
+   "temp": 58,
+   "feels": 58,
+   "wind": 7,
+   "gust": 10,
+   "precip": 1,
+   "cond": "Mostly sunny",
+   "detail": "FRESH same-segment pair (NWS gridpoint MOB/48,63): temp 58F, feelsLike 58F in the same 4:30 PM CT Sat Dec 26 segment, wind 7 mph SE gusting 10, precip 1%. No weather factor."
+  },
+  "cfb-sdsu-unlv": {
+   "venue": "Honolulu, HI (Hawaii Bowl)",
+   "roof": "outdoor",
+   "temp": 81,
+   "feels": 83,
+   "wind": 14,
+   "gust": 20,
+   "precip": 19,
+   "cond": "Isolated rain showers",
+   "detail": "FRESH same-segment pair (NWS gridpoint HFO/154,145): temp 81F, feelsLike 83F in the same 1 PM HST kickoff segment (6 PM CT tonight), wind 14 mph ENE gusting 20, precip 19% isolated showers. Trade winds remain the factor \u2014 Moderate watch for deep throws/kicking, same as morning."
+  },
+  "cfb-uva-nu": {
+   "venue": "Yankee Stadium, Bronx, NY (Pinstripe Bowl)",
+   "roof": "outdoor",
+   "temp": 42,
+   "feels": 36,
+   "wind": 12,
+   "gust": 20,
+   "precip": 0,
+   "cond": "Sunny",
+   "detail": "FRESH same-segment pair (NWS gridpoint OKX/35,48): temp 42F, feelsLike 36F in the same noon ET Sat Dec 26 segment, wind 12 mph SW gusting 20, precip 0%. Chilly breeze, gust watch only \u2014 Low, no full passing trim."
+  },
+  "cfb-wyo-tul": {
+   "venue": "University Stadium, Albuquerque (New Mexico Bowl)",
+   "roof": "outdoor",
+   "temp": 35,
+   "feels": 28,
+   "wind": 8,
+   "gust": 12,
+   "precip": 0,
+   "cond": "Dry, no precip (NWS gridpoint weather field empty)",
+   "detail": "FRESH same-segment pair (NWS gridpoint ABQ/99,120): temp 35F, feelsLike 28F in the same 12:30 PM MT kickoff segment, wind 8 mph NW gusting 12, precip 0%. Game kicked off 1:30 PM CT and was in progress at pull time \u2014 these are the kickoff-segment values, not a carried-forward morning forecast (morning was 36F/30F, essentially confirmed). Cold but dry and calm \u2014 Low, no passing trim. Hourly shortForecast text was no longer available for the elapsed kickoff hour; condition is from the gridpoint weather field (no precip phenomenon)."
   },
   "nfl-ari-no": {
    "venue": "Caesars Superdome, New Orleans",
@@ -5188,10 +5130,32 @@
    "gust": 0,
    "precip": 0,
    "cond": "Indoor",
-   "detail": "Dome. Indoor - no weather impact."
+   "detail": "Dome. Indoor \u2014 no weather impact."
   },
-  "nfl-ten-lv": {
-   "venue": "Allegiant Stadium, Las Vegas",
+  "nfl-buf-den": {
+   "venue": "Empower Field at Mile High, Denver",
+   "roof": "outdoor",
+   "temp": 53,
+   "feels": 53,
+   "wind": 3,
+   "gust": 6,
+   "precip": 0,
+   "cond": "Partly sunny",
+   "detail": "FRESH same-segment pair (NWS gridpoint BOU/62,62): temp 53F, feelsLike 53F in the same 2:30 PM MT Christmas Day segment, wind 3 mph gusting 6, precip 0%. No weather factor."
+  },
+  "nfl-car-pit": {
+   "venue": "Acrisure Stadium, Pittsburgh",
+   "roof": "outdoor",
+   "temp": 42,
+   "feels": 40,
+   "wind": 3,
+   "gust": 9,
+   "precip": 40,
+   "cond": "Chance light rain",
+   "detail": "FRESH same-segment pair (NWS gridpoint PBZ/77,66): temp 42F, feelsLike 40F in the same 1 PM ET Sun Dec 27 segment, wind 3 mph N gusting 9, precip 40% chance light rain (hourly 'Chance Light Rain'). CHANGED from morning (37F/32F, 19% drizzle): warmer but rain chance doubled \u2014 Moderate watch for a slick ball, no wind/cold trim."
+  },
+  "nfl-cin-ind": {
+   "venue": "Lucas Oil Stadium, Indianapolis",
    "roof": "dome",
    "temp": 70,
    "feels": 70,
@@ -5199,18 +5163,40 @@
    "gust": 0,
    "precip": 0,
    "cond": "Indoor",
-   "detail": "Fixed-roof stadium. Indoor - no weather impact."
+   "detail": "Retractable roof, climate controlled. Indoor \u2014 no weather impact. Specific-game roof closure not live-verified in this pull; venue is routinely closed for football."
   },
-  "nfl-sf-kc": {
-   "venue": "GEHA Field at Arrowhead Stadium, Kansas City",
+  "nfl-cle-bal": {
+   "venue": "M&T Bank Stadium, Baltimore",
    "roof": "outdoor",
    "temp": 46,
-   "feels": 37,
-   "wind": 11,
-   "gust": 22,
+   "feels": 44,
+   "wind": 5,
+   "gust": 7,
+   "precip": 14,
+   "cond": "Mostly cloudy",
+   "detail": "FRESH same-segment pair (NWS gridpoint LWX/109,90): temp 46F, feelsLike 44F in the same 1 PM ET Sun Dec 27 segment (kickoff time carried as the Sunday early window \u2014 no time was listed on the board), wind 5 mph S gusting 7, precip 14%. Milder and calmer than the morning read (45F/38F, gusts 18). No weather flag."
+  },
+  "nfl-gb-chi": {
+   "venue": "Soldier Field, Chicago",
+   "roof": "outdoor",
+   "temp": 29,
+   "feels": 16,
+   "wind": 20,
+   "gust": 30,
    "precip": 0,
-   "cond": "Overcast",
-   "detail": "Same-source kickoff pair (FantasyDailies Dec 24): temp 46F, feelsLike 37F, wind 11 mph SSE gusts 22, precip 0%. Gusts to 22 can nudge deep throws and long field goals - Moderate watch, no full passing trim. CLEATZ lists a wind watch (gusts 29 in their read)."
+   "cond": "Sunny, bitter cold and windy",
+   "detail": "FRESH same-segment pair (NWS gridpoint LOT/76,72, pulled ~3:50 PM CT Dec 24): temp 29F, feelsLike 16F in the same noon CT Christmas Day segment, wind 20 mph WSW gusting 30, precip 0%, shortForecast 'Sunny'. HIGH impact \u2014 extreme wind chill plus 30 mph gusts: passing/kicking trim stands."
+  },
+  "nfl-hou-phi": {
+   "venue": "Lincoln Financial Field, Philadelphia",
+   "roof": "outdoor",
+   "temp": 56,
+   "feels": 56,
+   "wind": 12,
+   "gust": 20,
+   "precip": 99,
+   "cond": "Rain / Flood Watch",
+   "detail": "FRESH same-segment pair (NWS gridpoint PHI/50,76, pulled Thu Dec 24 ~3:50 PM CT): temp 56F, feelsLike 56F in the same 8:15 PM ET kickoff segment, wind 12 mph W gusting 20, precip 99% moderate rain (hourly shortForecast 'Rain', PoP 99%). NWS active alerts at the stadium point: Flood Watch AND Coastal Flood Warning. HIGH impact tonight \u2014 rain game, run-heavy/sloppy expected, passing trim stands. Essentially unchanged from the morning read (57F/57F, 100%)."
   },
   "nfl-jax-dal": {
    "venue": "AT&T Stadium, Arlington",
@@ -5221,7 +5207,40 @@
    "gust": 0,
    "precip": 0,
    "cond": "Indoor",
-   "detail": "sportspredictapp lists roof closed. Indoor - no weather impact."
+   "detail": "Retractable roof; morning boards listed the roof closed. Indoor \u2014 no weather impact. Specific-game closure not independently live re-verified in this pull."
+  },
+  "nfl-lac-mia": {
+   "venue": "Hard Rock Stadium, Miami Gardens",
+   "roof": "outdoor",
+   "temp": 77,
+   "feels": 77,
+   "wind": 7,
+   "gust": 10,
+   "precip": 48,
+   "cond": "Chance rain showers",
+   "detail": "FRESH same-segment pair (NWS gridpoint MFL/107,58): temp 77F, feelsLike 77F in the same 1 PM ET Sun Dec 27 segment, wind 7 mph N gusting 10, precip 48% chance moderate rain showers. Down from the morning 62% but still a real shower risk \u2014 Moderate watch, wet-ball risk in passing game."
+  },
+  "nfl-lar-sea": {
+   "venue": "Lumen Field, Seattle",
+   "roof": "outdoor",
+   "temp": 46,
+   "feels": 43,
+   "wind": 7,
+   "gust": 9,
+   "precip": 3,
+   "cond": "Partly sunny",
+   "detail": "FRESH same-segment pair (NWS gridpoint SEW/125,67): temp 46F, feelsLike 43F in the same 5:15 PM PT Christmas Day segment, wind 7 mph SSE gusting 9, precip 3%. No weather flag. (Coastal flood alerts in the area do not affect play.)"
+  },
+  "nfl-ne-nyj": {
+   "venue": "MetLife Stadium, East Rutherford, NJ",
+   "roof": "outdoor",
+   "temp": 48,
+   "feels": 47,
+   "wind": 3,
+   "gust": 5,
+   "precip": 9,
+   "cond": "Mostly cloudy",
+   "detail": "FRESH same-segment pair (NWS gridpoint OKX/30,46): temp 48F, feelsLike 47F in the same 1 PM ET Sun Dec 27 segment (Sunday early window), wind 3 mph SW gusting 5, precip 9%. Calmer than morning (gusts 15 \u2192 5). No factor. (Area Flood Watch/Warning alerts are river/coastal, not game conditions.)"
   },
   "nfl-nyg-det": {
    "venue": "Ford Field, Detroit",
@@ -5232,139 +5251,51 @@
    "gust": 0,
    "precip": 0,
    "cond": "Indoor",
-   "detail": "Dome. Indoor - no weather impact."
+   "detail": "Dome. Indoor \u2014 no weather impact."
   },
-  "nfl-hou-phi": {
-   "venue": "Lincoln Financial Field, Philadelphia",
+  "nfl-sf-kc": {
+   "venue": "GEHA Field at Arrowhead Stadium, Kansas City",
    "roof": "outdoor",
-   "temp": 57,
-   "feels": 57,
-   "wind": 9,
-   "gust": 18,
-   "precip": 100,
-   "cond": "Rain / Flood Watch",
-   "detail": "Same-source kickoff pair (NWS api.weather.gov gridpoint PHI/50,76, pulled Thu Dec 24 ~12:30 PM CT): temp 57F, feelsLike 57F in the same 8 PM ET kickoff segment, wind 9 mph gusting 18, precip 100% rain. Flood Watch in effect through Fri 7 AM ET (NWS Mount Holly). HIGH impact - rain game, passing trim applied in the sims; expect run-heavy, sloppy conditions. Re-check before betting."
-  },
-  "nfl-gb-chi": {
-   "venue": "Soldier Field, Chicago",
-   "roof": "outdoor",
-   "temp": 30,
-   "feels": 17,
-   "wind": 20,
-   "gust": 29,
-   "precip": 0,
-   "cond": "Sunny / bitter cold",
-   "detail": "Same-source kickoff pair (NWS gridpoint LOT/76,72, Thu Dec 24 snapshot): temp 30F, feelsLike 17F in the same noon CT Christmas Day segment, wind 20 mph gusting 29, precip 0%. HIGH impact - bitter cold plus wind: passing trim applied in the sims."
-  },
-  "nfl-buf-den": {
-   "venue": "Empower Field at Mile High, Denver",
-   "roof": "outdoor",
-   "temp": 54,
-   "feels": 54,
-   "wind": 2,
+   "temp": 46,
+   "feels": 44,
+   "wind": 5,
    "gust": 7,
    "precip": 0,
-   "cond": "Partly sunny",
-   "detail": "Same-source kickoff pair (NWS gridpoint BOU/62,62, Thu Dec 24 snapshot): temp 54F, feelsLike 54F in the same 2 PM MT Christmas Day segment, wind 2 mph gusting 7, precip 0%. No weather factor."
-  },
-  "nfl-lar-sea": {
-   "venue": "Lumen Field, Seattle",
-   "roof": "outdoor",
-   "temp": 45,
-   "feels": 41,
-   "wind": 7,
-   "gust": 13,
-   "precip": 9,
-   "cond": "Partly sunny",
-   "detail": "Same-source kickoff pair (NWS gridpoint SEW/125,67, Thu Dec 24 snapshot): temp 45F, feelsLike 41F in the same 5 PM PT Christmas Day segment, wind 7 mph gusting 13, precip 9%. No weather flag."
-  },
-  "nfl-lac-mia": {
-   "venue": "Hard Rock Stadium, Miami Gardens",
-   "roof": "outdoor",
-   "temp": 78,
-   "feels": 78,
-   "wind": 6,
-   "gust": 10,
-   "precip": 62,
-   "cond": "Showers / thunderstorms likely",
-   "detail": "Same-source kickoff pair (NWS gridpoint MFL/107,58, Thu Dec 24 snapshot): temp 78F, feelsLike 78F in the same 1 PM ET Sun Dec 27 segment, wind 6 mph gusting 10, precip 62% - showers and thunderstorms likely. Moderate impact - wet-ball watch; storms could interrupt play. Sunday forecast, re-check closer to kickoff."
-  },
-  "cfb-wyo-tul": {
-   "venue": "University Stadium, Albuquerque",
-   "roof": "outdoor",
-   "temp": 36,
-   "feels": 30,
-   "wind": 8,
-   "gust": 12,
-   "precip": 0,
-   "cond": "Sunny / cold",
-   "detail": "Same-source kickoff pair (NWS gridpoint ABQ/99,120, Thu Dec 24 snapshot): temp 36F, feelsLike 30F in the same 12 PM MT segment, wind 8 mph gusting 12, precip 0%. Cold but dry and calm - Low, no passing trim."
-  },
-  "cfb-sdsu-unlv": {
-   "venue": "Clarence T.C. Ching Athletics Complex, Honolulu",
-   "roof": "outdoor",
-   "temp": 80,
-   "feels": 82,
-   "wind": 16,
-   "gust": 22,
-   "precip": 19,
-   "cond": "Isolated showers / trade winds",
-   "detail": "Same-source kickoff pair (NWS gridpoint HFO/156,144, Thu Dec 24 snapshot): temp 80F, feelsLike 82F in the same 1 PM HST segment, wind 16 mph gusting 22, precip 19% isolated showers. Moderate watch - trade winds can nudge deep throws and long field goals; no full passing trim."
-  },
-  "cfb-uva-nu": {
-   "venue": "Yankee Stadium, Bronx",
-   "roof": "outdoor",
-   "temp": 43,
-   "feels": 37,
-   "wind": 12,
-   "gust": 18,
-   "precip": 0,
-   "cond": "Sunny",
-   "detail": "Same-source kickoff pair (NWS gridpoint OKX/35,48, Thu Dec 24 snapshot): temp 43F, feelsLike 37F in the same noon ET Sat Dec 26 segment, wind 12 mph gusting 18, precip 0%. Chilly breeze - Low, no passing trim."
-  },
-  "cfb-jmu-pitt": {
-   "venue": "Fenway Park, Boston",
-   "roof": "outdoor",
-   "temp": 44,
-   "feels": 38,
-   "wind": 10,
-   "gust": 20,
-   "precip": 0,
-   "cond": "Sunny",
-   "detail": "Same-source kickoff pair (NWS gridpoint BOX/70,100, Thu Dec 24 snapshot): temp 44F, feelsLike 38F in the same 2 PM ET Sat Dec 26 segment, wind 10 mph gusting 20, precip 0%. Gust watch only - no full passing trim."
-  },
-  "cfb-ill-unc": {
-   "venue": "Bank of America Stadium, Charlotte",
-   "roof": "outdoor",
-   "temp": 50,
-   "feels": 48,
-   "wind": 5,
-   "gust": 10,
-   "precip": 0,
    "cond": "Mostly sunny",
-   "detail": "Same-source kickoff pair (NWS gridpoint GSP/118,65, Thu Dec 24 snapshot): temp 50F, feelsLike 48F in the same 3 PM ET Sat Dec 26 segment, wind 5 mph gusting 10, precip 0%. No weather factor."
+   "detail": "FRESH same-segment pair (NWS gridpoint EAX/47,48): temp 46F, feelsLike 44F in the same noon CT Sun Dec 27 segment, wind 5 mph SW gusting only 7, precip 0%, 'Mostly Sunny'. BIG IMPROVEMENT vs morning (feelsLike 37F, gusts 22, wind watch) \u2014 the wind concern is GONE in the fresh pull; downgrade from Moderate to Low, no passing trim."
   },
-  "cfb-mrsh-cmu": {
-   "venue": "Hancock Whitney Stadium, Mobile",
-   "roof": "outdoor",
-   "temp": 58,
-   "feels": 58,
-   "wind": 7,
-   "gust": 10,
-   "precip": 1,
-   "cond": "Mostly sunny",
-   "detail": "Same-source kickoff pair (NWS gridpoint MOB/47,67, Thu Dec 24 snapshot): temp 58F, feelsLike 58F in the same 4 PM CT Sat Dec 26 segment, wind 7 mph gusting 10, precip 1%. No weather factor."
-  },
-  "cfb-minn-ucf": {
-   "venue": "Chase Field, Phoenix",
-   "roof": "outdoor",
-   "temp": 66,
-   "feels": 66,
-   "wind": 1,
-   "gust": 2,
+  "nfl-tb-atl": {
+   "venue": "Mercedes-Benz Stadium, Atlanta",
+   "roof": "dome",
+   "temp": 70,
+   "feels": 70,
+   "wind": 0,
+   "gust": 0,
    "precip": 0,
-   "cond": "Sunny",
-   "detail": "Same-source kickoff pair (NWS gridpoint PSR/159,58, Thu Dec 24 snapshot): temp 66F, feelsLike 66F in the same 5 PM MT Sat Dec 26 segment, wind 1 mph gusting 2, precip 0%. Retractable roof - roof status not confirmed, but the outside forecast is mild, calm and dry, so no weather impact either way."
+   "cond": "Indoor",
+   "detail": "Retractable roof; morning weather boards listed the roof closed for this game. Indoor \u2014 no weather impact. Specific-game closure not independently live re-verified in this pull."
+  },
+  "nfl-ten-lv": {
+   "venue": "Allegiant Stadium, Las Vegas",
+   "roof": "dome",
+   "temp": 70,
+   "feels": 70,
+   "wind": 0,
+   "gust": 0,
+   "precip": 0,
+   "cond": "Indoor",
+   "detail": "Fixed-roof stadium. Indoor \u2014 no weather impact."
+  },
+  "nfl-wsh-min": {
+   "venue": "U.S. Bank Stadium, Minneapolis",
+   "roof": "dome",
+   "temp": 70,
+   "feels": 70,
+   "wind": 0,
+   "gust": 0,
+   "precip": 0,
+   "cond": "Indoor",
+   "detail": "Fixed dome. Indoor \u2014 no weather impact."
   }
  },
  "results": [
@@ -6735,28 +6666,28 @@
  ],
  "edges": [
   {
+   "game": "nfl-car-pit",
+   "matchup": "CAR @ PIT",
+   "pick": "CAR",
+   "simProb": 0.616,
+   "mktProb": 0.577,
+   "gap": 3.9
+  },
+  {
+   "game": "nfl-ne-nyj",
+   "matchup": "NE @ NYJ",
+   "pick": "NYJ",
+   "simProb": 0.616,
+   "mktProb": 0.577,
+   "gap": 3.9
+  },
+  {
    "game": "nfl-tb-atl",
    "matchup": "TB @ ATL",
    "pick": "TB",
    "simProb": 0.616,
-   "mktProb": 0.582,
-   "gap": 3.4
-  },
-  {
-   "game": "nfl-cle-bal",
-   "matchup": "CLE @ BAL",
-   "pick": "BAL",
-   "simProb": 0.616,
-   "mktProb": 0.584,
-   "gap": 3.2
-  },
-  {
-   "game": "nfl-ari-no",
-   "matchup": "ARI @ NO",
-   "pick": "NO",
-   "simProb": 0.738,
-   "mktProb": 0.706,
-   "gap": 3.2
+   "mktProb": 0.58,
+   "gap": 3.6
   }
  ]
 }
