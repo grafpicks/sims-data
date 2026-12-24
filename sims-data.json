@@ -1,8 +1,8 @@
 {
- "updatedAt": "Wed Dec 23, 2026, 7:00 AM CT",
+ "updatedAt": "Wed Dec 23, 2026, 10:22 PM CT",
  "games": [
   {
-   "id": "hou-phi",
+   "id": "nfl-hou-phi",
    "sport": "nfl",
    "away": "HOU",
    "an": "Texans",
@@ -347,7 +347,7 @@
    ]
   },
   {
-   "id": "hou-phi",
+   "id": "nba-hou-phi",
    "sport": "nba",
    "away": "HOU",
    "an": "Rockets",
@@ -606,7 +606,218 @@
   }
  ],
  "players": {
-  "hou-phi": [
+  "nfl-hou-phi": [
+   [
+    "C.J. Stroud",
+    0,
+    "QB",
+    0,
+    0.06,
+    0.04,
+    0.99,
+    {
+     "pass": [
+      221.5,
+      208
+     ],
+     "rush": [
+      12.5,
+      13
+     ]
+    }
+   ],
+   [
+    "Woody Marks",
+    0,
+    "RB",
+    0.08,
+    0.58,
+    0.3,
+    0.68,
+    {
+     "rush": [
+      38.5,
+      46
+     ],
+     "rec": [
+      null,
+      15
+     ]
+    }
+   ],
+   [
+    "Jawhar Jordan",
+    0,
+    "RB",
+    0.1,
+    0.3,
+    0.16,
+    0.52,
+    {
+     "rush": [
+      33.5,
+      28
+     ],
+     "rec": [
+      null,
+      6
+     ]
+    }
+   ],
+   [
+    "Nico Collins",
+    0,
+    "WR",
+    0.26,
+    0,
+    0.26,
+    0.9,
+    {
+     "rec": [
+      null,
+      56
+     ],
+     "receptions": [
+      null,
+      4.8
+     ]
+    }
+   ],
+   [
+    "Marvin Harrison Jr.",
+    0,
+    "WR",
+    0.2,
+    0,
+    0.18,
+    0.8,
+    {
+     "rec": [
+      null,
+      38
+     ],
+     "receptions": [
+      null,
+      3.5
+     ]
+    }
+   ],
+   [
+    "Xavier Hutchinson",
+    0,
+    "WR",
+    0.16,
+    0,
+    0.14,
+    0.74,
+    {
+     "rec": [
+      null,
+      29
+     ],
+     "receptions": [
+      null,
+      2.9
+     ]
+    }
+   ],
+   [
+    "Dalton Schultz",
+    0,
+    "TE",
+    0.17,
+    0,
+    0.19,
+    0.78,
+    {
+     "rec": [
+      22.5,
+      27
+     ],
+     "receptions": [
+      2.5,
+      3.1
+     ]
+    }
+   ],
+   [
+    "Tanner McKee",
+    1,
+    "QB",
+    0,
+    0.08,
+    0.05,
+    0.99,
+    {
+     "pass": [
+      177.5,
+      164
+     ],
+     "rush": [
+      7.5,
+      8
+     ]
+    }
+   ],
+   [
+    "Tank Bigsby",
+    1,
+    "RB",
+    0.09,
+    0.66,
+    0.3,
+    0.72,
+    {
+     "rush": [
+      null,
+      54
+     ],
+     "rec": [
+      null,
+      9
+     ]
+    }
+   ],
+   [
+    "DeVonta Smith",
+    1,
+    "WR",
+    0.27,
+    0,
+    0.25,
+    0.88,
+    {
+     "rec": [
+      null,
+      44
+     ],
+     "receptions": [
+      null,
+      4.1
+     ]
+    }
+   ],
+   [
+    "Dallas Goedert",
+    1,
+    "TE",
+    0.18,
+    0,
+    0.2,
+    0.8,
+    {
+     "rec": [
+      25.5,
+      26
+     ],
+     "receptions": [
+      3.5,
+      3.3
+     ]
+    }
+   ]
+  ],
+  "nba-hou-phi": [
    [
     "Alperen Sengun",
     0,
@@ -10914,7 +11125,7 @@
  },
  "sharpSrc": "Lines refreshed Wed Dec 23, 2026 morning CT: NBA via BetMGM (openings FanDuel first-tracked); NFL Week 16 via bet365 / SportsbookReview / VegasInsider (Dec 23); CFB bowls Dec 23-24 consensus. DraftKings spread bet % published for all 16 NFL games (EducatedBets Dec 23 snapshot) \u2014 six games flag 80%+ of bets on one side: CIN 87%, CAR 82%, CLE 92%, NE 94%, SF 83%, DET 85%. Circa splits published only for HOU-PHI (PHI 98% of spread money) and GB-CHI (CHI 95% of money). NBA bet/money splits and Circa splits were not published for this board; bowl splits not published. NHL: no games Wed Dec 23 \u2014 league holiday break Dec 23-25, play resumes Dec 26.",
  "sharp": {
-  "hou-phi": {
+  "nba-hou-phi": {
    "ls": 6.5,
    "lt": 224.5,
    "sp": [
@@ -11637,7 +11848,7 @@
  },
  "weatherSrc": "Kickoff forecasts pulled Wed Dec 23, 2026 morning CT from Weather.com (snapshot: Wed Dec 23, 2026, morning CT), football only (NFL + CFB), sorted worst-first on the board. HIGH impact: Texans-Eagles (100% rain, Flood Watch), Chargers-Dolphins (80% thunderstorms), Packers-Bears (35F, feels 6F, wind 19 mph), UTSA-Air Force Armed Forces Bowl (wind 19 gusting 32 at kickoff, hourly-verified). Moderate: Rams-Seahawks, Panthers-Steelers, Browns-Ravens. Frisco Bowl verified INDOOR (Ford Center at The Star). Exact-hour kickoff forecasts are not yet published for Dec 24-28 games \u2014 those entries use verified Day/Night segment values and gusts are marked not published (null) rather than estimated; Dec 23 bowls are hourly-verified. Re-check before betting the later games.",
  "weather": {
-  "hou-phi": {
+  "nfl-hou-phi": {
    "venue": "Lincoln Financial Field, Philadelphia",
    "roof": "outdoor",
    "temp": 35,
