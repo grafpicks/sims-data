@@ -1,5 +1,5 @@
 {
- "updatedAt": "Wed Dec 23, 2026, 10:46 PM CT",
+ "updatedAt": "Wed Dec 23, 2026, 10:50 PM CT",
  "games": [
   {
    "id": "nfl-hou-phi",
@@ -3160,21 +3160,40 @@
     }
    ],
    [
-    "Marvin Harrison Jr.",
+    "Harrison Wallace III",
     0,
     "WR",
-    0.26,
+    0.23,
     0,
-    0.26,
-    0.9,
+    0.18,
+    0.82,
     {
      "rec": [
       null,
-      64
+      52
      ],
      "receptions": [
       null,
-      4.8
+      4.5
+     ]
+    }
+   ],
+   [
+    "Reggie Virgil",
+    0,
+    "WR",
+    0.16,
+    0,
+    0.16,
+    0.72,
+    {
+     "rec": [
+      null,
+      40
+     ],
+     "receptions": [
+      null,
+      2.8
      ]
     }
    ],
