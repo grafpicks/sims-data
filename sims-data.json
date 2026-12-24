@@ -1,5 +1,5 @@
 {
- "updatedAt": "Wed Dec 23, 2026, 10:50 PM CT",
+ "updatedAt": "Wed Dec 23, 2026, 11:30 PM CT",
  "games": [
   {
    "id": "nfl-hou-phi",
@@ -17,7 +17,7 @@
    ]
   },
   {
-   "id": "gb-chi",
+   "id": "nfl-gb-chi",
    "sport": "nfl",
    "away": "GB",
    "an": "Packers",
@@ -32,7 +32,7 @@
    ]
   },
   {
-   "id": "buf-den",
+   "id": "nfl-buf-den",
    "sport": "nfl",
    "away": "BUF",
    "an": "Bills",
@@ -47,7 +47,7 @@
    ]
   },
   {
-   "id": "lar-sea",
+   "id": "nfl-lar-sea",
    "sport": "nfl",
    "away": "LAR",
    "an": "Rams",
@@ -62,7 +62,7 @@
    ]
   },
   {
-   "id": "cin-ind",
+   "id": "nfl-cin-ind",
    "sport": "nfl",
    "away": "CIN",
    "an": "Bengals",
@@ -77,7 +77,7 @@
    ]
   },
   {
-   "id": "wsh-min",
+   "id": "nfl-wsh-min",
    "sport": "nfl",
    "away": "WSH",
    "an": "Commanders",
@@ -92,7 +92,7 @@
    ]
   },
   {
-   "id": "tb-atl",
+   "id": "nfl-tb-atl",
    "sport": "nfl",
    "away": "TB",
    "an": "Buccaneers",
@@ -107,7 +107,7 @@
    ]
   },
   {
-   "id": "car-pit",
+   "id": "nfl-car-pit",
    "sport": "nfl",
    "away": "CAR",
    "an": "Panthers",
@@ -122,7 +122,7 @@
    ]
   },
   {
-   "id": "cle-bal",
+   "id": "nfl-cle-bal",
    "sport": "nfl",
    "away": "CLE",
    "an": "Browns",
@@ -137,7 +137,7 @@
    ]
   },
   {
-   "id": "lac-mia",
+   "id": "nfl-lac-mia",
    "sport": "nfl",
    "away": "LAC",
    "an": "Chargers",
@@ -152,7 +152,7 @@
    ]
   },
   {
-   "id": "ne-nyj",
+   "id": "nfl-ne-nyj",
    "sport": "nfl",
    "away": "NE",
    "an": "Patriots",
@@ -167,7 +167,7 @@
    ]
   },
   {
-   "id": "ari-no",
+   "id": "nfl-ari-no",
    "sport": "nfl",
    "away": "ARI",
    "an": "Cardinals",
@@ -182,7 +182,7 @@
    ]
   },
   {
-   "id": "ten-lv",
+   "id": "nfl-ten-lv",
    "sport": "nfl",
    "away": "TEN",
    "an": "Titans",
@@ -197,7 +197,7 @@
    ]
   },
   {
-   "id": "sf-kc",
+   "id": "nfl-sf-kc",
    "sport": "nfl",
    "away": "SF",
    "an": "49ers",
@@ -212,7 +212,7 @@
    ]
   },
   {
-   "id": "jax-dal",
+   "id": "nfl-jax-dal",
    "sport": "nfl",
    "away": "JAX",
    "an": "Jaguars",
@@ -227,7 +227,7 @@
    ]
   },
   {
-   "id": "nyg-det",
+   "id": "nfl-nyg-det",
    "sport": "nfl",
    "away": "NYG",
    "an": "Giants",
@@ -242,7 +242,7 @@
    ]
   },
   {
-   "id": "det-atl",
+   "id": "nba-det-atl",
    "sport": "nba",
    "away": "DET",
    "an": "Pistons",
@@ -257,7 +257,7 @@
    ]
   },
   {
-   "id": "cha-orl",
+   "id": "nba-cha-orl",
    "sport": "nba",
    "away": "CHA",
    "an": "Hornets",
@@ -272,7 +272,7 @@
    ]
   },
   {
-   "id": "cle-was",
+   "id": "nba-cle-was",
    "sport": "nba",
    "away": "CLE",
    "an": "Cavaliers",
@@ -287,7 +287,7 @@
    ]
   },
   {
-   "id": "por-bos",
+   "id": "nba-por-bos",
    "sport": "nba",
    "away": "POR",
    "an": "Trail Blazers",
@@ -302,7 +302,7 @@
    ]
   },
   {
-   "id": "sas-bkn",
+   "id": "nba-sas-bkn",
    "sport": "nba",
    "away": "SAS",
    "an": "Spurs",
@@ -317,7 +317,7 @@
    ]
   },
   {
-   "id": "chi-mia",
+   "id": "nba-chi-mia",
    "sport": "nba",
    "away": "CHI",
    "an": "Bulls",
@@ -332,7 +332,7 @@
    ]
   },
   {
-   "id": "uta-nyk",
+   "id": "nba-uta-nyk",
    "sport": "nba",
    "away": "UTA",
    "an": "Jazz",
@@ -362,7 +362,7 @@
    ]
   },
   {
-   "id": "tor-mem",
+   "id": "nba-tor-mem",
    "sport": "nba",
    "away": "TOR",
    "an": "Raptors",
@@ -377,7 +377,7 @@
    ]
   },
   {
-   "id": "min-mil",
+   "id": "nba-min-mil",
    "sport": "nba",
    "away": "MIN",
    "an": "Timberwolves",
@@ -392,7 +392,7 @@
    ]
   },
   {
-   "id": "okc-nop",
+   "id": "nba-okc-nop",
    "sport": "nba",
    "away": "OKC",
    "an": "Thunder",
@@ -407,7 +407,7 @@
    ]
   },
   {
-   "id": "ind-phx",
+   "id": "nba-ind-phx",
    "sport": "nba",
    "away": "IND",
    "an": "Pacers",
@@ -422,7 +422,7 @@
    ]
   },
   {
-   "id": "den-lal",
+   "id": "nba-den-lal",
    "sport": "nba",
    "away": "DEN",
    "an": "Nuggets",
@@ -437,7 +437,7 @@
    ]
   },
   {
-   "id": "dal-sac",
+   "id": "nba-dal-sac",
    "sport": "nba",
    "away": "DAL",
    "an": "Mavericks",
@@ -452,7 +452,7 @@
    ]
   },
   {
-   "id": "gsw-lac",
+   "id": "nba-gsw-lac",
    "sport": "nba",
    "away": "GSW",
    "an": "Warriors",
@@ -467,7 +467,7 @@
    ]
   },
   {
-   "id": "ula-jvst",
+   "id": "cfb-ula-jvst",
    "sport": "cfb",
    "away": "LA",
    "an": "Ragin' Cajuns",
@@ -482,7 +482,7 @@
    ]
   },
   {
-   "id": "utsa-af",
+   "id": "cfb-utsa-af",
    "sport": "cfb",
    "away": "UTSA",
    "an": "Roadrunners",
@@ -497,7 +497,7 @@
    ]
   },
   {
-   "id": "stan-orsu",
+   "id": "cfb-stan-orsu",
    "sport": "cfb",
    "away": "STAN",
    "an": "Cardinal",
@@ -512,7 +512,7 @@
    ]
   },
   {
-   "id": "lib-nm",
+   "id": "cfb-lib-nm",
    "sport": "cfb",
    "away": "LIB",
    "an": "Flames",
@@ -527,7 +527,7 @@
    ]
   },
   {
-   "id": "wyo-tul",
+   "id": "cfb-wyo-tul",
    "sport": "cfb",
    "away": "WYO",
    "an": "Cowboys",
@@ -542,7 +542,7 @@
    ]
   },
   {
-   "id": "sdsu-unlv",
+   "id": "cfb-sdsu-unlv",
    "sport": "cfb",
    "away": "SDSU",
    "an": "Aztecs",
@@ -561,7 +561,7 @@
    "away": "GTWN",
    "hn": "Huskies",
    "home": "UCONN",
-   "id": "gtwn-uconn",
+   "id": "cbb-gtwn-uconn",
    "ml": [
     930,
     -1420
@@ -578,14 +578,15 @@
    "sport": "cbb",
    "spread": -15.5,
    "total": 148.5,
-   "when": "Wed Dec 23 \u00b7 2:00 PM CT"
+   "when": "Wed Dec 23 \u00b7 2:00 PM CT",
+   "simTotal": 146.4
   },
   {
    "an": "Red Storm",
    "away": "SJU",
    "hn": "Pirates",
    "home": "HALL",
-   "id": "sju-hall",
+   "id": "cbb-sju-hall",
    "ml": [
     -339,
     271
@@ -602,7 +603,8 @@
    "sport": "cbb",
    "spread": 8.5,
    "total": 142.5,
-   "when": "Wed Dec 23 \u00b7 7:00 PM CT"
+   "when": "Wed Dec 23 \u00b7 7:00 PM CT",
+   "simTotal": 149.3
   }
  ],
  "players": {
@@ -741,6 +743,25 @@
     }
    ],
    [
+    "Kayshon Boutte",
+    0,
+    "WR",
+    0.14,
+    0,
+    0.12,
+    0.76,
+    {
+     "rec": [
+      null,
+      36
+     ],
+     "receptions": [
+      null,
+      2.1
+     ]
+    }
+   ],
+   [
     "Tanner McKee",
     1,
     "QB",
@@ -813,6 +834,44 @@
      "receptions": [
       3.5,
       3.3
+     ]
+    }
+   ],
+   [
+    "Makai Lemon",
+    1,
+    "WR",
+    0.17,
+    0,
+    0.15,
+    0.8,
+    {
+     "rec": [
+      null,
+      34
+     ],
+     "receptions": [
+      null,
+      3.7
+     ]
+    }
+   ],
+   [
+    "Darius Cooper",
+    1,
+    "WR",
+    0.12,
+    0,
+    0.1,
+    0.74,
+    {
+     "rec": [
+      null,
+      22
+     ],
+     "receptions": [
+      null,
+      1.6
      ]
     }
    ]
@@ -1267,7 +1326,7 @@
     null
    ]
   ],
-  "gb-chi": [
+  "nfl-gb-chi": [
    [
     "Jordan Love",
     0,
@@ -1279,7 +1338,7 @@
     {
      "pass": [
       284.5,
-      null
+      272
      ]
     }
    ],
@@ -1313,7 +1372,7 @@
     {
      "rec": [
       86.5,
-      null
+      80
      ],
      "receptions": [
       null,
@@ -1336,7 +1395,30 @@
     {
      "rec": [
       80.5,
-      null
+      82
+     ],
+     "receptions": [
+      null,
+      5.0
+     ]
+    }
+   ],
+   [
+    "Savion Williams",
+    0,
+    "WR",
+    0.13,
+    0,
+    0.1,
+    0.78,
+    {
+     "rec": [
+      null,
+      27
+     ],
+     "receptions": [
+      null,
+      2.5
      ]
     }
    ],
@@ -1431,16 +1513,54 @@
     {
      "rec": [
       null,
-      26
+      16
      ],
      "receptions": [
       null,
       2.6
      ]
     }
+   ],
+   [
+    "Colston Loveland",
+    1,
+    "TE",
+    0.16,
+    0,
+    0.16,
+    0.8,
+    {
+     "rec": [
+      null,
+      33
+     ],
+     "receptions": [
+      null,
+      3.5
+     ]
+    }
+   ],
+   [
+    "Kalif Raymond",
+    1,
+    "WR",
+    0.14,
+    0,
+    0.1,
+    0.78,
+    {
+     "rec": [
+      null,
+      29
+     ],
+     "receptions": [
+      null,
+      3.0
+     ]
+    }
    ]
   ],
-  "buf-den": [
+  "nfl-buf-den": [
    [
     "Josh Allen",
     0,
@@ -1494,7 +1614,7 @@
      ],
      "receptions": [
       4.5,
-      null
+      4.2
      ],
      "rush": [
       null,
@@ -1533,6 +1653,10 @@
      "rec": [
       null,
       40
+     ],
+     "receptions": [
+      null,
+      2.2
      ]
     }
    ],
@@ -1560,7 +1684,7 @@
     1,
     "QB",
     0,
-    0.1,
+    0.09,
     0.08,
     0.99,
     {
@@ -1579,17 +1703,17 @@
     1,
     "RB",
     0.07,
-    0.7,
+    0.64,
     0.4,
     0.72,
     {
      "rush": [
       71.5,
-      null
+      58
      ],
      "rec": [
       null,
-      12
+      20
      ]
     }
    ],
@@ -1598,7 +1722,7 @@
     1,
     "RB",
     0.12,
-    0.3,
+    0.27,
     0.14,
     0.5,
     {
@@ -1649,9 +1773,47 @@
       3.8
      ]
     }
+   ],
+   [
+    "Jaylen Waddle",
+    1,
+    "WR",
+    0.19,
+    0,
+    0.16,
+    0.82,
+    {
+     "rec": [
+      null,
+      38
+     ],
+     "receptions": [
+      null,
+      3.4
+     ]
+    }
+   ],
+   [
+    "Pat Bryant",
+    1,
+    "WR",
+    0.2,
+    0,
+    0.18,
+    0.84,
+    {
+     "rec": [
+      null,
+      52
+     ],
+     "receptions": [
+      null,
+      3.7
+     ]
+    }
    ]
   ],
-  "lar-sea": [
+  "nfl-lar-sea": [
    [
     "Matthew Stafford",
     0,
@@ -1663,7 +1825,7 @@
     {
      "pass": [
       null,
-      254
+      190
      ]
     }
    ],
@@ -1678,11 +1840,11 @@
     {
      "rush": [
       97.5,
-      null
+      92
      ],
      "rec": [
       12.5,
-      null
+      12
      ]
     }
    ],
@@ -1697,7 +1859,11 @@
     {
      "rec": [
       47.5,
-      null
+      31
+     ],
+     "receptions": [
+      null,
+      2.2
      ]
     }
    ],
@@ -1717,6 +1883,25 @@
      "receptions": [
       null,
       3
+     ]
+    }
+   ],
+   [
+    "Tutu Atwell",
+    0,
+    "WR",
+    0.1,
+    0,
+    0.08,
+    0.7,
+    {
+     "rec": [
+      null,
+      19
+     ],
+     "receptions": [
+      null,
+      1.2
      ]
     }
    ],
@@ -1816,7 +2001,7 @@
     }
    ]
   ],
-  "cin-ind": [
+  "nfl-cin-ind": [
    [
     "Joe Burrow",
     0,
@@ -1828,7 +2013,7 @@
     {
      "pass": [
       300.5,
-      null
+      282
      ],
      "rush": [
       null,
@@ -1847,11 +2032,11 @@
     {
      "rush": [
       47.5,
-      null
+      47
      ],
      "rec": [
       26.5,
-      null
+      24
      ]
     }
    ],
@@ -1866,11 +2051,11 @@
     {
      "rec": [
       91.5,
-      null
+      90
      ],
      "receptions": [
       6.5,
-      null
+      6.8
      ]
     }
    ],
@@ -1913,6 +2098,25 @@
     }
    ],
    [
+    "Andrei Iosivas",
+    0,
+    "WR",
+    0.09,
+    0,
+    0.08,
+    0.72,
+    {
+     "rec": [
+      null,
+      20
+     ],
+     "receptions": [
+      null,
+      1.4
+     ]
+    }
+   ],
+   [
     "Anthony Richardson",
     1,
     "QB",
@@ -1942,30 +2146,11 @@
     {
      "rush": [
       77.5,
-      null
+      76
      ],
      "rec": [
       null,
-      14
-     ]
-    }
-   ],
-   [
-    "Michael Pittman Jr.",
-    1,
-    "WR",
-    0.24,
-    0,
-    0.22,
-    0.9,
-    {
-     "rec": [
-      null,
-      56
-     ],
-     "receptions": [
-      null,
-      4.8
+      23
      ]
     }
    ],
@@ -1973,14 +2158,18 @@
     "Alec Pierce",
     1,
     "WR",
-    0.18,
+    0.01,
     0,
     0.16,
     0.82,
     {
      "rec": [
       null,
-      50
+      0
+     ],
+     "receptions": [
+      null,
+      0
      ]
     }
    ],
@@ -2002,25 +2191,63 @@
       4.2
      ]
     }
+   ],
+   [
+    "Anthony Gould",
+    1,
+    "WR",
+    0.09,
+    0,
+    0.06,
+    0.68,
+    {
+     "rec": [
+      null,
+      17
+     ],
+     "receptions": [
+      null,
+      1.0
+     ]
+    }
+   ],
+   [
+    "Ashton Dulin",
+    1,
+    "WR",
+    0.08,
+    0,
+    0.08,
+    0.7,
+    {
+     "rec": [
+      null,
+      15
+     ],
+     "receptions": [
+      null,
+      0.9
+     ]
+    }
    ]
   ],
-  "wsh-min": [
+  "nfl-wsh-min": [
    [
     "Jayden Daniels",
     0,
     "QB",
     0,
-    0.18,
+    0.17,
     0.16,
     0.99,
     {
      "pass": [
       218.5,
-      null
+      196
      ],
      "rush": [
       27.5,
-      null
+      30
      ]
     }
    ],
@@ -2029,13 +2256,13 @@
     0,
     "RB",
     0.07,
-    0.64,
+    0.59,
     0.34,
     0.68,
     {
      "rush": [
       57.5,
-      null
+      50
      ],
      "rec": [
       null,
@@ -2048,7 +2275,7 @@
     0,
     "RB",
     0.13,
-    0.26,
+    0.24,
     0.14,
     0.52,
     {
@@ -2073,11 +2300,11 @@
     {
      "rec": [
       47.5,
-      null
+      48
      ],
      "receptions": [
       4.5,
-      null
+      4.4
      ]
     }
    ],
@@ -2093,6 +2320,10 @@
      "rec": [
       null,
       34
+     ],
+     "receptions": [
+      null,
+      3.7
      ]
     }
    ],
@@ -2107,11 +2338,30 @@
     {
      "rec": [
       40.5,
-      null
+      33
      ],
      "receptions": [
       null,
       4
+     ]
+    }
+   ],
+   [
+    "Treylon Burks",
+    0,
+    "WR",
+    0.13,
+    0,
+    0.1,
+    0.74,
+    {
+     "rec": [
+      null,
+      30
+     ],
+     "receptions": [
+      null,
+      1.7
      ]
     }
    ],
@@ -2180,6 +2430,10 @@
      "rec": [
       40.5,
       39.8
+     ],
+     "receptions": [
+      null,
+      3.2
      ]
     }
    ],
@@ -2201,9 +2455,47 @@
       4.6
      ]
     }
+   ],
+   [
+    "Tai Felton",
+    1,
+    "WR",
+    0.08,
+    0,
+    0.06,
+    0.7,
+    {
+     "rec": [
+      null,
+      11
+     ],
+     "receptions": [
+      null,
+      1.1
+     ]
+    }
+   ],
+   [
+    "Myles Price",
+    1,
+    "WR",
+    0.07,
+    0,
+    0.05,
+    0.68,
+    {
+     "rec": [
+      null,
+      10
+     ],
+     "receptions": [
+      null,
+      1.3
+     ]
+    }
    ]
   ],
-  "tb-atl": [
+  "nfl-tb-atl": [
    [
     "Baker Mayfield",
     0,
@@ -2215,11 +2507,11 @@
     {
      "pass": [
       234.5,
-      null
+      205
      ],
      "rush": [
       14.5,
-      null
+      16
      ]
     }
    ],
@@ -2253,7 +2545,7 @@
     {
      "rec": [
       49.5,
-      null
+      41
      ],
      "receptions": [
       null,
@@ -2291,11 +2583,49 @@
     {
      "rec": [
       32.5,
-      null
+      30
      ],
      "receptions": [
       null,
       3.2
+     ]
+    }
+   ],
+   [
+    "Ted Hurst III",
+    0,
+    "WR",
+    0.14,
+    0,
+    0.12,
+    0.76,
+    {
+     "rec": [
+      null,
+      28
+     ],
+     "receptions": [
+      null,
+      2.0
+     ]
+    }
+   ],
+   [
+    "Tez Johnson",
+    0,
+    "WR",
+    0.11,
+    0,
+    0.08,
+    0.72,
+    {
+     "rec": [
+      null,
+      22
+     ],
+     "receptions": [
+      null,
+      1.3
      ]
     }
    ],
@@ -2310,7 +2640,7 @@
     {
      "pass": [
       212.5,
-      null
+      232
      ]
     }
    ],
@@ -2325,11 +2655,11 @@
     {
      "rush": [
       82.5,
-      null
+      76
      ],
      "rec": [
       26.5,
-      null
+      29
      ],
      "receptions": [
       null,
@@ -2348,11 +2678,11 @@
     {
      "rec": [
       81.5,
-      null
+      78
      ],
      "receptions": [
       6.5,
-      null
+      5.2
      ]
     }
    ],
@@ -2367,11 +2697,11 @@
     {
      "rec": [
       26.5,
-      null
+      40
      ],
      "receptions": [
       1.5,
-      null
+      2.0
      ]
     }
    ],
@@ -2386,16 +2716,16 @@
     {
      "rec": [
       33.5,
-      null
+      30
      ],
      "receptions": [
       3.5,
-      null
+      3.2
      ]
     }
    ]
   ],
-  "car-pit": [
+  "nfl-car-pit": [
    [
     "Bryce Young",
     0,
@@ -2407,7 +2737,7 @@
     {
      "pass": [
       258.5,
-      null
+      272
      ],
      "rush": [
       null,
@@ -2426,11 +2756,11 @@
     {
      "rush": [
       78.5,
-      null
+      92
      ],
      "rec": [
       19.5,
-      null
+      23
      ]
     }
    ],
@@ -2464,7 +2794,11 @@
     {
      "rec": [
       55.5,
-      null
+      54
+     ],
+     "receptions": [
+      null,
+      4.0
      ]
     }
    ],
@@ -2479,11 +2813,49 @@
     {
      "rush": [
       12.5,
-      null
+      16
      ],
      "rec": [
       7.5,
-      null
+      11
+     ]
+    }
+   ],
+   [
+    "Darren Waller",
+    0,
+    "TE",
+    0.14,
+    0,
+    0.16,
+    0.8,
+    {
+     "rec": [
+      null,
+      32
+     ],
+     "receptions": [
+      null,
+      2.6
+     ]
+    }
+   ],
+   [
+    "Tommy Tremble",
+    0,
+    "TE",
+    0.13,
+    0,
+    0.12,
+    0.78,
+    {
+     "rec": [
+      null,
+      29
+     ],
+     "receptions": [
+      null,
+      2.9
      ]
     }
    ],
@@ -2498,7 +2870,7 @@
     {
      "pass": [
       200.5,
-      null
+      182
      ],
      "rush": [
       null,
@@ -2517,7 +2889,7 @@
     {
      "rush": [
       73.5,
-      null
+      58
      ],
      "rec": [
       null,
@@ -2536,7 +2908,7 @@
     {
      "rec": [
       48.5,
-      null
+      48
      ],
      "receptions": [
       null,
@@ -2548,14 +2920,18 @@
     "Calvin Austin III",
     1,
     "WR",
-    0.16,
+    0.01,
     0,
     0.12,
     0.72,
     {
      "rec": [
       null,
-      34
+      0
+     ],
+     "receptions": [
+      null,
+      0
      ]
     }
    ],
@@ -2570,16 +2946,73 @@
     {
      "rec": [
       25.5,
-      null
+      30
      ],
      "receptions": [
       null,
       2.8
      ]
     }
+   ],
+   [
+    "Michael Pittman Jr.",
+    1,
+    "WR",
+    0.08,
+    0,
+    0.06,
+    0.7,
+    {
+     "rec": [
+      null,
+      19
+     ],
+     "receptions": [
+      null,
+      1.7
+     ]
+    }
+   ],
+   [
+    "Roman Wilson",
+    1,
+    "WR",
+    0.13,
+    0,
+    0.1,
+    0.76,
+    {
+     "rec": [
+      null,
+      30
+     ],
+     "receptions": [
+      null,
+      1.9
+     ]
+    }
+   ],
+   [
+    "Darnell Washington",
+    1,
+    "TE",
+    0.1,
+    0,
+    0.12,
+    0.72,
+    {
+     "rec": [
+      null,
+      24
+     ],
+     "receptions": [
+      null,
+      2.0
+     ]
+    }
    ]
   ],
-  "cle-bal": [
+  "nfl-cle-bal": [
    [
     "Shedeur Sanders",
     0,
@@ -2591,7 +3024,7 @@
     {
      "pass": [
       217.5,
-      null
+      222
      ],
      "rush": [
       null,
@@ -2641,14 +3074,18 @@
     "Cedric Tillman",
     0,
     "WR",
-    0.15,
+    0.02,
     0,
     0.16,
     0.72,
     {
      "rec": [
       null,
-      34
+      2
+     ],
+     "receptions": [
+      null,
+      0.2
      ]
     }
    ],
@@ -2672,6 +3109,44 @@
     }
    ],
    [
+    "KC Concepcion Jr.",
+    0,
+    "WR",
+    0.21,
+    0,
+    0.18,
+    0.84,
+    {
+     "rec": [
+      null,
+      49
+     ],
+     "receptions": [
+      null,
+      4.0
+     ]
+    }
+   ],
+   [
+    "Denzel Boston",
+    0,
+    "WR",
+    0.17,
+    0,
+    0.14,
+    0.8,
+    {
+     "rec": [
+      null,
+      41
+     ],
+     "receptions": [
+      null,
+      2.7
+     ]
+    }
+   ],
+   [
     "Jacoby Brissett",
     1,
     "QB",
@@ -2682,7 +3157,7 @@
     {
      "pass": [
       233.5,
-      null
+      244
      ],
      "rush": [
       null,
@@ -2701,7 +3176,7 @@
     {
      "rush": [
       62.5,
-      null
+      56
      ],
      "rec": [
       null,
@@ -2720,7 +3195,7 @@
     {
      "rec": [
       78.5,
-      null
+      78
      ],
      "receptions": [
       null,
@@ -2744,6 +3219,10 @@
      "rec": [
       null,
       38
+     ],
+     "receptions": [
+      null,
+      1.8
      ]
     }
    ],
@@ -2765,9 +3244,28 @@
       3.4
      ]
     }
+   ],
+   [
+    "Ja'Kobi Lane",
+    1,
+    "WR",
+    0.11,
+    0,
+    0.1,
+    0.74,
+    {
+     "rec": [
+      null,
+      24
+     ],
+     "receptions": [
+      null,
+      1.6
+     ]
+    }
    ]
   ],
-  "lac-mia": [
+  "nfl-lac-mia": [
    [
     "Justin Herbert",
     0,
@@ -2826,25 +3324,6 @@
     }
    ],
    [
-    "Keenan Allen",
-    0,
-    "WR",
-    0.2,
-    0,
-    0.18,
-    0.84,
-    {
-     "rec": [
-      null,
-      52
-     ],
-     "receptions": [
-      null,
-      4.6
-     ]
-    }
-   ],
-   [
     "Quentin Johnston",
     0,
     "WR",
@@ -2856,6 +3335,105 @@
      "rec": [
       null,
       48
+     ],
+     "receptions": [
+      null,
+      2.1
+     ]
+    }
+   ],
+   [
+    "David Njoku",
+    0,
+    "TE",
+    0.13,
+    0,
+    0.14,
+    0.76,
+    {
+     "rec": [
+      null,
+      23
+     ],
+     "receptions": [
+      null,
+      2.3
+     ]
+    }
+   ],
+   [
+    "Charlie Kolar",
+    0,
+    "TE",
+    0.1,
+    0,
+    0.1,
+    0.72,
+    {
+     "rec": [
+      null,
+      17
+     ],
+     "receptions": [
+      null,
+      1.8
+     ]
+    }
+   ],
+   [
+    "Oronde Gadsden II",
+    0,
+    "TE",
+    0.09,
+    0,
+    0.1,
+    0.7,
+    {
+     "rec": [
+      null,
+      14
+     ],
+     "receptions": [
+      null,
+      1.6
+     ]
+    }
+   ],
+   [
+    "Tre' Harris",
+    0,
+    "WR",
+    0.15,
+    0,
+    0.12,
+    0.74,
+    {
+     "rec": [
+      null,
+      30
+     ],
+     "receptions": [
+      null,
+      2.5
+     ]
+    }
+   ],
+   [
+    "Malik Willis",
+    1,
+    "QB",
+    0,
+    0.1,
+    0.08,
+    0.9,
+    {
+     "pass": [
+      null,
+      155
+     ],
+     "rush": [
+      null,
+      30
      ]
     }
    ],
@@ -2864,79 +3442,136 @@
     1,
     "QB",
     0,
-    0.05,
+    0.02,
     0.03,
     0.99,
     {
      "pass": [
       null,
-      190
+      20
      ],
      "rush": [
       null,
-      12
+      2
      ]
     }
    ],
    [
-    "Jaylen Waddle",
+    "Ollie Gordon II",
+    1,
+    "RB",
+    0.07,
+    0.52,
+    0.3,
+    0.78,
+    {
+     "rush": [
+      null,
+      55
+     ],
+     "rec": [
+      null,
+      9
+     ]
+    }
+   ],
+   [
+    "Jaylen Wright",
+    1,
+    "RB",
+    0.03,
+    0.18,
+    0.1,
+    0.45,
+    {
+     "rush": [
+      null,
+      14
+     ],
+     "rec": [
+      null,
+      6
+     ]
+    }
+   ],
+   [
+    "Caleb Douglas",
     1,
     "WR",
-    0.26,
-    0,
     0.24,
-    0.88,
+    0,
+    0.2,
+    0.84,
     {
      "rec": [
       null,
-      58
+      52
      ],
      "receptions": [
       null,
-      4.8
+      3.2
      ]
     }
    ],
    [
-    "Tyreek Hill",
-    1,
-    "WR",
-    0.24,
-    0,
-    0.22,
-    0.86,
-    {
-     "rec": [
-      null,
-      56
-     ],
-     "receptions": [
-      null,
-      4.6
-     ]
-    }
-   ],
-   [
-    "Darren Waller",
+    "Greg Dulcich",
     1,
     "TE",
-    0.14,
+    0.17,
     0,
-    0.18,
-    0.7,
+    0.14,
+    0.78,
     {
      "rec": [
       null,
-      32
+      27
      ],
      "receptions": [
       null,
-      3
+      2.8
+     ]
+    }
+   ],
+   [
+    "Chris Bell",
+    1,
+    "WR",
+    0.11,
+    0,
+    0.1,
+    0.72,
+    {
+     "rec": [
+      null,
+      18
+     ],
+     "receptions": [
+      null,
+      1.5
+     ]
+    }
+   ],
+   [
+    "Jalen Tolbert",
+    1,
+    "WR",
+    0.07,
+    0,
+    0.05,
+    0.66,
+    {
+     "rec": [
+      null,
+      9
+     ],
+     "receptions": [
+      null,
+      1.0
      ]
     }
    ]
   ],
-  "ne-nyj": [
+  "nfl-ne-nyj": [
    [
     "Tommy DeVito",
     0,
@@ -2972,21 +3607,6 @@
      "rec": [
       18.5,
       24.2
-     ]
-    }
-   ],
-   [
-    "Kayshon Boutte",
-    0,
-    "WR",
-    0.22,
-    0,
-    0.18,
-    0.82,
-    {
-     "rec": [
-      null,
-      44
      ]
     }
    ],
@@ -3039,7 +3659,7 @@
     {
      "pass": [
       229.5,
-      null
+      216
      ],
      "rush": [
       null,
@@ -3052,7 +3672,7 @@
     1,
     "RB",
     0.12,
-    0.68,
+    0.67,
     0.34,
     0.78,
     {
@@ -3071,7 +3691,7 @@
     1,
     "RB",
     0.07,
-    0.28,
+    0.27,
     0.2,
     0.4,
     {
@@ -3122,9 +3742,28 @@
       3.4
      ]
     }
+   ],
+   [
+    "Adonai Mitchell",
+    1,
+    "WR",
+    0.18,
+    0,
+    0.14,
+    0.8,
+    {
+     "rec": [
+      null,
+      44
+     ],
+     "receptions": [
+      null,
+      2.6
+     ]
+    }
    ]
   ],
-  "ari-no": [
+  "nfl-ari-no": [
    [
     "Carson Beck",
     0,
@@ -3212,7 +3851,7 @@
      ],
      "receptions": [
       7.5,
-      null
+      7.2
      ]
     }
    ],
@@ -3265,7 +3904,7 @@
     {
      "rec": [
       65.5,
-      null
+      85
      ],
      "receptions": [
       null,
@@ -3284,7 +3923,11 @@
     {
      "rec": [
       28.5,
-      null
+      37
+     ],
+     "receptions": [
+      null,
+      3.7
      ]
     }
    ],
@@ -3299,7 +3942,11 @@
     {
      "rec": [
       33.5,
-      null
+      32
+     ],
+     "receptions": [
+      null,
+      3.9
      ]
     }
    ],
@@ -3314,16 +3961,35 @@
     {
      "rec": [
       24.5,
-      null
+      33
      ],
      "receptions": [
       null,
       3
      ]
     }
+   ],
+   [
+    "Noah Fant",
+    1,
+    "TE",
+    0.08,
+    0,
+    0.08,
+    0.7,
+    {
+     "rec": [
+      null,
+      11
+     ],
+     "receptions": [
+      null,
+      1.4
+     ]
+    }
    ]
   ],
-  "ten-lv": [
+  "nfl-ten-lv": [
    [
     "Cam Ward",
     0,
@@ -3335,11 +4001,11 @@
     {
      "pass": [
       242.5,
-      null
+      238
      ],
      "rush": [
       17.5,
-      null
+      17
      ]
     }
    ],
@@ -3354,7 +4020,7 @@
     {
      "rush": [
       75.5,
-      null
+      82
      ],
      "rec": [
       null,
@@ -3373,11 +4039,11 @@
     {
      "rec": [
       81.5,
-      null
+      75
      ],
      "receptions": [
       6.5,
-      null
+      5.0
      ]
     }
    ],
@@ -3385,14 +4051,18 @@
     "Calvin Ridley",
     0,
     "WR",
-    0.19,
+    0.06,
     0,
     0.18,
     0.84,
     {
      "rec": [
       null,
-      46
+      15
+     ],
+     "receptions": [
+      null,
+      1.0
      ]
     }
    ],
@@ -3407,11 +4077,49 @@
     {
      "rec": [
       null,
-      30
+      25
      ],
      "receptions": [
       null,
       2.8
+     ]
+    }
+   ],
+   [
+    "Elic Ayomanor",
+    0,
+    "WR",
+    0.15,
+    0,
+    0.14,
+    0.8,
+    {
+     "rec": [
+      null,
+      32
+     ],
+     "receptions": [
+      null,
+      2.4
+     ]
+    }
+   ],
+   [
+    "Chimere Dike",
+    0,
+    "WR",
+    0.1,
+    0,
+    0.08,
+    0.72,
+    {
+     "rec": [
+      null,
+      20
+     ],
+     "receptions": [
+      null,
+      2.2
      ]
     }
    ],
@@ -3449,7 +4157,7 @@
      ],
      "rec": [
       null,
-      20
+      44
      ]
     }
    ],
@@ -3464,11 +4172,15 @@
     {
      "rec": [
       28.5,
-      null
+      46
      ],
      "rush": [
       null,
       3
+     ],
+     "receptions": [
+      null,
+      3.0
      ]
     }
    ],
@@ -3511,7 +4223,7 @@
     }
    ]
   ],
-  "sf-kc": [
+  "nfl-sf-kc": [
    [
     "Brock Purdy",
     0,
@@ -3589,6 +4301,67 @@
      "receptions": [
       null,
       4.2
+     ]
+    }
+   ],
+   [
+    "Keenan Allen",
+    0,
+    "WR",
+    0.17,
+    0,
+    0.14,
+    0.86,
+    {
+     "rec": [
+      null,
+      41
+     ],
+     "receptions": [
+      null,
+      3.8
+     ]
+    }
+   ],
+   [
+    "Mike Evans",
+    0,
+    "WR",
+    0.22,
+    0,
+    0.24,
+    0.84,
+    {
+     "rec": [
+      null,
+      60
+     ],
+     "receptions": [
+      null,
+      3.9
+     ]
+    }
+   ],
+   [
+    "Deebo Samuel",
+    0,
+    "WR",
+    0.18,
+    0.06,
+    0.18,
+    0.8,
+    {
+     "rec": [
+      null,
+      42
+     ],
+     "receptions": [
+      null,
+      3.5
+     ],
+     "rush": [
+      null,
+      16
      ]
     }
    ],
@@ -3686,9 +4459,47 @@
       4.2
      ]
     }
+   ],
+   [
+    "Xavier Worthy",
+    1,
+    "WR",
+    0.15,
+    0,
+    0.12,
+    0.78,
+    {
+     "rec": [
+      null,
+      27
+     ],
+     "receptions": [
+      null,
+      2.7
+     ]
+    }
+   ],
+   [
+    "Noah Gray",
+    1,
+    "TE",
+    0.11,
+    0,
+    0.12,
+    0.76,
+    {
+     "rec": [
+      null,
+      20
+     ],
+     "receptions": [
+      null,
+      2.5
+     ]
+    }
    ]
   ],
-  "jax-dal": [
+  "nfl-jax-dal": [
    [
     "Quinn Ewers",
     0,
@@ -3719,7 +4530,7 @@
     {
      "rush": [
       65.5,
-      null
+      63
      ],
      "rec": [
       null,
@@ -3795,11 +4606,11 @@
     {
      "pass": [
       257.5,
-      null
+      258
      ],
      "rush": [
       9.5,
-      null
+      13
      ]
     }
    ],
@@ -3833,11 +4644,11 @@
     {
      "rec": [
       90.5,
-      null
+      94
      ],
      "receptions": [
       7.5,
-      null
+      7.2
      ]
     }
    ],
@@ -3856,7 +4667,7 @@
      ],
      "receptions": [
       5.5,
-      null
+      5.3
      ]
     }
    ],
@@ -3871,7 +4682,7 @@
     {
      "rec": [
       null,
-      42
+      20
      ],
      "receptions": [
       null,
@@ -3880,7 +4691,7 @@
     }
    ]
   ],
-  "nyg-det": [
+  "nfl-nyg-det": [
    [
     "J.J. McCarthy",
     0,
@@ -3892,11 +4703,11 @@
     {
      "pass": [
       214.5,
-      null
+      188
      ],
      "rush": [
       13.5,
-      null
+      14
      ]
     }
    ],
@@ -3905,13 +4716,13 @@
     0,
     "RB",
     0.11,
-    0.64,
+    0.63,
     0.36,
     0.72,
     {
      "rush": [
       51.5,
-      null
+      60
      ],
      "rec": [
       null,
@@ -3924,17 +4735,17 @@
     0,
     "RB",
     0.08,
-    0.28,
+    0.27,
     0.12,
     0.44,
     {
      "rush": [
       21.5,
-      null
+      16
      ],
      "rec": [
       7.5,
-      null
+      8
      ]
     }
    ],
@@ -3949,7 +4760,7 @@
     {
      "rec": [
       61.5,
-      null
+      70
      ],
      "receptions": [
       null,
@@ -3968,11 +4779,30 @@
     {
      "rec": [
       49.5,
-      null
+      54
      ],
      "receptions": [
       4.5,
-      null
+      5.1
+     ]
+    }
+   ],
+   [
+    "Malachi Fields",
+    0,
+    "WR",
+    0.16,
+    0,
+    0.12,
+    0.78,
+    {
+     "rec": [
+      null,
+      37
+     ],
+     "receptions": [
+      null,
+      2.1
      ]
     }
    ],
@@ -4045,6 +4875,10 @@
      "rec": [
       50.5,
       64.5
+     ],
+     "receptions": [
+      null,
+      3.8
      ]
     }
    ],
@@ -4068,7 +4902,7 @@
     }
    ]
   ],
-  "det-atl": [
+  "nba-det-atl": [
    [
     "Daniss Jenkins",
     0,
@@ -4518,7 +5352,7 @@
     null
    ]
   ],
-  "cha-orl": [
+  "nba-cha-orl": [
    [
     "Naz Reid",
     0,
@@ -4968,7 +5802,7 @@
     null
    ]
   ],
-  "cle-was": [
+  "nba-cle-was": [
    [
     "Donovan Mitchell",
     0,
@@ -5418,7 +6252,7 @@
     null
    ]
   ],
-  "por-bos": [
+  "nba-por-bos": [
    [
     "Deni Avdija",
     0,
@@ -5868,7 +6702,7 @@
     null
    ]
   ],
-  "sas-bkn": [
+  "nba-sas-bkn": [
    [
     "Victor Wembanyama",
     0,
@@ -6318,7 +7152,7 @@
     null
    ]
   ],
-  "chi-mia": [
+  "nba-chi-mia": [
    [
     "Norman Powell",
     0,
@@ -6768,7 +7602,7 @@
     null
    ]
   ],
-  "uta-nyk": [
+  "nba-uta-nyk": [
    [
     "Keyonte George",
     0,
@@ -7218,7 +8052,7 @@
     null
    ]
   ],
-  "tor-mem": [
+  "nba-tor-mem": [
    [
     "RJ Barrett",
     0,
@@ -7668,7 +8502,7 @@
     null
    ]
   ],
-  "min-mil": [
+  "nba-min-mil": [
    [
     "LaMelo Ball",
     0,
@@ -8118,7 +8952,7 @@
     null
    ]
   ],
-  "okc-nop": [
+  "nba-okc-nop": [
    [
     "Shai Gilgeous-Alexander",
     0,
@@ -8568,7 +9402,7 @@
     null
    ]
   ],
-  "ind-phx": [
+  "nba-ind-phx": [
    [
     "Pascal Siakam",
     0,
@@ -9018,7 +9852,7 @@
     null
    ]
   ],
-  "den-lal": [
+  "nba-den-lal": [
    [
     "Jamal Murray",
     0,
@@ -9468,7 +10302,7 @@
     null
    ]
   ],
-  "dal-sac": [
+  "nba-dal-sac": [
    [
     "Cooper Flagg",
     0,
@@ -9918,7 +10752,7 @@
     null
    ]
   ],
-  "gsw-lac": [
+  "nba-gsw-lac": [
    [
     "Yaxel Lendeborg",
     0,
@@ -10368,7 +11202,7 @@
     null
    ]
   ],
-  "ula-jvst": [
+  "cfb-ula-jvst": [
    [
     "Lunch Winfield",
     0,
@@ -10427,6 +11261,82 @@
     }
    ],
    [
+    "KeDarius Wade",
+    0,
+    "WR",
+    0.2,
+    0,
+    0.16,
+    0.82,
+    {
+     "rec": [
+      null,
+      34
+     ],
+     "receptions": [
+      null,
+      1.7
+     ]
+    }
+   ],
+   [
+    "Trenton Chaney",
+    0,
+    "WR",
+    0.15,
+    0,
+    0.1,
+    0.78,
+    {
+     "rec": [
+      null,
+      26
+     ],
+     "receptions": [
+      null,
+      2.1
+     ]
+    }
+   ],
+   [
+    "Caden Jensen",
+    0,
+    "TE",
+    0.15,
+    0,
+    0.12,
+    0.8,
+    {
+     "rec": [
+      null,
+      26
+     ],
+     "receptions": [
+      null,
+      2.1
+     ]
+    }
+   ],
+   [
+    "Brock Chappell",
+    0,
+    "TE",
+    0.11,
+    0,
+    0.08,
+    0.74,
+    {
+     "rec": [
+      null,
+      18
+     ],
+     "receptions": [
+      null,
+      1.8
+     ]
+    }
+   ],
+   [
     "Jack Moran",
     1,
     "QB",
@@ -10437,7 +11347,7 @@
     {
      "pass": [
       null,
-      25
+      105
      ],
      "rush": [
       null,
@@ -10503,7 +11413,7 @@
     }
    ]
   ],
-  "utsa-af": [
+  "cfb-utsa-af": [
    [
     "Owen McCown",
     0,
@@ -10581,6 +11491,63 @@
     }
    ],
    [
+    "Mekhi Anderson",
+    0,
+    "WR",
+    0.2,
+    0,
+    0.16,
+    0.82,
+    {
+     "rec": [
+      null,
+      38
+     ],
+     "receptions": [
+      null,
+      3.0
+     ]
+    }
+   ],
+   [
+    "David Amador II",
+    0,
+    "WR",
+    0.21,
+    0,
+    0.14,
+    0.84,
+    {
+     "rec": [
+      null,
+      38
+     ],
+     "receptions": [
+      null,
+      4.5
+     ]
+    }
+   ],
+   [
+    "DJ Allen Jr.",
+    0,
+    "WR",
+    0.18,
+    0,
+    0.16,
+    0.8,
+    {
+     "rec": [
+      null,
+      40
+     ],
+     "receptions": [
+      null,
+      3.0
+     ]
+    }
+   ],
+   [
     "Evan Medders",
     1,
     "QB",
@@ -10619,7 +11586,7 @@
     1,
     "WR",
     0.15,
-    0,
+    0.05,
     0.1,
     0.6,
     {
@@ -10636,9 +11603,47 @@
       14
      ]
     }
+   ],
+   [
+    "Simon Kibbee",
+    1,
+    "TE",
+    0.14,
+    0,
+    0.14,
+    0.76,
+    {
+     "rec": [
+      null,
+      15
+     ],
+     "receptions": [
+      null,
+      1.0
+     ]
+    }
+   ],
+   [
+    "Adam Hrynciw",
+    1,
+    "WR",
+    0.13,
+    0,
+    0.1,
+    0.68,
+    {
+     "rec": [
+      null,
+      15
+     ],
+     "receptions": [
+      null,
+      0.8
+     ]
+    }
    ]
   ],
-  "stan-orsu": [
+  "cfb-stan-orsu": [
    [
     "Davis Warren",
     0,
@@ -10716,6 +11721,44 @@
     }
    ],
    [
+    "Benji Blackburn",
+    0,
+    "TE",
+    0.17,
+    0,
+    0.16,
+    0.82,
+    {
+     "rec": [
+      null,
+      36
+     ],
+     "receptions": [
+      null,
+      3.6
+     ]
+    }
+   ],
+   [
+    "JonAnthony Hall",
+    0,
+    "WR",
+    0.13,
+    0,
+    0.1,
+    0.74,
+    {
+     "rec": [
+      null,
+      27
+     ],
+     "receptions": [
+      null,
+      1.5
+     ]
+    }
+   ],
+   [
     "Maalik Murphy",
     1,
     "QB",
@@ -10726,7 +11769,7 @@
     {
      "pass": [
       null,
-      362
+      212
      ],
      "rush": [
       null,
@@ -10792,7 +11835,7 @@
     }
    ]
   ],
-  "lib-nm": [
+  "cfb-lib-nm": [
    [
     "Deshawn Purdie",
     0,
@@ -10870,6 +11913,44 @@
     }
    ],
    [
+    "Jamari Person",
+    0,
+    "WR",
+    0.19,
+    0,
+    0.14,
+    0.8,
+    {
+     "rec": [
+      null,
+      38
+     ],
+     "receptions": [
+      null,
+      2.3
+     ]
+    }
+   ],
+   [
+    "Darius Copeland",
+    0,
+    "WR",
+    0.15,
+    0,
+    0.12,
+    0.76,
+    {
+     "rec": [
+      null,
+      31
+     ],
+     "receptions": [
+      null,
+      1.9
+     ]
+    }
+   ],
+   [
     "Luke Moga",
     1,
     "QB",
@@ -10925,9 +12006,47 @@
       3.4
      ]
     }
+   ],
+   [
+    "Cade Keith",
+    1,
+    "TE",
+    0.2,
+    0,
+    0.16,
+    0.82,
+    {
+     "rec": [
+      null,
+      38
+     ],
+     "receptions": [
+      null,
+      3.0
+     ]
+    }
+   ],
+   [
+    "DJ Darling",
+    1,
+    "WR",
+    0.13,
+    0,
+    0.1,
+    0.72,
+    {
+     "rec": [
+      null,
+      23
+     ],
+     "receptions": [
+      null,
+      1.2
+     ]
+    }
    ]
   ],
-  "wyo-tul": [
+  "cfb-wyo-tul": [
    [
     "Tyler Hughes",
     0,
@@ -10997,6 +12116,44 @@
      "receptions": [
       null,
       2.3
+     ]
+    }
+   ],
+   [
+    "Jake Wilson",
+    0,
+    "TE",
+    0.16,
+    0,
+    0.12,
+    0.78,
+    {
+     "rec": [
+      null,
+      26
+     ],
+     "receptions": [
+      null,
+      2.1
+     ]
+    }
+   ],
+   [
+    "Charlie Coenen",
+    0,
+    "WR",
+    0.09,
+    0,
+    0.06,
+    0.7,
+    {
+     "rec": [
+      null,
+      13
+     ],
+     "receptions": [
+      null,
+      1.3
      ]
     }
    ],
@@ -11075,9 +12232,66 @@
       3.8
      ]
     }
+   ],
+   [
+    "Anthony Brown-Stephens",
+    1,
+    "WR",
+    0.15,
+    0,
+    0.12,
+    0.78,
+    {
+     "rec": [
+      null,
+      28
+     ],
+     "receptions": [
+      null,
+      2.7
+     ]
+    }
+   ],
+   [
+    "Bredell Richardson",
+    1,
+    "WR",
+    0.1,
+    0,
+    0.08,
+    0.72,
+    {
+     "rec": [
+      null,
+      16
+     ],
+     "receptions": [
+      null,
+      1.6
+     ]
+    }
+   ],
+   [
+    "Zycarl Lewis Jr.",
+    1,
+    "WR",
+    0.1,
+    0,
+    0.1,
+    0.74,
+    {
+     "rec": [
+      null,
+      18
+     ],
+     "receptions": [
+      null,
+      1.5
+     ]
+    }
    ]
   ],
-  "sdsu-unlv": [
+  "cfb-sdsu-unlv": [
    [
     "Stone Saunders",
     0,
@@ -11132,6 +12346,63 @@
      "receptions": [
       null,
       3.1
+     ]
+    }
+   ],
+   [
+    "Jaylon Hawkins",
+    0,
+    "WR",
+    0.22,
+    0,
+    0.18,
+    0.84,
+    {
+     "rec": [
+      null,
+      44
+     ],
+     "receptions": [
+      null,
+      2.7
+     ]
+    }
+   ],
+   [
+    "Jordan Napier",
+    0,
+    "WR",
+    0.1,
+    0,
+    0.08,
+    0.72,
+    {
+     "rec": [
+      null,
+      16
+     ],
+     "receptions": [
+      null,
+      1.7
+     ]
+    }
+   ],
+   [
+    "Bert Emanuel Jr.",
+    0,
+    "WR",
+    0.11,
+    0,
+    0.1,
+    0.74,
+    {
+     "rec": [
+      null,
+      20
+     ],
+     "receptions": [
+      null,
+      1.6
      ]
     }
    ],
@@ -11191,10 +12462,67 @@
       2.4
      ]
     }
+   ],
+   [
+    "Taeshaun Lyons",
+    1,
+    "WR",
+    0.19,
+    0,
+    0.16,
+    0.82,
+    {
+     "rec": [
+      null,
+      37
+     ],
+     "receptions": [
+      null,
+      3.0
+     ]
+    }
+   ],
+   [
+    "Taz Reddicks",
+    1,
+    "WR",
+    0.14,
+    0,
+    0.1,
+    0.76,
+    {
+     "rec": [
+      null,
+      28
+     ],
+     "receptions": [
+      null,
+      1.8
+     ]
+    }
+   ],
+   [
+    "Keyan Burnett",
+    1,
+    "TE",
+    0.11,
+    0,
+    0.14,
+    0.78,
+    {
+     "rec": [
+      null,
+      20
+     ],
+     "receptions": [
+      null,
+      1.7
+     ]
+    }
    ]
   ]
  },
- "sharpSrc": "Lines refreshed Wed Dec 23, 2026 morning CT: NBA via BetMGM (openings FanDuel first-tracked); NFL Week 16 via bet365 / SportsbookReview / VegasInsider (Dec 23); CFB bowls Dec 23-24 consensus. DraftKings spread bet % published for all 16 NFL games (EducatedBets Dec 23 snapshot) \u2014 six games flag 80%+ of bets on one side: CIN 87%, CAR 82%, CLE 92%, NE 94%, SF 83%, DET 85%. Circa splits published only for HOU-PHI (PHI 98% of spread money) and GB-CHI (CHI 95% of money). NBA bet/money splits and Circa splits were not published for this board; bowl splits not published. NHL: no games Wed Dec 23 \u2014 league holiday break Dec 23-25, play resumes Dec 26.",
+ "sharpSrc": "Lines refreshed Wed Dec 23, 2026 morning CT: NBA via BetMGM (openings FanDuel first-tracked); NFL Week 16 via bet365 / SportsbookReview / VegasInsider (Dec 23); CFB bowls Dec 23-24 consensus. DraftKings spread bet % published for all 16 NFL games (EducatedBets Dec 23 snapshot) \u2014 six games flag 80%+ of bets on one side: CIN 87%, CAR 82%, CLE 92%, NE 94%, SF 83%, DET 85%. Circa splits published only for HOU-PHI (PHI 97% of spread money) and GB-CHI (CHI 95% of money). NBA bet/money splits and Circa splits were not published for this board; bowl splits not published. NHL: no games Wed Dec 23 \u2014 league holiday break Dec 23-25, play resumes Dec 26.",
  "sharp": {
   "nba-hou-phi": {
    "ls": 6.5,
@@ -11216,7 +12544,7 @@
    "openTot": 227.5,
    "note": "Houston Rockets (21-8) at Philadelphia 76ers (19-10). Philadelphia +6.5, total 224.5, ML Houston -235 / Philadelphia +195. BIG move toward Houston: Philadelphia opened +3.5 and is now +6.5, and the total has dropped from 227.5 to 224.5. Injuries: Houston is without Jabari Smith Jr. (ankle); Tari Eason (toe) and Marcus Smart (back) are questionable. Philadelphia is without LeBron James (back), Joel Embiid (ankle) and Ariel Hukporti (Achilles). Bet/money splits, Circa splits, BPM and posted player props not published in the Dec 23 morning sources \u2014 the pool runs on usage/minutes and season-average projections with BPM left neutral (not published). No 80%+ bets flag is verified for the NBA today."
   },
-  "gb-chi": {
+  "nfl-gb-chi": {
    "ls": -3.5,
    "lt": 48.5,
    "sp": [
@@ -11236,7 +12564,7 @@
    "openTot": null,
    "note": "Spread flat; TOTAL -1.0 to 48.5; ML toward GB. GB: Josh Jacobs limited (illness/finger), Christian Watson limited (quad, new); IR Kraft/Musgrave/Reed/Cooper. CHI: Colston Loveland limited (MCL, chance to play), Kyler Gordon expected out; IR Kmet/Bush. Splits (DraftKings, Dec 23 morning): DK CHI 64% bets / 63% money; Circa money CHI 95% (WiseguyTeam)"
   },
-  "buf-den": {
+  "nfl-buf-den": {
    "ls": 3,
    "lt": 52.5,
    "sp": [
@@ -11256,7 +12584,7 @@
    "openTot": 47.5,
    "note": "DEN +3.5 -> +3 (BUF -3); TOTAL +1.0 to 52.5; ML flat. BUF: Greg Rousseau limited (knee, inactive last 2), Landon Jackson DNP (concussion). DEN: Alex Singleton DNP, Jonathon Cooper DNP, McGlinchey limited (all ankle). Splits (DraftKings, Dec 23 morning): DK BUF 73% bets / 70% money; Circa not published"
   },
-  "lar-sea": {
+  "nfl-lar-sea": {
    "ls": -3.5,
    "lt": 40.5,
    "sp": [
@@ -11276,7 +12604,7 @@
    "openTot": null,
    "note": "Matches board; ML slightly toward LAR at some books. LAR: Puka Nacua IR (MCL surgery, OUT - not in pool, correct); Davante Adams designated to return from IR, limited, possible reduced snaps (not in pool); Myles Garrett DNP. SEA: Zach Charbonnet DNP (concussion) - in pool, QUESTIONABLE; DeMarcus Lawrence returning/full. Splits (DraftKings, Dec 23 morning): DK LAR +3.5 64% bets / 75% money; Circa not published"
   },
-  "cin-ind": {
+  "nfl-cin-ind": {
    "ls": 7,
    "lt": 53.5,
    "sp": [
@@ -11296,7 +12624,7 @@
    "openTot": null,
    "note": "IND +7.5 -> +7; total flat; ML toward IND. CIN: Joe Burrow limited (ribs) - in pool; Chase Brown limited (ankle), Rapoport 'in real doubt' - in pool, QUESTIONABLE. IND: Sauce Gardner IR (neck, season), Grover Stewart IR, Alec Pierce IR/out. Splits (DraftKings, Dec 23 morning): DK CIN -7 87% bets / 77% money - 80%+ FLAG on CIN"
   },
-  "wsh-min": {
+  "nfl-wsh-min": {
    "ls": -7,
    "lt": 42.5,
    "sp": [
@@ -11316,7 +12644,7 @@
    "openTot": null,
    "note": "MIN -6.5 -> -7; TOTAL +1.0 to 42.5; ML strengthened to MIN (range WSH +255/+263, MIN -315/-334). WSH: Stefon Diggs DNP (knee/foot) - in pool, QUESTIONABLE; Treylon Burks longshot; IR McLaurin/Tunsil/Payne; Jayden Daniels full. MIN: Aaron Jones limited, Hockenson limited (chest) - in pool. Splits (DraftKings, Dec 23 morning): DK MIN 72% bets / 92% money - money divergence, bets under 80%; Circa not published"
   },
-  "tb-atl": {
+  "nfl-tb-atl": {
    "ls": 3,
    "lt": 42.5,
    "sp": [
@@ -11336,7 +12664,7 @@
    "openTot": null,
    "note": "TB -2.5 -> -3 (board home spread +2.5 -> +3); total flat; ML toward ATL (TB -150/-153). TB: Bucky Irving TBD (ankle/personal, inactive Wk15) - in pool; Wirfs TBD, Winfield Jr. TBD. ATL: Bijan Robinson day-to-day (knee, nothing structural), Drake London concussion protocol; Michael Penix Jr. IR - reports say Daniel Jones to start over Andy Dalton at QB. Splits (DraftKings, Dec 23 morning): DK ATL +3 72% bets but only 15% money; TB -3 28% bets / 85% money (+57 gap, biggest sharp-money gap of week); Circa not published Reports say Daniel Jones may start over Andy Dalton for Atlanta \u2014 unconfirmed at refresh time; pool unchanged pending confirmation."
   },
-  "car-pit": {
+  "nfl-car-pit": {
    "ls": 3,
    "lt": 42.5,
    "sp": [
@@ -11356,7 +12684,7 @@
    "openTot": null,
    "note": "CAR favored more: board PIT home +1.5 -> CAR -3 at PIT (home spread +3); TOTAL -1.0 to 42.5 (some books 43.5->42.5, range CAR -1.5 to -3). PIT: QB Mason Rudolph OUT (Grade 3 hamstring, multiple weeks) - Will Howard starts. Keeanu Benton TBD (leg, boot/crutches). CAR: Jaycee Horn and Ikem Ekwonu designated to return / look ready; Taylor Moton IR. Splits (DraftKings, Dec 23 morning): DK CAR -3 82% bets / 95% money - 80%+ FLAG on CAR; Circa not published QB change: Mason Rudolph OUT, Will Howard starts (pool updated)."
   },
-  "cle-bal": {
+  "nfl-cle-bal": {
    "ls": -2.5,
    "lt": 40.5,
    "sp": [
@@ -11376,7 +12704,7 @@
    "openTot": null,
    "note": "Essentially matches board (VegasInsider -3 is only 0.5 outlier). BAL: Lamar Jackson IR (thumb surgery) and Tyler Huntley IR - Jacoby Brissett starts (already in pool, correct); Wiggins/Rosengarten concussion TBD. CLE: Quinshon Judkins TBD (concussion, inactive last 2) - in pool; Shedeur Sanders starter. Splits (DraftKings, Dec 23 morning): DK CLE +3 92% bets / 96% money - 80%+ FLAG on CLE (SportsBettingDime Dec 21: CLE 89% of ATS money, consistent); Circa not published"
   },
-  "lac-mia": {
+  "nfl-lac-mia": {
    "ls": 4.5,
    "lt": 41.5,
    "sp": [
@@ -11394,9 +12722,9 @@
    "circa": null,
    "openSp": null,
    "openTot": null,
-   "note": "Spread/total match board; ML toward MIA at VegasInsider (Covers/BetMGM -225/+188 closer to board). MIA: De'Von Achane IR (ACL, season - not in pool, correct), Malik Washington IR, Zach Sieler IR; Jaylen Wright day-to-day. LAC: Kimani Vidal TBD (MCL) - in pool; Slater/Biadasz IR; Daiyan Henley TBD. Splits (DraftKings, Dec 23 morning): DK LAC -4.5 49% bets / 86% money - sharp-money divergence, NOT a bets flag; Circa not published"
+   "note": "Spread/total match board; ML toward MIA at VegasInsider (Covers/BetMGM -225/+188 closer to board). MIA: De'Von Achane IR (ACL, season - not in pool, correct), Malik Washington IR, Zach Sieler IR; Jaylen Wright day-to-day. LAC: Kimani Vidal TBD (MCL) - in pool; Slater/Biadasz IR; Daiyan Henley TBD. Splits (DraftKings, Dec 23 morning): DK LAC -4.5 49% bets / 86% money - sharp-money divergence, NOT a bets flag; Circa not published QB update Dec 23: Malik Willis activated and CONFIRMED starting Dec 27 (head coach Jeff Hafley); Kyle McCord reverts to QB2 - pool re-based to Willis (pass 155 / rush 30), McCord mop-up only. MIA RBs: Ollie Gordon II (ankle, limited Dec 23, trending active) and Jaylen Wright (shoulder, questionable) both pooled at shaded projections; Achane IR (torn ACL) correctly out. Tyreek Hill cut (failed physical) and removed from pool."
   },
-  "ne-nyj": {
+  "nfl-ne-nyj": {
    "ls": -1.5,
    "lt": 40.5,
    "sp": [
@@ -11416,7 +12744,7 @@
    "openTot": null,
    "note": "BIGGEST MOVE vs board: NYJ -3.5 -> -1.5 (VegasInsider) to -2.5 (other books); ML moved sharply toward NE (NE +107/+111, NYJ -126/-132); total flat. NE: QB Drake Maye OUT (fractured fibula) - Tommy DeVito starts, 5th straight (already in pool, correct); A.J. Brown IR, Landry PUP, Onwenu IR; Henderson TBD. NYJ: only Dylan Parham (knee) TBD listed major. Splits (DraftKings, Dec 23 morning): DK NE +1.5 94% bets / 99% money - 80%+ FLAG on NE, most lopsided side of week (corroborated 90-94% bets); Circa not published"
   },
-  "ari-no": {
+  "nfl-ari-no": {
    "ls": -6,
    "lt": 44.5,
    "sp": [
@@ -11436,7 +12764,7 @@
    "openTot": null,
    "note": "NO -5.5 -> -6 / -6.5; total and ML match board. NO: QB Tyler Shough OUT (shoulder AC) - Spencer Rattler starts (already in pool, correct). ARI: QB Kedon Slovis will NOT start (abdomen/day-to-day, coach said not injury-related) - Carson Beck starts; IR Conner/Wilson/Paris Johnson/Minshew. Splits (DraftKings, Dec 23 morning): DK ARI +6 57% bets / 55% money - near even, no flag; Circa not published QB change: Carson Beck starts over Kedon Slovis (pool updated)."
   },
-  "ten-lv": {
+  "nfl-ten-lv": {
    "ls": -2.5,
    "lt": 51.5,
    "sp": [
@@ -11456,7 +12784,7 @@
    "openTot": null,
    "note": "NO MOVE - matches board on all three markets. LV: Maxx Crosby TBD (shoulder, imaging), Jack Bech TBD (concussion). TEN: Carnell Tate week-to-week (ankle) - in pool, QUESTIONABLE; IR Wan'Dale Robinson/Chimere Dike. Splits (DraftKings, Dec 23 morning): DK dead even TEN 50% bets / 43% money, LV 50%/57%; Circa not published"
   },
-  "sf-kc": {
+  "nfl-sf-kc": {
    "ls": 2.5,
    "lt": 47.5,
    "sp": [
@@ -11476,7 +12804,7 @@
    "openTot": null,
    "note": "SPLIT MARKET: bet365/SBR exactly board (no move); VegasInsider/AskKelly show SF -3, total 46.5, ML SF -181/KC +152. Report as range SF -2.5 to -3, total 46.5-47.5. SF: Ricky Pearsall IR (season) - IN POOL, material; Mike Evans TBD (Achilles), Deebo Samuel TBD (shoulder). KC: Anudike-Uzomah TBD, Jaylon Moore TBD; IR Simmons/Thornton. Splits (DraftKings, Dec 23 morning): DK SF -3 83% bets / 83% money - 80%+ FLAG on SF; Circa not published Ricky Pearsall (IR, season) removed from the pool. Market split: bet365/SBR match this line; VegasInsider showed SF -3 / total 46.5."
   },
-  "jax-dal": {
+  "nfl-jax-dal": {
    "ls": 3.5,
    "lt": 54.5,
    "sp": [
@@ -11496,7 +12824,7 @@
    "openTot": null,
    "note": "NO MOVE - matches board exactly on all three. JAX: Trevor Lawrence TBD (concussion protocol, missed Wk15; team optimistic, expected back at practice) - pool carries Quinn Ewers only, watch: if Lawrence returns pool needs him. OL: Walker Little, Anton Harrison, Van Lanen all IR. DAL: Jake Ferguson TBD (knee, inactive Wk15) - in pool; Bland IR. Splits (DraftKings, Dec 23 morning): DK JAX -3.5 64% bets / 80% money - bets under 80%, no bets flag; Circa not published Trevor Lawrence (concussion) optimistic to return; pool carries Quinn Ewers \u2014 recheck before kickoff."
   },
-  "nyg-det": {
+  "nfl-nyg-det": {
    "ls": -5.5,
    "lt": 50.5,
    "sp": [
@@ -11516,7 +12844,7 @@
    "openTot": null,
    "note": "DET -6.5 -> -5.5; TOTAL +1.0 to 50.5; ML toward NYG (bet365 +210/-260). DET: Amon-Ra St. Brown TBD (ribs, may go to game time) - in pool, QUESTIONABLE; Isiah Pacheco TBD; IR Hutchinson (ACL, season), Penei Sewell, Jack Campbell. NYG: Jaxson Dart IR (knee surgery) - J.J. McCarthy starter (already in pool, correct). Splits (DraftKings, Dec 23 morning): DK DET -5.5 85% bets / 92% money - 80%+ FLAG on DET (CLEATZ Dec 22: 86% bets at -6, consistent); Circa not published"
   },
-  "det-atl": {
+  "nba-det-atl": {
    "ls": -1.5,
    "lt": 219.5,
    "sp": [
@@ -11536,7 +12864,7 @@
    "openTot": 217.5,
    "note": "Detroit Pistons (17-12) at Atlanta Hawks (17-11), State Farm Arena. Atlanta -1.5 (opened -1.5), total 219.5 (opened 217.5), ML Detroit +105 / Atlanta -130. Injuries: Cade Cunningham and Jalen Duren OUT for Detroit; Jalen Johnson and CJ McCollum OUT for Atlanta \u2014 all excluded from the pools. Bet/money splits and Circa splits were not published in sources for this board \u2014 splits set to null, Circa null. BPM and posted player props not published \u2014 pools run on usage/minutes and 2026-27 season-average projections (rounded to nearest 0.5) with BPM left null. No 80%+ bets flag is verified for these games."
   },
-  "cha-orl": {
+  "nba-cha-orl": {
    "ls": -3.5,
    "lt": 208.5,
    "sp": [
@@ -11556,7 +12884,7 @@
    "openTot": 205.5,
    "note": "Charlotte Hornets (10-18) at Orlando Magic (15-13), Kia Center. Orlando -3.5 (opened -2.5), total 208.5 (opened 205.5), ML Charlotte +130 / Orlando -155. Injuries: Kon Knueppel and Moussa Diabate OUT for Charlotte; Franz Wagner and Paolo Banchero OUT for Orlando \u2014 all excluded from the pools. Bet/money splits and Circa splits were not published in sources for this board \u2014 splits set to null, Circa null. BPM and posted player props not published \u2014 pools run on usage/minutes and 2026-27 season-average projections (rounded to nearest 0.5) with BPM left null. No 80%+ bets flag is verified for these games."
   },
-  "cle-was": {
+  "nba-cle-was": {
    "ls": 7.5,
    "lt": 227.5,
    "sp": [
@@ -11576,7 +12904,7 @@
    "openTot": 226.5,
    "note": "Cleveland Cavaliers (13-17) at Washington Wizards (11-19), Capital One Arena. Washington +7.5 (home spread 7.5, opened 7.5), total 227.5 (opened 226.5), ML Cleveland -300 / Washington +250. Injuries: Nae'Qwan Tomlin OUT for Cleveland, Peyton Watson and Jaylon Tyson questionable; Jamir Watkins, Justin Champagnie and Tristan Vukcevic OUT for Washington. Trae Young and Anthony Davis are both on Washington in 2026-27. Bet/money splits and Circa splits were not published in sources for this board \u2014 splits set to null, Circa null. BPM and posted player props not published \u2014 pools run on usage/minutes and 2026-27 season-average projections (rounded to nearest 0.5) with BPM left null. No 80%+ bets flag is verified for these games."
   },
-  "por-bos": {
+  "nba-por-bos": {
    "ls": -9.5,
    "lt": 216.5,
    "sp": [
@@ -11596,7 +12924,7 @@
    "openTot": 218.5,
    "note": "Portland Trail Blazers (17-12) at Boston Celtics (21-8), TD Garden. Boston -9.5 (opened -9.5), total 216.5 (opened 218.5), ML Portland +320 / Boston -400. Injuries: Damian Lillard, Shaedon Sharpe and Vit Krejci OUT for Portland, Ja Morant DOUBTFUL (nose) and excluded from the pool, Robert Williams III questionable and included; Boston has no rotation player OUT \u2014 Neemias Queta probable (knee) and included. Bet/money splits and Circa splits were not published in sources for this board \u2014 splits set to null, Circa null. BPM and posted player props not published \u2014 pools run on usage/minutes and 2026-27 season-average projections (rounded to nearest 0.5) with BPM left null. No 80%+ bets flag is verified for these games."
   },
-  "sas-bkn": {
+  "nba-sas-bkn": {
    "ls": 11.5,
    "lt": 216.5,
    "sp": [
@@ -11616,7 +12944,7 @@
    "openTot": 217.5,
    "note": "San Antonio Spurs (25-6) at Brooklyn Nets (11-18), Barclays Center. Brooklyn +11.5 (home spread 11.5, opened 11.5), total 216.5 (opened 217.5), ML San Antonio -500 / Brooklyn +400. Injuries: De'Aaron Fox, Keldon Johnson and Jayden Quaintance OUT for San Antonio; Nolan Traore OUT for Brooklyn, Day'Ron Sharpe questionable (hip) and included. Julius Randle is on Brooklyn in 2026-27. Bet/money splits and Circa splits were not published in sources for this board \u2014 splits set to null, Circa null. BPM and posted player props not published \u2014 pools run on usage/minutes and 2026-27 season-average projections (rounded to nearest 0.5) with BPM left null. No 80%+ bets flag is verified for these games."
   },
-  "chi-mia": {
+  "nba-chi-mia": {
    "ls": -8.5,
    "lt": 237.5,
    "sp": [
@@ -11636,7 +12964,7 @@
    "openTot": 236.5,
    "note": "Chicago Bulls (12-17) at Miami Heat (20-9). Miami -8.5, total 237.5, ML Chicago +275 / Miami -350. Spread is unchanged from the -8.5 open; the total has ticked up from 236.5 to 237.5. Injuries: Chicago is without Jalen Smith (calf) and Caleb Wilson (hand), and Noa Essengue (hip) is questionable. Miami's only questionable name is Andrew Wiggins (back). Bet/money splits, Circa splits, BPM and posted player props not published in the Dec 23 morning sources \u2014 the pool runs on usage/minutes and season-average projections with BPM left neutral (not published). No 80%+ bets flag is verified for the NBA today."
   },
-  "uta-nyk": {
+  "nba-uta-nyk": {
    "ls": -8.5,
    "lt": 223.5,
    "sp": [
@@ -11656,7 +12984,7 @@
    "openTot": 221.5,
    "note": "Utah Jazz (7-23) at New York Knicks (15-14). New York -8.5, total 223.5, ML Utah +240 / New York -300. Spread is unchanged from the -8.5 open; the total is up from 221.5 to 223.5. Injuries: Utah is without Darryn Peterson (groin) and Josh Green (ankle). New York is missing Jordan Clarkson (foot), Landry Shamet (calf), Miles McBride (groin) and Mohamed Diawara (calf), and Jalen Brunson (wrist) is questionable after missing Monday. Bet/money splits, Circa splits, BPM and posted player props not published in the Dec 23 morning sources \u2014 the pool runs on usage/minutes and season-average projections with BPM left neutral (not published). No 80%+ bets flag is verified for the NBA today."
   },
-  "tor-mem": {
+  "nba-tor-mem": {
    "ls": -6.5,
    "lt": 217.5,
    "sp": [
@@ -11676,7 +13004,7 @@
    "openTot": 217.5,
    "note": "Toronto Raptors (12-17) at Memphis Grizzlies (20-11). Memphis -6.5, total 217.5, ML Toronto +225 / Memphis -275. No move: Memphis opened -6.5 with a 217.5 total and both numbers are unchanged. Injuries: Toronto is without Scottie Barnes (knee), Jakob Poeltl (oblique), Kawhi Leonard (knee surgery) and Trayce Jackson-Davis (ankle). Memphis is without Ty Jerome (hamstring), GG Jackson (foot), Karim Lopez (hamstring), Quinten Post (ankle) and Richie Saunders (knee); Jaylen Wells (neck) is doubtful and Cedric Coward (neck) is questionable. Bet/money splits, Circa splits, BPM and posted player props not published in the Dec 23 morning sources \u2014 the pool runs on usage/minutes and season-average projections with BPM left neutral (not published). No 80%+ bets flag is verified for the NBA today."
   },
-  "min-mil": {
+  "nba-min-mil": {
    "ls": 10.5,
    "lt": 228.5,
    "sp": [
@@ -11696,7 +13024,7 @@
    "openTot": 229.5,
    "note": "Minnesota Timberwolves (20-10) at Milwaukee Bucks (5-26). Milwaukee +10.5, total 228.5, ML Minnesota -450 / Milwaukee +350. The line has moved toward Minnesota: Milwaukee opened +9.5 and is now +10.5, and the total has dipped from 229.5 to 228.5. Injuries: Minnesota is without Anthony Edwards (knee surgery), Donte DiVincenzo (Achilles) and Joan Beringer (knee); Bones Hyland (ankle) and Terrence Shannon Jr. (wrist) are questionable. Milwaukee is without Myles Turner (knee), Caris LeVert (knee), Jaime Jaquez Jr. (ankle) and Kyle Kuzma (adductor); Tyler Herro (back spasms) and Nate Ament (back) are questionable. Bet/money splits, Circa splits, BPM and posted player props not published in the Dec 23 morning sources \u2014 the pool runs on usage/minutes and season-average projections with BPM left neutral (not published). No 80%+ bets flag is verified for the NBA today."
   },
-  "okc-nop": {
+  "nba-okc-nop": {
    "ls": -1.5,
    "lt": 226.5,
    "sp": [
@@ -11716,7 +13044,7 @@
    "openTot": 224.5,
    "note": "Oklahoma City Thunder (15-14) at New Orleans Pelicans (8-23), Smoothie King Center. New Orleans -1.5, total 226.5 (opened 224.5, up 2), ML Oklahoma City -105 / New Orleans -115. Injuries dominate OKC: Jalen Williams, Chet Holmgren, Cason Wallace, Ajay Mitchell, Alex Caruso, Jaylin Williams and Thomas Sorber are ALL OUT \u2014 excluded from the pool; Shai Gilgeous-Alexander (30.9 ppg) carries a thin Thunder rotation. New Orleans: Bennedict Mathurin OUT, Karlo Matkovic questionable (Achilles). Bet/money splits and Circa splits were not published in sources for this board \u2014 sp/tot/ml splits and Circa left null. BPM and posted player props not published \u2014 pools run on usage/minutes and season-average projections (prop lines null, BPM null)."
   },
-  "ind-phx": {
+  "nba-ind-phx": {
    "ls": -3.5,
    "lt": 224.5,
    "sp": [
@@ -11736,7 +13064,7 @@
    "openTot": 224.5,
    "note": "Indiana Pacers at Phoenix Suns. Phoenix -3.5 (opened -2.5), total 224.5 (unchanged), ML Indiana +125 / Phoenix -150. Indiana: Tyrese Haliburton, Ben Sheppard and Quenton Jackson OUT \u2014 excluded; Ivica Zubac, T.J. McConnell, Braden Smith and Johnny Furphy questionable (kept in pool where rotation-relevant). Phoenix: Dillon Brooks, Koa Peat and Mark Williams OUT \u2014 excluded; Collin Gillespie questionable (ankle), Miles Bridges questionable (foot/ankle). Bet/money splits and Circa splits were not published in sources for this board \u2014 sp/tot/ml splits and Circa left null. BPM and posted player props not published \u2014 pools run on usage/minutes and season-average projections (prop lines null, BPM null)."
   },
-  "den-lal": {
+  "nba-den-lal": {
    "ls": -4.5,
    "lt": 233.5,
    "sp": [
@@ -11756,7 +13084,7 @@
    "openTot": 236.5,
    "note": "Denver Nuggets at Los Angeles Lakers. Los Angeles -4.5 (unchanged), total 233.5 (opened 236.5, down 3), ML Denver +160 / Los Angeles -200. Star duel: Nikola Jokic/Jamal Murray vs Luka Doncic (36.4 ppg)/Austin Reaves. Denver nearly clean \u2014 only Trevon Brazile OUT (thumb, excluded). Lakers: Adou Thiero questionable (face). Note the Dec 16-17 trade: Aaron Gordon is now a Clipper; Rui Hachimura, Derrick Jones Jr. and Kris Dunn are now Nuggets and are in Denver's pool. Bet/money splits and Circa splits were not published in sources for this board \u2014 sp/tot/ml splits and Circa left null. BPM and posted player props not published \u2014 pools run on usage/minutes and season-average projections (prop lines null, BPM null)."
   },
-  "dal-sac": {
+  "nba-dal-sac": {
    "ls": 5.5,
    "lt": 226.5,
    "sp": [
@@ -11776,7 +13104,7 @@
    "openTot": 225.5,
    "note": "Dallas Mavericks at Sacramento Kings. Sacramento +5.5 at home (Dallas -5.5 road favorite, unchanged), total 226.5 (opened 225.5), ML Dallas -235 / Sacramento +190. Dallas: Kyrie Irving, Dereck Lively II, P.J. Washington, Jett Howard and Tarik Biberovic OUT \u2014 excluded; Anthony Davis is no longer a Maverick (Washington). Cooper Flagg (26.6 ppg) leads Dallas. Sacramento: Ben Simmons and Keegan Murray OUT, Leaky Black doubtful \u2014 excluded; Domantas Sabonis questionable (thigh, kept in pool), Daeqwon Plowden questionable. Darius Acuff Jr. (24.7 ppg) leads Sacramento. Bet/money splits and Circa splits were not published in sources for this board \u2014 sp/tot/ml splits and Circa left null. BPM and posted player props not published \u2014 pools run on usage/minutes and season-average projections (prop lines null, BPM null)."
   },
-  "gsw-lac": {
+  "nba-gsw-lac": {
    "ls": 4.5,
    "lt": 226.5,
    "sp": [
@@ -11796,7 +13124,7 @@
    "openTot": 225.5,
    "note": "Golden State Warriors at LA Clippers, Intuit Dome. LA Clippers +4.5 at home (Golden State -4.5 road favorite, unchanged), total 226.5 (opened 225.5), ML Golden State -185 / LA Clippers +155. Golden State is gutted: Stephen Curry, Draymond Green, Al Horford, De'Anthony Melton, Jimmy Butler III, Kristaps Porzingis and Moses Moody are ALL OUT \u2014 excluded; the pool is built from who actually played Dec 22 vs Dallas (Podziemski, Yaxel Lendeborg, Gui Santos, Charles Bassey, etc.). Clippers: Bradley Beal, Isaiah Jackson, Jordan Miller and Keaton Wagler OUT \u2014 excluded; Aaron Gordon (acquired from Denver Dec 17, debuted Dec 21) game-time/available. Brandon Ingram and Darius Garland lead LA. Bet/money splits and Circa splits were not published in sources for this board \u2014 sp/tot/ml splits and Circa left null. BPM and posted player props not published \u2014 pools run on usage/minutes and season-average projections (prop lines null, BPM null)."
   },
-  "ula-jvst": {
+  "cfb-ula-jvst": {
    "ls": 2.5,
    "lt": 48.5,
    "sp": [
@@ -11816,7 +13144,7 @@
    "openTot": null,
    "note": "Spread flat at most books (LA -2.5; DK -3, BetMGM -3.5, BetOnline -3/-170 total 49 are outliers); total flat to +0.5; ML flat to slightly LA. Action Network: opened JVST -2.5, flipped on Creel news; total opened 53.5. JVST QB Caden Creel OUT (transfer portal, coach confirmed Dec 15) - Jack Moran starts (pool correct). JVST: DC Brian Williams hired by Memphis; CB Tre'Quon Fegans Q, RT Cam Stancil Q. Louisiana portal: TE Caden Jensen, CB Brent Gordon Jr., RB JJ Garner, DT Ashton Wright. Bowl bet/money splits were not published in sources checked Dec 23 morning."
   },
-  "utsa-af": {
+  "cfb-utsa-af": {
    "ls": -9.5,
    "lt": 54.5,
    "sp": [
@@ -11836,7 +13164,7 @@
    "openTot": null,
    "note": "Spread flat to -10 (BetMGM/DK -10, BetOnline -10/-370); total flat; ML toward AF (-309 -> -365/-375). Opened AF -7.5 / 53.5 (BetOnline). UTSA HC Jeff Traylor -> Baylor; DC Jess Loepp interim; OC Rick Bowie -> Marshall but calling plays. AF OC Mike Thiessen -> San Jose State, staying for bowl. UTSA portal: Breland, Hurth, Peterson, Upshaw Jr., Eddy Smith; WR Amador II and DJ Allen Jr. not on bowl depth chart/Q. QB Owen McCown committed to play. RB Will Henderson III: conflicting reports (portal vs remains available, portal players may play) - availability UNCONFIRMED. AF: QB Liam Szarka out (season), DT Noah Daniels out, Hodges/Fletcher off depth chart; Ashford/Drain/Conti return reports conflict - unconfirmed. Bowl bet/money splits were not published in sources checked Dec 23 morning."
   },
-  "stan-orsu": {
+  "cfb-stan-orsu": {
    "ls": -1.5,
    "lt": 64.5,
    "sp": [
@@ -11856,7 +13184,7 @@
    "openTot": null,
    "note": "Essentially flat (FanDuel/SportsbookWire match board; DK via SI ORSU -2.5 total 65.5 outlier; Pinnacle ORSU -1 total 65; BetOnline flipped Stanford -1.5 open -> ORSU -1, total 66->64). ORSU QB Braden Atkinson transfer portal + throwing-hand injury, missed final 3, unlikely to play - Maalik Murphy (started final 3) expected starter. Pool already carries Murphy, NOT Atkinson - correct. ORSU OC Mitch Dahlen -> Miami, staying. Stanford DC Kris Richard fired, interim DC. Stanford no portal opt-outs per FantasyPoints; RB Micah Ford availability conditional in VSIN only, not confirmed out. Bowl bet/money splits were not published in sources checked Dec 23 morning."
   },
-  "lib-nm": {
+  "cfb-lib-nm": {
    "ls": 3.5,
    "lt": 44.5,
    "sp": [
@@ -11876,7 +13204,7 @@
    "openTot": null,
    "note": "Spread flat (Liberty -3.5 everywhere); total flat to +1.0 (44.5 FanDuel, 43.5 DK/Hard Rock); ML flat to slightly Liberty (best NM +155 = board). BetOnline opened Liberty -2 / 42.5. New Mexico HC Jason Eck -> TCU, OC Schleusner also out, Spence Nowinsky interim. NM RB Scottre Humphrey OUT (injured in title game, 766 yds/14 TD) - NOT in pool, correct; QB Toa Fa'avae portal - NOT in pool, correct; Luke Moga starts (in pool). Liberty: no portal opt-outs listed; RB Kam Davis (14 TD) injury status uncertain, coach optimistic he plays - in pool, QUESTIONABLE. Bowl bet/money splits were not published in sources checked Dec 23 morning."
   },
-  "wyo-tul": {
+  "cfb-wyo-tul": {
    "ls": 1.5,
    "lt": 46.5,
    "sp": [
@@ -11896,7 +13224,7 @@
    "openTot": null,
    "note": "Spread 1 pt toward Tulane: WYO -2.5 -> -1.5 at BetMGM/DK/FanDuel (some books still -2.5); total flat; ML slightly toward Tulane. Opened WYO -2.5 / 45.5. Wyoming: coach Sawvel - no portal entrant plays; portal includes 5 starters (RT Braylon Jenkins, RB Samuel Harris, DE Bogar, LB Rutherford, S DaCosta, S Cheek also injured), 15 total. QB Tyler Hughes (fractured forearm, missed final 3.5) back at practice, expected to start (in pool). Tulane: LT Ryan Mickow out (season), C/RG John Bock II Q, QB Kadin Semonza / WR Brown-Stephens / EDGE Roberts Jr. portal. On3 'full strength' claim contradicted by trackers - do not rely on it. Bowl bet/money splits were not published in sources checked Dec 23 morning."
   },
-  "sdsu-unlv": {
+  "cfb-sdsu-unlv": {
    "ls": -2.5,
    "lt": 50.5,
    "sp": [
@@ -11915,55 +13243,75 @@
    "openSp": null,
    "openTot": null,
    "note": "Spread and ML essentially flat (UNLV -137 to -148 range); total flat at most books (51.5 Pinnacle/VSiN only). Opened UNLV -1/-2, total 52/51.5 -> 50.5. SDSU heavier portal hit: WR/KR Jaylon Hawkins, WR Jordan Napier, CB Mike Lindsay, TE Jackson Ford, S Jelani McLaughlin portal (coach: portal announcers won't play); LG Kalan Ellis left team; S Josh Hunter and WR Bert Emanuel Jr. season-ending injuries. UNLV portal: Togafau, Conti, Rudolph. QB Jackson Arnold and RB Jai'Den Thomas only potential portal - both expected to play (both in pool). Bowl bet/money splits were not published in sources checked Dec 23 morning."
+  },
+  "nfl-hou-phi": {
+   "ls": 7,
+   "lt": 36.5,
+   "sp": [
+    49,
+    51
+   ],
+   "tot": [
+    null,
+    null
+   ],
+   "ml": [
+    null,
+    null
+   ],
+   "circa": null,
+   "openSp": 6.5,
+   "openTot": 42.5,
+   "note": "DK splits (evening Dec 23): spread HOU -7, HOU 49% bets / 71% money, PHI 51% / 29%; total 35.5-36.5, Over 60% bets / 52% money; ML HOU 74% bets / 60% money. Circa: PHI 97% of spread money vs HOU 3% (HOU 28% of bets) - books need HOU to cover. Line: opened HOU -6.5 / total 42.5, spread peaked HOU -8.5 on the Milton injury news, back to -7; total collapsed 42.5 to 35.5-36.5 on the rain forecast."
   }
  },
- "weatherSrc": "Kickoff forecasts pulled Wed Dec 23, 2026 morning CT from Weather.com (snapshot: Wed Dec 23, 2026, morning CT), football only (NFL + CFB), sorted worst-first on the board. HIGH impact: Texans-Eagles (100% rain, Flood Watch), Chargers-Dolphins (80% thunderstorms), Packers-Bears (35F, feels 6F, wind 19 mph), UTSA-Air Force Armed Forces Bowl (wind 19 gusting 32 at kickoff, hourly-verified). Moderate: Rams-Seahawks, Panthers-Steelers, Browns-Ravens. Frisco Bowl verified INDOOR (Ford Center at The Star). Exact-hour kickoff forecasts are not yet published for Dec 24-28 games \u2014 those entries use verified Day/Night segment values and gusts are marked not published (null) rather than estimated; Dec 23 bowls are hourly-verified. Re-check before betting the later games.",
+ "weatherSrc": "Kickoff forecasts pulled Wed Dec 23, 2026 morning CT from Weather.com (snapshot: Wed Dec 23, 2026, morning CT), football only (NFL + CFB), sorted worst-first on the board. HIGH impact: Texans-Eagles (97% rain, Flood Watch), Chargers-Dolphins (60% thunderstorms), Packers-Bears (30F, feels 17F, wind 20 mph), UTSA-Air Force Armed Forces Bowl (wind 19 gusting 32 at kickoff, hourly-verified). Moderate: Rams-Seahawks, Panthers-Steelers, Browns-Ravens. Frisco Bowl verified INDOOR (Ford Center at The Star). Exact-hour kickoff forecasts are not yet published for Dec 24-28 games \u2014 those entries use verified Day/Night segment values and gusts are marked not published (null) rather than estimated; Dec 23 bowls are hourly-verified. Re-check before betting the later games.",
  "weather": {
   "nfl-hou-phi": {
    "venue": "Lincoln Financial Field, Philadelphia",
    "roof": "outdoor",
-   "temp": 35,
-   "feels": 61,
-   "wind": 13,
-   "gust": null,
-   "precip": 100,
+   "temp": 59,
+   "feels": 59,
+   "wind": 10,
+   "gust": 18,
+   "precip": 97,
    "cond": "Rain \u2014 Flood Watch in effect",
-   "detail": "Weather snapshot: Wed Dec 23, 2026, morning CT (Weather.com). HIGH impact. Thu Dec 24 night segment: low 35F (day high 66F), precip 100% (~0.57 in night, thunderstorms/day 0.55 in), wind WNW 13 mph night / S 19 mph day, gusts not published in daily segment. Flood Watch Wed night-Fri morning. Exact-hour kickoff forecast not yet published - Day/Night segment values. High passing trim applies; totals/QB passing/receiving legs weather-exposed."
+   "detail": "Weather snapshot: Wed Dec 23, 2026, morning CT (Weather.com). HIGH impact. Thu Dec 24 night segment: low 35F (day high 66F), precip 100% (~0.57 in night, thunderstorms/day 0.55 in), wind WNW 13 mph night / S 19 mph day, gusts not published in daily segment. Flood Watch Wed night-Fri morning. Exact-hour kickoff forecast not yet published - Day/Night segment values. High passing trim applies; totals/QB passing/receiving legs weather-exposed. [Dec 23 night QA correction: temp/feels re-sourced as a same-segment game-time pair.]"
   },
-  "gb-chi": {
+  "nfl-gb-chi": {
    "venue": "Soldier Field, Chicago",
    "roof": "outdoor",
-   "temp": 35,
-   "feels": 6,
-   "wind": 19,
+   "temp": 30,
+   "feels": 17,
+   "wind": 20,
    "gust": null,
    "precip": 0,
    "cond": "Mostly sunny, cold and windy",
-   "detail": "Weather snapshot: Wed Dec 23, 2026, morning CT (Weather.com). HIGH impact. Fri Dec 25 day segment: high 35F, feels-like 6F as published, wind WSW 19 mph, gusts not published, precip 0%. Extreme cold + near-20 mph wind trims passing/kicking. Segment-level only."
+   "detail": "Weather snapshot: Wed Dec 23, 2026, morning CT (Weather.com). HIGH impact. Fri Dec 25 day segment: high 35F, feels-like 6F as published, wind WSW 19 mph, gusts not published, precip 0%. Extreme cold + near-20 mph wind trims passing/kicking. Segment-level only. [Dec 23 night QA correction: temp/feels re-sourced as a same-segment game-time pair.]"
   },
-  "buf-den": {
+  "nfl-buf-den": {
    "venue": "Empower Field at Mile High, Denver",
    "roof": "outdoor",
    "temp": 52,
-   "feels": 27,
-   "wind": 7,
-   "gust": null,
+   "feels": 52,
+   "wind": 3,
+   "gust": 9,
    "precip": 0,
    "cond": "Partly cloudy",
-   "detail": "Weather snapshot: Wed Dec 23, 2026, morning CT (Weather.com). LOW impact. Fri Dec 25 day segment: high 52F, wind WSW 7 mph, gusts not published, precip 0%. NWS Denver corroborates low-50s, light winds, POP 0. Segment-level only."
+   "detail": "Weather snapshot: Wed Dec 23, 2026, morning CT (Weather.com). LOW impact. Fri Dec 25 day segment: high 52F, wind WSW 7 mph, gusts not published, precip 0%. NWS Denver corroborates low-50s, light winds, POP 0. Segment-level only. [Dec 23 night QA correction: temp/feels re-sourced as a same-segment game-time pair.]"
   },
-  "lar-sea": {
+  "nfl-lar-sea": {
    "venue": "Lumen Field, Seattle",
    "roof": "outdoor",
-   "temp": 41,
-   "feels": 46,
-   "wind": 9,
-   "gust": null,
-   "precip": 40,
-   "cond": "Showers",
-   "detail": "Weather snapshot: Wed Dec 23, 2026, morning CT (Weather.com). MODERATE impact. Fri Dec 25 night segment: low 41F (day high 48F), wind ESE 9 mph (day S 11), gusts not published, precip 40% night / 50% PM showers day. NWS Seattle corroborates Fri afternoon ~45F, rain likely. Segment-level only."
+   "temp": 44,
+   "feels": 37,
+   "wind": 11,
+   "gust": 23,
+   "precip": 7,
+   "cond": "Cloudy",
+   "detail": "Weather snapshot: Wed Dec 23, 2026, morning CT (Weather.com). MODERATE impact. Fri Dec 25 night segment: low 41F (day high 48F), wind ESE 9 mph (day S 11), gusts not published, precip 40% night / 50% PM showers day. NWS Seattle corroborates Fri afternoon ~45F, rain likely. Segment-level only. [Dec 23 night QA correction: temp/feels re-sourced as a same-segment game-time pair.]"
   },
-  "cin-ind": {
+  "nfl-cin-ind": {
    "venue": "Lucas Oil Stadium, Indianapolis",
    "roof": "dome",
    "temp": 70,
@@ -11974,7 +13322,7 @@
    "cond": "Indoor",
    "detail": "Dome game - weather does not apply and no adjustment is made."
   },
-  "wsh-min": {
+  "nfl-wsh-min": {
    "venue": "U.S. Bank Stadium, Minneapolis",
    "roof": "dome",
    "temp": 70,
@@ -11985,7 +13333,7 @@
    "cond": "Indoor",
    "detail": "Dome game - weather does not apply and no adjustment is made."
   },
-  "tb-atl": {
+  "nfl-tb-atl": {
    "venue": "Mercedes-Benz Stadium, Atlanta",
    "roof": "dome",
    "temp": 70,
@@ -11996,51 +13344,51 @@
    "cond": "Indoor",
    "detail": "Dome game - weather does not apply and no adjustment is made."
   },
-  "car-pit": {
+  "nfl-car-pit": {
    "venue": "Acrisure Stadium, Pittsburgh",
    "roof": "outdoor",
    "temp": 44,
-   "feels": 30,
-   "wind": 5,
-   "gust": null,
-   "precip": 40,
-   "cond": "PM showers",
-   "detail": "Weather snapshot: Wed Dec 23, 2026, morning CT (Weather.com). MODERATE impact. Sun Dec 27 day segment: high 44F, feels 30F, wind ENE 5 mph, gusts not published, precip 40% PM showers. Segment-level only."
+   "feels": 38,
+   "wind": 8,
+   "gust": 13,
+   "precip": 14,
+   "cond": "Cloudy",
+   "detail": "Weather snapshot: Wed Dec 23, 2026, morning CT (Weather.com). MODERATE impact. Sun Dec 27 day segment: high 44F, feels 30F, wind ENE 5 mph, gusts not published, precip 40% PM showers. Segment-level only. [Dec 23 night QA correction: temp/feels re-sourced as a same-segment game-time pair.]"
   },
-  "cle-bal": {
+  "nfl-cle-bal": {
    "venue": "M&T Bank Stadium, Baltimore",
    "roof": "outdoor",
-   "temp": 48,
-   "feels": 34,
+   "temp": 49,
+   "feels": 49,
    "wind": 5,
    "gust": null,
    "precip": 40,
    "cond": "PM showers",
-   "detail": "Weather snapshot: Wed Dec 23, 2026, morning CT (Weather.com). MODERATE impact. Sun Dec 27 day segment: high 48F, feels 34F, wind E 5 mph, gusts not published, precip 40% PM showers. Segment-level only."
+   "detail": "Weather snapshot: Wed Dec 23, 2026, morning CT (Weather.com). MODERATE impact. Sun Dec 27 day segment: high 48F, feels 34F, wind E 5 mph, gusts not published, precip 40% PM showers. Segment-level only. [Dec 23 night QA correction: temp/feels re-sourced as a same-segment game-time pair.]"
   },
-  "lac-mia": {
+  "nfl-lac-mia": {
    "venue": "Hard Rock Stadium, Miami Gardens",
    "roof": "outdoor",
-   "temp": 76,
-   "feels": 80,
+   "temp": 77,
+   "feels": 81,
    "wind": 7,
    "gust": null,
-   "precip": 80,
+   "precip": 60,
    "cond": "Thunderstorms",
-   "detail": "Weather snapshot: Wed Dec 23, 2026, morning CT (Weather.com). HIGH impact. Sun Dec 27 day segment: high 76F, feels 80F, wind S 7 mph, gusts not published, precip 80% (~0.23 in), thunderstorms. Segment-level only, exact-hour not yet published."
+   "detail": "Weather snapshot: Wed Dec 23, 2026, morning CT (Weather.com). HIGH impact. Sun Dec 27 day segment: high 76F, feels 80F, wind S 7 mph, gusts not published, precip 80% (~0.23 in), thunderstorms. Segment-level only, exact-hour not yet published. [Dec 23 night QA correction: temp/feels re-sourced as a same-segment game-time pair.]"
   },
-  "ne-nyj": {
+  "nfl-ne-nyj": {
    "venue": "MetLife Stadium, East Rutherford",
    "roof": "outdoor",
-   "temp": 49,
-   "feels": 32,
-   "wind": 5,
+   "temp": 50,
+   "feels": 50,
+   "wind": 6,
    "gust": null,
    "precip": 20,
    "cond": "Cloudy",
-   "detail": "Weather snapshot: Wed Dec 23, 2026, morning CT (Weather.com). LOW impact. Sun Dec 27 day segment: high 49F, wind ENE 5 mph, gusts not published, precip 20% (80% rain is the night segment, after the game). Segment-level only."
+   "detail": "Weather snapshot: Wed Dec 23, 2026, morning CT (Weather.com). LOW impact. Sun Dec 27 day segment: high 49F, wind ENE 5 mph, gusts not published, precip 20% (80% rain is the night segment, after the game). Segment-level only. [Dec 23 night QA correction: temp/feels re-sourced as a same-segment game-time pair.]"
   },
-  "ari-no": {
+  "nfl-ari-no": {
    "venue": "Caesars Superdome, New Orleans",
    "roof": "dome",
    "temp": 70,
@@ -12051,7 +13399,7 @@
    "cond": "Indoor",
    "detail": "Dome game - weather does not apply and no adjustment is made."
   },
-  "ten-lv": {
+  "nfl-ten-lv": {
    "venue": "Allegiant Stadium, Las Vegas",
    "roof": "dome",
    "temp": 70,
@@ -12062,18 +13410,18 @@
    "cond": "Indoor",
    "detail": "Dome game - weather does not apply and no adjustment is made."
   },
-  "sf-kc": {
+  "nfl-sf-kc": {
    "venue": "Arrowhead Stadium, Kansas City",
    "roof": "outdoor",
-   "temp": 47,
-   "feels": 22,
-   "wind": 7,
-   "gust": null,
-   "precip": 10,
-   "cond": "Mostly sunny",
-   "detail": "Weather snapshot: Wed Dec 23, 2026, morning CT (Weather.com). LOW impact. Sun Dec 27 day segment: high 47F, wind SW 7 mph, gusts not published, precip 10%. Segment-level only."
+   "temp": 44,
+   "feels": 34,
+   "wind": 11,
+   "gust": 23,
+   "precip": 0,
+   "cond": "Sunny",
+   "detail": "Weather snapshot: Wed Dec 23, 2026, morning CT (Weather.com). LOW impact. Sun Dec 27 day segment: high 47F, wind SW 7 mph, gusts not published, precip 10%. Segment-level only. [Dec 23 night QA correction: temp/feels re-sourced as a same-segment game-time pair.]"
   },
-  "jax-dal": {
+  "nfl-jax-dal": {
    "venue": "AT&T Stadium, Arlington",
    "roof": "retractable",
    "temp": 70,
@@ -12084,7 +13432,7 @@
    "cond": "Indoor",
    "detail": "Weather snapshot: Wed Dec 23, 2026, morning CT (Weather.com). Indoor / retractable - no roof status reported in sources checked; treated Indoor. If roof open, Arlington Dec 27 night segment: low 36F, clear, wind SSE 6 mph - Low."
   },
-  "nyg-det": {
+  "nfl-nyg-det": {
    "venue": "Ford Field, Detroit",
    "roof": "dome",
    "temp": 70,
@@ -12095,7 +13443,7 @@
    "cond": "Indoor",
    "detail": "Dome game - weather does not apply and no adjustment is made."
   },
-  "ula-jvst": {
+  "cfb-ula-jvst": {
    "venue": "Caesars Superdome, New Orleans (New Orleans Bowl)",
    "roof": "dome",
    "temp": 70,
@@ -12106,7 +13454,7 @@
    "cond": "Indoor",
    "detail": "Dome game - weather does not apply and no adjustment is made."
   },
-  "utsa-af": {
+  "cfb-utsa-af": {
    "venue": "Amon G. Carter Stadium, Fort Worth (Armed Forces Bowl)",
    "roof": "outdoor",
    "temp": 46,
@@ -12117,18 +13465,18 @@
    "cond": "Mostly sunny, windy",
    "detail": "Weather snapshot: Wed Dec 23, 2026, morning CT (Weather.com). HIGH impact (wind). Wed Dec 23 4:00 PM CT HOURLY VERIFIED: 46F, feels 39F, wind NNW 19 mph gusting 32 mph, precip 0%; 3 PM was NNW 20 / gusts 33, Wind Advisory until 3 PM CT. Passing/kicking legs exposed."
   },
-  "stan-orsu": {
+  "cfb-stan-orsu": {
    "venue": "Snapdragon Stadium, San Diego (Poinsettia Bowl)",
    "roof": "outdoor",
-   "temp": 62,
-   "feels": null,
+   "temp": 61,
+   "feels": 54,
    "wind": 6,
    "gust": null,
    "precip": 0,
    "cond": "Sunny",
-   "detail": "Weather snapshot: Wed Dec 23, 2026, morning CT (Weather.com). LOW impact. Wed Dec 23 4:00 PM PT HOURLY VERIFIED: 62F, wind NW 6 mph, precip 0%, sunny; 5 PM PT 59F clear. Feels-like and gusts not published in hourly snippet."
+   "detail": "Weather snapshot: Wed Dec 23, 2026, morning CT (Weather.com). LOW impact. Wed Dec 23 4:00 PM PT HOURLY VERIFIED: 62F, wind NW 6 mph, precip 0%, sunny; 5 PM PT 59F clear. Feels-like and gusts not published in hourly snippet. [Dec 23 night QA correction: temp/feels re-sourced as a same-segment game-time pair.]"
   },
-  "lib-nm": {
+  "cfb-lib-nm": {
    "venue": "Ford Center at The Star, Frisco",
    "roof": "dome",
    "temp": 70,
@@ -12139,18 +13487,18 @@
    "cond": "Indoor",
    "detail": "Venue verified Wed Dec 23, 2026: the 2026 Frisco Bowl is at Ford Center at The Star (indoor) while Toyota Stadium is under renovation \u2014 second straight year indoors. Dome game \u2014 weather does not apply and no adjustment is made."
   },
-  "wyo-tul": {
+  "cfb-wyo-tul": {
    "venue": "University Stadium, Albuquerque (New Mexico Bowl)",
    "roof": "outdoor",
-   "temp": 40,
-   "feels": 9,
+   "temp": 32,
+   "feels": 25,
    "wind": 8,
    "gust": null,
    "precip": 0,
    "cond": "Sunny, cold",
-   "detail": "Weather snapshot: Wed Dec 23, 2026, morning CT (Weather.com). LOW impact. Thu Dec 24 day segment: high 40F, wind NW 8 mph, gusts not published, precip 0%, sunny. Cold Weather Advisory Wed night-Thu 8 AM MT precedes kickoff. Segment-level only."
+   "detail": "Weather snapshot: Wed Dec 23, 2026, morning CT (Weather.com). LOW impact. Thu Dec 24 day segment: high 40F, wind NW 8 mph, gusts not published, precip 0%, sunny. Cold Weather Advisory Wed night-Thu 8 AM MT precedes kickoff. Segment-level only. [Dec 23 night QA correction: temp/feels re-sourced as a same-segment game-time pair.]"
   },
-  "sdsu-unlv": {
+  "cfb-sdsu-unlv": {
    "venue": "Clarence T.C. Ching Athletics Complex, Honolulu (Hawaii Bowl)",
    "roof": "outdoor",
    "temp": 80,
