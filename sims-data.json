@@ -1,5 +1,5 @@
 {
- "updatedAt": "Thu Dec 24, 2026, 12:27 PM CT",
+ "updatedAt": "Thu Dec 24, 2026, 2:53 PM CT",
  "games": [
   {
    "id": "nfl-hou-phi",
@@ -1212,6 +1212,10 @@
       null,
       14
      ]
+    },
+    {
+     "inj": "Q",
+     "injNote": "Concussion, missed Wed practice"
     }
    ],
    [
@@ -1290,6 +1294,10 @@
       null,
       12
      ]
+    },
+    {
+     "inj": "Q",
+     "injNote": "Questionable per ESPN injury report roundup"
     }
    ],
    [
@@ -1634,6 +1642,10 @@
       null,
       1.7
      ]
+    },
+    {
+     "inj": "Q",
+     "injNote": "Doubtful (wiseguy)"
     }
    ],
    [
@@ -1803,6 +1815,10 @@
       null,
       18
      ]
+    },
+    {
+     "inj": "Q",
+     "injNote": "Doubtful - ankle/personal, DNP Wed"
     }
    ],
    [
@@ -1936,6 +1952,10 @@
       null,
       3.6
      ]
+    },
+    {
+     "inj": "Q",
+     "injNote": "Knee, missed Wed practice"
     }
    ],
    [
@@ -1955,6 +1975,10 @@
       6.5,
       5.2
      ]
+    },
+    {
+     "inj": "Q",
+     "injNote": "Concussion, questionable per depth roundup"
     }
    ],
    [
@@ -2495,6 +2519,10 @@
       null,
       1.8
      ]
+    },
+    {
+     "inj": "OUT",
+     "injNote": "Out (wiseguy)"
     }
    ],
    [
@@ -2687,6 +2715,10 @@
       null,
       2.5
      ]
+    },
+    {
+     "inj": "Q",
+     "injNote": "Back, questionable"
     }
    ],
    [
@@ -2744,6 +2776,10 @@
       null,
       9
      ]
+    },
+    {
+     "inj": "Q",
+     "injNote": "Ankle, limited Wed"
     }
    ],
    [
@@ -2763,6 +2799,10 @@
       null,
       6
      ]
+    },
+    {
+     "inj": "Q",
+     "injNote": "Shoulder, limited Wed"
     }
    ],
    [
@@ -3959,6 +3999,10 @@
       null,
       4
      ]
+    },
+    {
+     "inj": "Q",
+     "injNote": "Knee (MCL) - reports conflict, doubtful at best"
     }
    ]
   ],
@@ -4263,6 +4307,10 @@
       null,
       2.1
      ]
+    },
+    {
+     "inj": "Q",
+     "injNote": "Questionable"
     }
    ],
    [
