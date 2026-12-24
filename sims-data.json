@@ -1,5 +1,5 @@
 {
- "updatedAt": "Thu Dec 24, 2026, 7:00 AM CT",
+ "updatedAt": "Thu Dec 24, 2026, 12:27 PM CT",
  "games": [
   {
    "id": "nfl-hou-phi",
@@ -5063,7 +5063,7 @@
    "note": "Opened MINN -1.5 (FanDuel Dec 6); flipped - DK now UCF -3, total 41.5. MINN: QB Drake Lindsey OUT (transfer portal, announced Nov 30) - backup starts; OC Greg Harbaugh Jr. fired in Nov (Luke Schleusner hired Dec 14, bowl play-caller TBD); CB John Nestor and C/G Greg Johnson declared for NFL Draft (bowl status TBD/unlikely). UCF: CB Antione Jackson OUT (portal, first-team All-Big 12), EDGE Isaiah Nixon OUT, S Demari Henderson questionable. POOL NOT PUBLISHED: Pool gap: no published player prop lines or verified current-roster usage/target-share data for this bowl were available from sources checked Dec 24 morning (Covers/SBR opt-out trackers carry availability only). Game header and lines are carried per the full-slate rule; pool must be built from a verified roster/usage source before sims run - do NOT carry prior-season names. Bowl bet/money splits were not published in sources checked Dec 24 morning."
   }
  },
- "weatherSrc": "Kickoff forecasts pulled Thu Dec 24, 2026 morning CT (NWS-based kickoff forecasts via fantasytools.ai / FantasyDailies Open-Meteo kickoff hour; bowl listings via MET Norway), football only (NFL + CFB), sorted worst-first on the board. Published with same-segment temp+feelsLike pairs: Panthers-Steelers (37F/feels 32F, Low), Browns-Ravens (45F/feels 38F), Patriots-Jets (47F/feels 40F), 49ers-Chiefs (46F/feels 37F, gusts 22 - Moderate); six NFL games Indoor/roof-closed. NOT PUBLISHED this run (no same-segment feelsLike sourced Dec 24 morning, per the QA weather rule - values below are temp-only and carry NO sim trim): Texans-Eagles tonight (57F, NW 10 gusting 22, 99% rain, Flood Watch - would be High), Packers-Bears (30F, gusts 29 - would be High), Bills-Broncos (53F), Rams-Seahawks (44F), Chargers-Dolphins (78F, thunderstorms possible - would be Moderate), and all 7 bowls (Wyoming-Tulane 32F clear; SDSU-UNLV 76F showers; Dec 26 bowls 40-56F; Cactus Bowl Tempe segment not sourceable at all). Re-check before betting those games.",
+ "weatherSrc": "Kickoff forecasts updated Thu Dec 24, 2026, ~12:35 PM CT from NWS api.weather.gov gridpoint data (kickoff-hour segments, same-segment temp+feelsLike pairs), football only (NFL + CFB), sorted worst-first on the board. New this update: Texans-Eagles tonight (57F/feels 57F, wind 9 gusting 18, precip 100%, Flood Watch through Fri 7 AM ET - High, passing trim applied), Packers-Bears Christmas (30F/feels 17F, wind 20 gusting 29 - High), Chargers-Dolphins Sun (78F/feels 78F, precip 62%, thunderstorms likely - Moderate), SDSU-UNLV Hawaii Bowl (80F/feels 82F, wind 16 gusting 22 - Moderate watch), and mild/calm same-segment pairs for Bills-Broncos, Rams-Seahawks and the Dec 26 bowls (Pinstripe, Fenway, Duke's Mayo, 68 Ventures, Cactus) plus today's New Mexico Bowl. Carried from the Dec 24 morning snapshot (fantasytools.ai / FantasyDailies Open-Meteo kickoff hour): Panthers-Steelers (37F/feels 32F, Low), Browns-Ravens (45F/feels 38F), Patriots-Jets (47F/feels 40F), 49ers-Chiefs (46F/feels 37F, gusts 22 - Moderate); six NFL games Indoor/roof-closed. Forecasts are snapshots - re-check before betting, especially wind and snow bands.",
  "weather": {
   "nfl-cin-ind": {
    "venue": "Lucas Oil Stadium, Indianapolis",
@@ -5185,6 +5185,138 @@
    "precip": 0,
    "cond": "Indoor",
    "detail": "Dome. Indoor - no weather impact."
+  },
+  "nfl-hou-phi": {
+   "venue": "Lincoln Financial Field, Philadelphia",
+   "roof": "outdoor",
+   "temp": 57,
+   "feels": 57,
+   "wind": 9,
+   "gust": 18,
+   "precip": 100,
+   "cond": "Rain / Flood Watch",
+   "detail": "Same-source kickoff pair (NWS api.weather.gov gridpoint PHI/50,76, pulled Thu Dec 24 ~12:30 PM CT): temp 57F, feelsLike 57F in the same 8 PM ET kickoff segment, wind 9 mph gusting 18, precip 100% rain. Flood Watch in effect through Fri 7 AM ET (NWS Mount Holly). HIGH impact - rain game, passing trim applied in the sims; expect run-heavy, sloppy conditions. Re-check before betting."
+  },
+  "nfl-gb-chi": {
+   "venue": "Soldier Field, Chicago",
+   "roof": "outdoor",
+   "temp": 30,
+   "feels": 17,
+   "wind": 20,
+   "gust": 29,
+   "precip": 0,
+   "cond": "Sunny / bitter cold",
+   "detail": "Same-source kickoff pair (NWS gridpoint LOT/76,72, Thu Dec 24 snapshot): temp 30F, feelsLike 17F in the same noon CT Christmas Day segment, wind 20 mph gusting 29, precip 0%. HIGH impact - bitter cold plus wind: passing trim applied in the sims."
+  },
+  "nfl-buf-den": {
+   "venue": "Empower Field at Mile High, Denver",
+   "roof": "outdoor",
+   "temp": 54,
+   "feels": 54,
+   "wind": 2,
+   "gust": 7,
+   "precip": 0,
+   "cond": "Partly sunny",
+   "detail": "Same-source kickoff pair (NWS gridpoint BOU/62,62, Thu Dec 24 snapshot): temp 54F, feelsLike 54F in the same 2 PM MT Christmas Day segment, wind 2 mph gusting 7, precip 0%. No weather factor."
+  },
+  "nfl-lar-sea": {
+   "venue": "Lumen Field, Seattle",
+   "roof": "outdoor",
+   "temp": 45,
+   "feels": 41,
+   "wind": 7,
+   "gust": 13,
+   "precip": 9,
+   "cond": "Partly sunny",
+   "detail": "Same-source kickoff pair (NWS gridpoint SEW/125,67, Thu Dec 24 snapshot): temp 45F, feelsLike 41F in the same 5 PM PT Christmas Day segment, wind 7 mph gusting 13, precip 9%. No weather flag."
+  },
+  "nfl-lac-mia": {
+   "venue": "Hard Rock Stadium, Miami Gardens",
+   "roof": "outdoor",
+   "temp": 78,
+   "feels": 78,
+   "wind": 6,
+   "gust": 10,
+   "precip": 62,
+   "cond": "Showers / thunderstorms likely",
+   "detail": "Same-source kickoff pair (NWS gridpoint MFL/107,58, Thu Dec 24 snapshot): temp 78F, feelsLike 78F in the same 1 PM ET Sun Dec 27 segment, wind 6 mph gusting 10, precip 62% - showers and thunderstorms likely. Moderate impact - wet-ball watch; storms could interrupt play. Sunday forecast, re-check closer to kickoff."
+  },
+  "cfb-wyo-tul": {
+   "venue": "University Stadium, Albuquerque",
+   "roof": "outdoor",
+   "temp": 36,
+   "feels": 30,
+   "wind": 8,
+   "gust": 12,
+   "precip": 0,
+   "cond": "Sunny / cold",
+   "detail": "Same-source kickoff pair (NWS gridpoint ABQ/99,120, Thu Dec 24 snapshot): temp 36F, feelsLike 30F in the same 12 PM MT segment, wind 8 mph gusting 12, precip 0%. Cold but dry and calm - Low, no passing trim."
+  },
+  "cfb-sdsu-unlv": {
+   "venue": "Clarence T.C. Ching Athletics Complex, Honolulu",
+   "roof": "outdoor",
+   "temp": 80,
+   "feels": 82,
+   "wind": 16,
+   "gust": 22,
+   "precip": 19,
+   "cond": "Isolated showers / trade winds",
+   "detail": "Same-source kickoff pair (NWS gridpoint HFO/156,144, Thu Dec 24 snapshot): temp 80F, feelsLike 82F in the same 1 PM HST segment, wind 16 mph gusting 22, precip 19% isolated showers. Moderate watch - trade winds can nudge deep throws and long field goals; no full passing trim."
+  },
+  "cfb-uva-nu": {
+   "venue": "Yankee Stadium, Bronx",
+   "roof": "outdoor",
+   "temp": 43,
+   "feels": 37,
+   "wind": 12,
+   "gust": 18,
+   "precip": 0,
+   "cond": "Sunny",
+   "detail": "Same-source kickoff pair (NWS gridpoint OKX/35,48, Thu Dec 24 snapshot): temp 43F, feelsLike 37F in the same noon ET Sat Dec 26 segment, wind 12 mph gusting 18, precip 0%. Chilly breeze - Low, no passing trim."
+  },
+  "cfb-jmu-pitt": {
+   "venue": "Fenway Park, Boston",
+   "roof": "outdoor",
+   "temp": 44,
+   "feels": 38,
+   "wind": 10,
+   "gust": 20,
+   "precip": 0,
+   "cond": "Sunny",
+   "detail": "Same-source kickoff pair (NWS gridpoint BOX/70,100, Thu Dec 24 snapshot): temp 44F, feelsLike 38F in the same 2 PM ET Sat Dec 26 segment, wind 10 mph gusting 20, precip 0%. Gust watch only - no full passing trim."
+  },
+  "cfb-ill-unc": {
+   "venue": "Bank of America Stadium, Charlotte",
+   "roof": "outdoor",
+   "temp": 50,
+   "feels": 48,
+   "wind": 5,
+   "gust": 10,
+   "precip": 0,
+   "cond": "Mostly sunny",
+   "detail": "Same-source kickoff pair (NWS gridpoint GSP/118,65, Thu Dec 24 snapshot): temp 50F, feelsLike 48F in the same 3 PM ET Sat Dec 26 segment, wind 5 mph gusting 10, precip 0%. No weather factor."
+  },
+  "cfb-mrsh-cmu": {
+   "venue": "Hancock Whitney Stadium, Mobile",
+   "roof": "outdoor",
+   "temp": 58,
+   "feels": 58,
+   "wind": 7,
+   "gust": 10,
+   "precip": 1,
+   "cond": "Mostly sunny",
+   "detail": "Same-source kickoff pair (NWS gridpoint MOB/47,67, Thu Dec 24 snapshot): temp 58F, feelsLike 58F in the same 4 PM CT Sat Dec 26 segment, wind 7 mph gusting 10, precip 1%. No weather factor."
+  },
+  "cfb-minn-ucf": {
+   "venue": "Chase Field, Phoenix",
+   "roof": "outdoor",
+   "temp": 66,
+   "feels": 66,
+   "wind": 1,
+   "gust": 2,
+   "precip": 0,
+   "cond": "Sunny",
+   "detail": "Same-source kickoff pair (NWS gridpoint PSR/159,58, Thu Dec 24 snapshot): temp 66F, feelsLike 66F in the same 5 PM MT Sat Dec 26 segment, wind 1 mph gusting 2, precip 0%. Retractable roof - roof status not confirmed, but the outside forecast is mild, calm and dry, so no weather impact either way."
   }
  },
  "results": [
