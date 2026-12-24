@@ -1,5 +1,5 @@
 {
- "updatedAt": "Wed Dec 23, 2026, 11:30 PM CT",
+ "updatedAt": "Thu Dec 24, 2026, 7:00 AM CT",
  "games": [
   {
    "id": "nfl-hou-phi",
@@ -10,10 +10,10 @@
    "hn": "Eagles",
    "when": "Thu Dec 24 \u00b7 7:15 PM CT \u00b7 Week 16",
    "spread": 7,
-   "total": 36.5,
+   "total": 35.5,
    "ml": [
-    -354,
-    290
+    -338,
+    272
    ]
   },
   {
@@ -25,10 +25,10 @@
    "hn": "Bears",
    "when": "Fri Dec 25 \u00b7 12:00 PM CT \u00b7 Week 16",
    "spread": -3.5,
-   "total": 48.5,
+   "total": 48,
    "ml": [
     155,
-    -178
+    -177
    ]
   },
   {
@@ -43,7 +43,7 @@
    "total": 52.5,
    "ml": [
     -175,
-    147
+    150
    ]
   },
   {
@@ -69,11 +69,11 @@
    "home": "IND",
    "hn": "Colts",
    "when": "Sat Dec 26 \u00b7 3:30 PM CT \u00b7 Week 16",
-   "spread": 7,
+   "spread": 7.5,
    "total": 53.5,
    "ml": [
-    -340,
-    275
+    -371,
+    296
    ]
   },
   {
@@ -87,8 +87,8 @@
    "spread": -7,
    "total": 42.5,
    "ml": [
-    255,
-    -315
+    266,
+    -329
    ]
   },
   {
@@ -117,8 +117,8 @@
    "spread": 3,
    "total": 42.5,
    "ml": [
-    -151,
-    127
+    -156,
+    132
    ]
   },
   {
@@ -129,11 +129,11 @@
    "home": "BAL",
    "hn": "Ravens",
    "when": "Sun Dec 27 \u00b7 Week 16",
-   "spread": -2.5,
-   "total": 40.5,
+   "spread": -3,
+   "total": 41,
    "ml": [
-    124,
-    -146
+    131,
+    -155
    ]
   },
   {
@@ -147,8 +147,8 @@
    "spread": 4.5,
    "total": 41.5,
    "ml": [
-    -199,
-    167
+    -211,
+    176
    ]
   },
   {
@@ -159,11 +159,11 @@
    "home": "NYJ",
    "hn": "Jets",
    "when": "Sun Dec 27 \u00b7 Week 16",
-   "spread": -1.5,
+   "spread": -2.5,
    "total": 40.5,
    "ml": [
-    107,
-    -126
+    122,
+    -142
    ]
   },
   {
@@ -174,11 +174,11 @@
    "home": "NO",
    "hn": "Saints",
    "when": "Sun Dec 27 \u00b7 Week 16",
-   "spread": -6,
+   "spread": -6.5,
    "total": 44.5,
    "ml": [
-    225,
-    -274
+    227,
+    -276
    ]
   },
   {
@@ -189,11 +189,11 @@
    "home": "LV",
    "hn": "Raiders",
    "when": "Sun Dec 27 \u00b7 Week 16",
-   "spread": -2.5,
+   "spread": -3,
    "total": 51.5,
    "ml": [
-    125,
-    -148
+    132,
+    -157
    ]
   },
   {
@@ -204,11 +204,11 @@
    "home": "KC",
    "hn": "Chiefs",
    "when": "Sun Dec 27 \u00b7 Week 16",
-   "spread": 2.5,
-   "total": 47.5,
+   "spread": 3,
+   "total": 46.5,
    "ml": [
-    -154,
-    129
+    -175,
+    153
    ]
   },
   {
@@ -219,11 +219,11 @@
    "home": "DAL",
    "hn": "Cowboys",
    "when": "Sun Dec 27 \u00b7 7:20 PM CT \u00b7 Week 16",
-   "spread": 3.5,
-   "total": 54.5,
+   "spread": 4,
+   "total": 55,
    "ml": [
     -210,
-    175
+    180
    ]
   },
   {
@@ -234,296 +234,11 @@
    "home": "DET",
    "hn": "Lions",
    "when": "Mon Dec 28 \u00b7 7:15 PM CT \u00b7 Week 16",
-   "spread": -5.5,
-   "total": 50.5,
+   "spread": -6,
+   "total": 50,
    "ml": [
-    199,
-    -240
-   ]
-  },
-  {
-   "id": "nba-det-atl",
-   "sport": "nba",
-   "away": "DET",
-   "an": "Pistons",
-   "home": "ATL",
-   "hn": "Hawks",
-   "when": "Wed Dec 23 \u00b7 6:00 PM CT",
-   "spread": -1.5,
-   "total": 219.5,
-   "ml": [
-    105,
-    -130
-   ]
-  },
-  {
-   "id": "nba-cha-orl",
-   "sport": "nba",
-   "away": "CHA",
-   "an": "Hornets",
-   "home": "ORL",
-   "hn": "Magic",
-   "when": "Wed Dec 23 \u00b7 6:00 PM CT",
-   "spread": -3.5,
-   "total": 208.5,
-   "ml": [
-    130,
-    -155
-   ]
-  },
-  {
-   "id": "nba-cle-was",
-   "sport": "nba",
-   "away": "CLE",
-   "an": "Cavaliers",
-   "home": "WAS",
-   "hn": "Wizards",
-   "when": "Wed Dec 23 \u00b7 6:00 PM CT",
-   "spread": 7.5,
-   "total": 227.5,
-   "ml": [
-    -300,
-    250
-   ]
-  },
-  {
-   "id": "nba-por-bos",
-   "sport": "nba",
-   "away": "POR",
-   "an": "Trail Blazers",
-   "home": "BOS",
-   "hn": "Celtics",
-   "when": "Wed Dec 23 \u00b7 6:30 PM CT",
-   "spread": -9.5,
-   "total": 216.5,
-   "ml": [
-    320,
-    -400
-   ]
-  },
-  {
-   "id": "nba-sas-bkn",
-   "sport": "nba",
-   "away": "SAS",
-   "an": "Spurs",
-   "home": "BKN",
-   "hn": "Nets",
-   "when": "Wed Dec 23 \u00b7 6:30 PM CT",
-   "spread": 11.5,
-   "total": 216.5,
-   "ml": [
-    -500,
-    400
-   ]
-  },
-  {
-   "id": "nba-chi-mia",
-   "sport": "nba",
-   "away": "CHI",
-   "an": "Bulls",
-   "home": "MIA",
-   "hn": "Heat",
-   "when": "Wed Dec 23 \u00b7 6:30 PM CT",
-   "spread": -8.5,
-   "total": 237.5,
-   "ml": [
-    275,
-    -350
-   ]
-  },
-  {
-   "id": "nba-uta-nyk",
-   "sport": "nba",
-   "away": "UTA",
-   "an": "Jazz",
-   "home": "NYK",
-   "hn": "Knicks",
-   "when": "Wed Dec 23 \u00b7 6:30 PM CT",
-   "spread": -8.5,
-   "total": 223.5,
-   "ml": [
-    240,
-    -300
-   ]
-  },
-  {
-   "id": "nba-hou-phi",
-   "sport": "nba",
-   "away": "HOU",
-   "an": "Rockets",
-   "home": "PHI",
-   "hn": "76ers",
-   "when": "Wed Dec 23 \u00b7 6:30 PM CT",
-   "spread": 6.5,
-   "total": 224.5,
-   "ml": [
-    -235,
-    195
-   ]
-  },
-  {
-   "id": "nba-tor-mem",
-   "sport": "nba",
-   "away": "TOR",
-   "an": "Raptors",
-   "home": "MEM",
-   "hn": "Grizzlies",
-   "when": "Wed Dec 23 \u00b7 7:00 PM CT",
-   "spread": -6.5,
-   "total": 217.5,
-   "ml": [
-    225,
-    -275
-   ]
-  },
-  {
-   "id": "nba-min-mil",
-   "sport": "nba",
-   "away": "MIN",
-   "an": "Timberwolves",
-   "home": "MIL",
-   "hn": "Bucks",
-   "when": "Wed Dec 23 \u00b7 7:00 PM CT",
-   "spread": 10.5,
-   "total": 228.5,
-   "ml": [
-    -450,
-    350
-   ]
-  },
-  {
-   "id": "nba-okc-nop",
-   "sport": "nba",
-   "away": "OKC",
-   "an": "Thunder",
-   "home": "NOP",
-   "hn": "Pelicans",
-   "when": "Wed Dec 23 \u00b7 7:00 PM CT",
-   "spread": -1.5,
-   "total": 226.5,
-   "ml": [
-    -105,
-    -115
-   ]
-  },
-  {
-   "id": "nba-ind-phx",
-   "sport": "nba",
-   "away": "IND",
-   "an": "Pacers",
-   "home": "PHX",
-   "hn": "Suns",
-   "when": "Wed Dec 23 \u00b7 8:00 PM CT",
-   "spread": -3.5,
-   "total": 224.5,
-   "ml": [
-    125,
-    -150
-   ]
-  },
-  {
-   "id": "nba-den-lal",
-   "sport": "nba",
-   "away": "DEN",
-   "an": "Nuggets",
-   "home": "LAL",
-   "hn": "Lakers",
-   "when": "Wed Dec 23 \u00b7 9:00 PM CT",
-   "spread": -4.5,
-   "total": 233.5,
-   "ml": [
-    160,
-    -200
-   ]
-  },
-  {
-   "id": "nba-dal-sac",
-   "sport": "nba",
-   "away": "DAL",
-   "an": "Mavericks",
-   "home": "SAC",
-   "hn": "Kings",
-   "when": "Wed Dec 23 \u00b7 9:00 PM CT",
-   "spread": 5.5,
-   "total": 226.5,
-   "ml": [
-    -235,
-    190
-   ]
-  },
-  {
-   "id": "nba-gsw-lac",
-   "sport": "nba",
-   "away": "GSW",
-   "an": "Warriors",
-   "home": "LAC",
-   "hn": "Clippers",
-   "when": "Wed Dec 23 \u00b7 9:30 PM CT",
-   "spread": 4.5,
-   "total": 226.5,
-   "ml": [
-    -185,
-    155
-   ]
-  },
-  {
-   "id": "cfb-ula-jvst",
-   "sport": "cfb",
-   "away": "LA",
-   "an": "Ragin' Cajuns",
-   "home": "JVST",
-   "hn": "Gamecocks",
-   "when": "Wed Dec 23 \u00b7 1:00 PM CT \u00b7 New Orleans Bowl",
-   "spread": 2.5,
-   "total": 48.5,
-   "ml": [
-    -150,
-    125
-   ]
-  },
-  {
-   "id": "cfb-utsa-af",
-   "sport": "cfb",
-   "away": "UTSA",
-   "an": "Roadrunners",
-   "home": "AF",
-   "hn": "Falcons",
-   "when": "Wed Dec 23 \u00b7 4:30 PM CT \u00b7 Armed Forces Bowl",
-   "spread": -9.5,
-   "total": 54.5,
-   "ml": [
-    285,
-    -365
-   ]
-  },
-  {
-   "id": "cfb-stan-orsu",
-   "sport": "cfb",
-   "away": "STAN",
-   "an": "Cardinal",
-   "home": "ORSU",
-   "hn": "Beavers",
-   "when": "Wed Dec 23 \u00b7 6:30 PM CT \u00b7 Poinsettia Bowl",
-   "spread": -1.5,
-   "total": 64.5,
-   "ml": [
-    100,
-    -120
-   ]
-  },
-  {
-   "id": "cfb-lib-nm",
-   "sport": "cfb",
-   "away": "LIB",
-   "an": "Flames",
-   "home": "NM",
-   "hn": "Lobos",
-   "when": "Wed Dec 23 \u00b7 8:00 PM CT \u00b7 Frisco Bowl",
-   "spread": 3.5,
-   "total": 44.5,
-   "ml": [
-    -170,
-    140
+    215,
+    -261
    ]
   },
   {
@@ -535,10 +250,10 @@
    "hn": "Green Wave",
    "when": "Thu Dec 24 \u00b7 1:30 PM CT \u00b7 New Mexico Bowl",
    "spread": 1.5,
-   "total": 46.5,
+   "total": 45.5,
    "ml": [
-    -120,
-    100
+    -118,
+    -102
    ]
   },
   {
@@ -549,62 +264,87 @@
    "home": "UNLV",
    "hn": "Rebels",
    "when": "Thu Dec 24 \u00b7 6:00 PM CT \u00b7 Hawaii Bowl",
-   "spread": -2.5,
+   "spread": -3,
    "total": 50.5,
    "ml": [
-    120,
-    -140
+    125,
+    -148
    ]
   },
   {
-   "an": "Hoyas",
-   "away": "GTWN",
-   "hn": "Huskies",
-   "home": "UCONN",
-   "id": "cbb-gtwn-uconn",
+   "id": "cfb-uva-nu",
+   "sport": "cfb",
+   "away": "UVA",
+   "an": "Cavaliers",
+   "home": "NU",
+   "hn": "Wildcats",
+   "when": "Sat Dec 26 \u00b7 11:00 AM CT \u00b7 Pinstripe Bowl",
+   "spread": -2.5,
+   "total": 43.5,
    "ml": [
-    930,
-    -1420
-   ],
-   "proj": [
-    65.5,
-    80.9
-   ],
-   "rank": {
-    "away": null,
-    "home": 21
-   },
-   "simWin": 0.879,
-   "sport": "cbb",
-   "spread": -15.5,
-   "total": 148.5,
-   "when": "Wed Dec 23 \u00b7 2:00 PM CT",
-   "simTotal": 146.4
+    120,
+    -142
+   ]
   },
   {
-   "an": "Red Storm",
-   "away": "SJU",
-   "hn": "Pirates",
-   "home": "HALL",
-   "id": "cbb-sju-hall",
+   "id": "cfb-jmu-pitt",
+   "sport": "cfb",
+   "away": "JMU",
+   "an": "Dukes",
+   "home": "PITT",
+   "hn": "Panthers",
+   "when": "Sat Dec 26 \u00b7 1:00 PM CT \u00b7 Fenway Bowl",
+   "spread": 4.5,
+   "total": 51.5,
    "ml": [
-    -339,
-    271
-   ],
-   "proj": [
-    78.6,
-    70.7
-   ],
-   "rank": {
-    "away": 14,
-    "home": null
-   },
-   "simWin": 0.278,
-   "sport": "cbb",
-   "spread": 8.5,
-   "total": 142.5,
-   "when": "Wed Dec 23 \u00b7 7:00 PM CT",
-   "simTotal": 149.3
+    -205,
+    170
+   ]
+  },
+  {
+   "id": "cfb-ill-unc",
+   "sport": "cfb",
+   "away": "ILL",
+   "an": "Fighting Illini",
+   "home": "UNC",
+   "hn": "Tar Heels",
+   "when": "Sat Dec 26 \u00b7 2:30 PM CT \u00b7 Duke's Mayo Bowl",
+   "spread": -6.5,
+   "total": 47.5,
+   "ml": [
+    205,
+    -250
+   ]
+  },
+  {
+   "id": "cfb-mrsh-cmu",
+   "sport": "cfb",
+   "away": "MRSH",
+   "an": "Thundering Herd",
+   "home": "CMU",
+   "hn": "Chippewas",
+   "when": "Sat Dec 26 \u00b7 4:30 PM CT \u00b7 68 Ventures Bowl",
+   "spread": 3.5,
+   "total": 46.5,
+   "ml": [
+    -175,
+    145
+   ]
+  },
+  {
+   "id": "cfb-minn-ucf",
+   "sport": "cfb",
+   "away": "MINN",
+   "an": "Golden Gophers",
+   "home": "UCF",
+   "hn": "Knights",
+   "when": "Sat Dec 26 \u00b7 6:30 PM CT \u00b7 Cactus Bowl",
+   "spread": -3,
+   "total": 41.5,
+   "ml": [
+    136,
+    -162
+   ]
   }
  ],
  "players": {
@@ -855,475 +595,6 @@
       3.7
      ]
     }
-   ],
-   [
-    "Darius Cooper",
-    1,
-    "WR",
-    0.12,
-    0,
-    0.1,
-    0.74,
-    {
-     "rec": [
-      null,
-      22
-     ],
-     "receptions": [
-      null,
-      1.6
-     ]
-    }
-   ]
-  ],
-  "nba-hou-phi": [
-   [
-    "Alperen Sengun",
-    0,
-    "C",
-    33,
-    26,
-    9.0,
-    7.5,
-    {
-     "pts": [
-      null,
-      22.5
-     ],
-     "reb": [
-      null,
-      9.0
-     ],
-     "ast": [
-      null,
-      7.5
-     ],
-     "pra": [
-      null,
-      39.0
-     ]
-    },
-    null
-   ],
-   [
-    "Kevin Durant",
-    0,
-    "F",
-    33,
-    24,
-    5.0,
-    4.0,
-    {
-     "pts": [
-      null,
-      21.5
-     ],
-     "reb": [
-      null,
-      5.0
-     ],
-     "ast": [
-      null,
-      4.0
-     ],
-     "pra": [
-      null,
-      30.5
-     ]
-    },
-    null
-   ],
-   [
-    "Amen Thompson",
-    0,
-    "G",
-    33,
-    20,
-    7.0,
-    3.0,
-    {
-     "pts": [
-      null,
-      16.5
-     ],
-     "reb": [
-      null,
-      7.0
-     ],
-     "ast": [
-      null,
-      3.0
-     ],
-     "pra": [
-      null,
-      26.5
-     ]
-    },
-    null
-   ],
-   [
-    "Fred VanVleet",
-    0,
-    "G",
-    30,
-    18,
-    2.5,
-    6.0,
-    {
-     "pts": [
-      null,
-      12.5
-     ],
-     "reb": [
-      null,
-      2.5
-     ],
-     "ast": [
-      null,
-      6.0
-     ],
-     "pra": [
-      null,
-      21.0
-     ]
-    },
-    null
-   ],
-   [
-    "Tari Eason",
-    0,
-    "F",
-    24,
-    18,
-    6.0,
-    1.5,
-    {
-     "pts": [
-      null,
-      10.5
-     ],
-     "reb": [
-      null,
-      6.0
-     ],
-     "ast": [
-      null,
-      1.5
-     ],
-     "pra": [
-      null,
-      18.0
-     ]
-    },
-    null
-   ],
-   [
-    "Reed Sheppard",
-    0,
-    "G",
-    20,
-    20,
-    1.5,
-    2.5,
-    {
-     "pts": [
-      null,
-      9.0
-     ],
-     "reb": [
-      null,
-      1.5
-     ],
-     "ast": [
-      null,
-      2.5
-     ],
-     "pra": [
-      null,
-      13.0
-     ]
-    },
-    null
-   ],
-   [
-    "Marcus Smart",
-    0,
-    "G",
-    22,
-    18,
-    2.5,
-    3.0,
-    {
-     "pts": [
-      null,
-      7.0
-     ],
-     "reb": [
-      null,
-      2.5
-     ],
-     "ast": [
-      null,
-      3.0
-     ],
-     "pra": [
-      null,
-      12.5
-     ]
-    },
-    null
-   ],
-   [
-    "Steven Adams",
-    0,
-    "C",
-    13,
-    13,
-    5.5,
-    1.0,
-    {
-     "pts": [
-      null,
-      4.0
-     ],
-     "reb": [
-      null,
-      5.5
-     ],
-     "ast": [
-      null,
-      1.0
-     ],
-     "pra": [
-      null,
-      10.5
-     ]
-    },
-    null
-   ],
-   [
-    "Tyrese Maxey",
-    1,
-    "G",
-    35,
-    28,
-    3.0,
-    5.0,
-    {
-     "pts": [
-      null,
-      24.5
-     ],
-     "reb": [
-      null,
-      3.0
-     ],
-     "ast": [
-      null,
-      5.0
-     ],
-     "pra": [
-      null,
-      32.5
-     ]
-    },
-    null
-   ],
-   [
-    "Jaylen Brown",
-    1,
-    "F",
-    33,
-    27,
-    5.5,
-    3.5,
-    {
-     "pts": [
-      null,
-      20.5
-     ],
-     "reb": [
-      null,
-      5.5
-     ],
-     "ast": [
-      null,
-      3.5
-     ],
-     "pra": [
-      null,
-      29.5
-     ]
-    },
-    null
-   ],
-   [
-    "VJ Edgecombe",
-    1,
-    "G",
-    34,
-    18,
-    6.0,
-    4.5,
-    {
-     "pts": [
-      null,
-      13.5
-     ],
-     "reb": [
-      null,
-      6.0
-     ],
-     "ast": [
-      null,
-      4.5
-     ],
-     "pra": [
-      null,
-      24.0
-     ]
-    },
-    null
-   ],
-   [
-    "Anfernee Simons",
-    1,
-    "G",
-    22,
-    18,
-    1.5,
-    1.0,
-    {
-     "pts": [
-      null,
-      9.5
-     ],
-     "reb": [
-      null,
-      1.5
-     ],
-     "ast": [
-      null,
-      1.0
-     ],
-     "pra": [
-      null,
-      12.0
-     ]
-    },
-    null
-   ],
-   [
-    "Dominick Barlow",
-    1,
-    "F",
-    18,
-    18,
-    4.5,
-    0.5,
-    {
-     "pts": [
-      null,
-      8.5
-     ],
-     "reb": [
-      null,
-      4.5
-     ],
-     "ast": [
-      null,
-      0.5
-     ],
-     "pra": [
-      null,
-      13.5
-     ]
-    },
-    null
-   ],
-   [
-    "Kentavious Caldwell-Pope",
-    1,
-    "G",
-    24,
-    10,
-    2.5,
-    1.5,
-    {
-     "pts": [
-      null,
-      6.0
-     ],
-     "reb": [
-      null,
-      2.5
-     ],
-     "ast": [
-      null,
-      1.5
-     ],
-     "pra": [
-      null,
-      10.0
-     ]
-    },
-    null
-   ],
-   [
-    "Dean Wade",
-    1,
-    "F",
-    26,
-    7,
-    4.0,
-    2.0,
-    {
-     "pts": [
-      null,
-      4.5
-     ],
-     "reb": [
-      null,
-      4.0
-     ],
-     "ast": [
-      null,
-      2.0
-     ],
-     "pra": [
-      null,
-      10.5
-     ]
-    },
-    null
-   ],
-   [
-    "Jabari Walker",
-    1,
-    "F",
-    14,
-    17,
-    4.0,
-    1.0,
-    {
-     "pts": [
-      null,
-      5.5
-     ],
-     "reb": [
-      null,
-      4.0
-     ],
-     "ast": [
-      null,
-      1.0
-     ],
-     "pra": [
-      null,
-      10.5
-     ]
-    },
-    null
    ]
   ],
   "nfl-gb-chi": [
@@ -4902,7150 +4173,6 @@
     }
    ]
   ],
-  "nba-det-atl": [
-   [
-    "Daniss Jenkins",
-    0,
-    "G",
-    32,
-    24,
-    3.5,
-    4.5,
-    {
-     "pts": [
-      null,
-      15.5
-     ],
-     "reb": [
-      null,
-      3.5
-     ],
-     "ast": [
-      null,
-      4.5
-     ],
-     "pra": [
-      null,
-      23.5
-     ]
-    },
-    null
-   ],
-   [
-    "Duncan Robinson",
-    0,
-    "G",
-    30,
-    20,
-    2.0,
-    2.5,
-    {
-     "pts": [
-      null,
-      15.5
-     ],
-     "reb": [
-      null,
-      2.0
-     ],
-     "ast": [
-      null,
-      2.5
-     ],
-     "pra": [
-      null,
-      20.0
-     ]
-    },
-    null
-   ],
-   [
-    "Isaiah Joe",
-    0,
-    "G",
-    26,
-    22,
-    2.5,
-    3.0,
-    {
-     "pts": [
-      null,
-      13.5
-     ],
-     "reb": [
-      null,
-      2.5
-     ],
-     "ast": [
-      null,
-      3.0
-     ],
-     "pra": [
-      null,
-      19.0
-     ]
-    },
-    null
-   ],
-   [
-    "Ausar Thompson",
-    0,
-    "F",
-    30,
-    18,
-    8.5,
-    6.0,
-    {
-     "pts": [
-      null,
-      11.5
-     ],
-     "reb": [
-      null,
-      8.5
-     ],
-     "ast": [
-      null,
-      6.0
-     ],
-     "pra": [
-      null,
-      26.0
-     ]
-    },
-    null
-   ],
-   [
-    "John Collins",
-    0,
-    "F",
-    26,
-    20,
-    5.5,
-    1.0,
-    {
-     "pts": [
-      null,
-      12.5
-     ],
-     "reb": [
-      null,
-      5.5
-     ],
-     "ast": [
-      null,
-      1.0
-     ],
-     "pra": [
-      null,
-      19.0
-     ]
-    },
-    null
-   ],
-   [
-    "Paul Reed",
-    0,
-    "C",
-    25,
-    18,
-    7.0,
-    2.0,
-    {
-     "pts": [
-      null,
-      11.0
-     ],
-     "reb": [
-      null,
-      7.0
-     ],
-     "ast": [
-      null,
-      2.0
-     ],
-     "pra": [
-      null,
-      20.0
-     ]
-    },
-    null
-   ],
-   [
-    "Kevin Huerter",
-    0,
-    "G",
-    27,
-    18,
-    3.0,
-    3.0,
-    {
-     "pts": [
-      null,
-      10.0
-     ],
-     "reb": [
-      null,
-      3.0
-     ],
-     "ast": [
-      null,
-      3.0
-     ],
-     "pra": [
-      null,
-      16.0
-     ]
-    },
-    null
-   ],
-   [
-    "Ron Holland II",
-    0,
-    "F",
-    16,
-    18,
-    3.5,
-    1.5,
-    {
-     "pts": [
-      null,
-      6.5
-     ],
-     "reb": [
-      null,
-      3.5
-     ],
-     "ast": [
-      null,
-      1.5
-     ],
-     "pra": [
-      null,
-      11.5
-     ]
-    },
-    null
-   ],
-   [
-    "Nickeil Alexander-Walker",
-    1,
-    "G",
-    32,
-    28,
-    3.5,
-    3.0,
-    {
-     "pts": [
-      null,
-      21.0
-     ],
-     "reb": [
-      null,
-      3.5
-     ],
-     "ast": [
-      null,
-      3.0
-     ],
-     "pra": [
-      null,
-      27.5
-     ]
-    },
-    null
-   ],
-   [
-    "Onyeka Okongwu",
-    1,
-    "C",
-    31,
-    20,
-    8.0,
-    2.5,
-    {
-     "pts": [
-      null,
-      14.5
-     ],
-     "reb": [
-      null,
-      8.0
-     ],
-     "ast": [
-      null,
-      2.5
-     ],
-     "pra": [
-      null,
-      25.0
-     ]
-    },
-    null
-   ],
-   [
-    "Dyson Daniels",
-    1,
-    "G",
-    32,
-    16,
-    8.5,
-    6.0,
-    {
-     "pts": [
-      null,
-      9.5
-     ],
-     "reb": [
-      null,
-      8.5
-     ],
-     "ast": [
-      null,
-      6.0
-     ],
-     "pra": [
-      null,
-      24.0
-     ]
-    },
-    null
-   ],
-   [
-    "Kingston Flemings",
-    1,
-    "G",
-    26,
-    20,
-    3.0,
-    5.0,
-    {
-     "pts": [
-      null,
-      9.0
-     ],
-     "reb": [
-      null,
-      3.0
-     ],
-     "ast": [
-      null,
-      5.0
-     ],
-     "pra": [
-      null,
-      17.0
-     ]
-    },
-    null
-   ],
-   [
-    "Luguentz Dort",
-    1,
-    "F",
-    26,
-    18,
-    3.0,
-    1.5,
-    {
-     "pts": [
-      null,
-      9.5
-     ],
-     "reb": [
-      null,
-      3.0
-     ],
-     "ast": [
-      null,
-      1.5
-     ],
-     "pra": [
-      null,
-      14.0
-     ]
-    },
-    null
-   ],
-   [
-    "Corey Kispert",
-    1,
-    "F",
-    16,
-    22,
-    3.0,
-    1.5,
-    {
-     "pts": [
-      null,
-      9.5
-     ],
-     "reb": [
-      null,
-      3.0
-     ],
-     "ast": [
-      null,
-      1.5
-     ],
-     "pra": [
-      null,
-      14.0
-     ]
-    },
-    null
-   ],
-   [
-    "Jock Landale",
-    1,
-    "C",
-    15,
-    18,
-    4.5,
-    1.5,
-    {
-     "pts": [
-      null,
-      7.0
-     ],
-     "reb": [
-      null,
-      4.5
-     ],
-     "ast": [
-      null,
-      1.5
-     ],
-     "pra": [
-      null,
-      13.0
-     ]
-    },
-    null
-   ],
-   [
-    "Zuby Ejiofor",
-    1,
-    "C",
-    15,
-    16,
-    3.5,
-    1.0,
-    {
-     "pts": [
-      null,
-      6.0
-     ],
-     "reb": [
-      null,
-      3.5
-     ],
-     "ast": [
-      null,
-      1.0
-     ],
-     "pra": [
-      null,
-      10.5
-     ]
-    },
-    null
-   ]
-  ],
-  "nba-cha-orl": [
-   [
-    "Naz Reid",
-    0,
-    "C",
-    33,
-    24,
-    8.5,
-    2.5,
-    {
-     "pts": [
-      null,
-      17.0
-     ],
-     "reb": [
-      null,
-      8.5
-     ],
-     "ast": [
-      null,
-      2.5
-     ],
-     "pra": [
-      null,
-      28.0
-     ]
-    },
-    null
-   ],
-   [
-    "Brandon Miller",
-    0,
-    "F",
-    31,
-    26,
-    4.5,
-    3.0,
-    {
-     "pts": [
-      null,
-      19.0
-     ],
-     "reb": [
-      null,
-      4.5
-     ],
-     "ast": [
-      null,
-      3.0
-     ],
-     "pra": [
-      null,
-      26.5
-     ]
-    },
-    null
-   ],
-   [
-    "Coby White",
-    0,
-    "G",
-    26,
-    26,
-    2.5,
-    4.0,
-    {
-     "pts": [
-      null,
-      18.5
-     ],
-     "reb": [
-      null,
-      2.5
-     ],
-     "ast": [
-      null,
-      4.0
-     ],
-     "pra": [
-      null,
-      25.0
-     ]
-    },
-    null
-   ],
-   [
-    "Grayson Allen",
-    0,
-    "G",
-    29,
-    22,
-    3.0,
-    3.0,
-    {
-     "pts": [
-      null,
-      14.5
-     ],
-     "reb": [
-      null,
-      3.0
-     ],
-     "ast": [
-      null,
-      3.0
-     ],
-     "pra": [
-      null,
-      20.5
-     ]
-    },
-    null
-   ],
-   [
-    "Dennis Schroder",
-    0,
-    "G",
-    24,
-    20,
-    2.5,
-    4.0,
-    {
-     "pts": [
-      null,
-      8.0
-     ],
-     "reb": [
-      null,
-      2.5
-     ],
-     "ast": [
-      null,
-      4.0
-     ],
-     "pra": [
-      null,
-      14.5
-     ]
-    },
-    null
-   ],
-   [
-    "Grant Williams",
-    0,
-    "F",
-    20,
-    16,
-    2.5,
-    0.5,
-    {
-     "pts": [
-      null,
-      7.0
-     ],
-     "reb": [
-      null,
-      2.5
-     ],
-     "ast": [
-      null,
-      0.5
-     ],
-     "pra": [
-      null,
-      10.0
-     ]
-    },
-    null
-   ],
-   [
-    "Ryan Kalkbrenner",
-    0,
-    "C",
-    18,
-    14,
-    5.5,
-    1.5,
-    {
-     "pts": [
-      null,
-      5.0
-     ],
-     "reb": [
-      null,
-      5.5
-     ],
-     "ast": [
-      null,
-      1.5
-     ],
-     "pra": [
-      null,
-      12.0
-     ]
-    },
-    null
-   ],
-   [
-    "Tidjane Salaun",
-    0,
-    "F",
-    13,
-    18,
-    3.0,
-    0.5,
-    {
-     "pts": [
-      null,
-      5.5
-     ],
-     "reb": [
-      null,
-      3.0
-     ],
-     "ast": [
-      null,
-      0.5
-     ],
-     "pra": [
-      null,
-      9.0
-     ]
-    },
-    null
-   ],
-   [
-    "Desmond Bane",
-    1,
-    "G",
-    34,
-    22,
-    3.5,
-    3.0,
-    {
-     "pts": [
-      null,
-      19.0
-     ],
-     "reb": [
-      null,
-      3.5
-     ],
-     "ast": [
-      null,
-      3.0
-     ],
-     "pra": [
-      null,
-      25.5
-     ]
-    },
-    null
-   ],
-   [
-    "Tristan da Silva",
-    1,
-    "F",
-    30,
-    20,
-    3.5,
-    1.5,
-    {
-     "pts": [
-      null,
-      14.0
-     ],
-     "reb": [
-      null,
-      3.5
-     ],
-     "ast": [
-      null,
-      1.5
-     ],
-     "pra": [
-      null,
-      19.0
-     ]
-    },
-    null
-   ],
-   [
-    "Jalen Suggs",
-    1,
-    "G",
-    29,
-    22,
-    5.5,
-    5.0,
-    {
-     "pts": [
-      null,
-      13.5
-     ],
-     "reb": [
-      null,
-      5.5
-     ],
-     "ast": [
-      null,
-      5.0
-     ],
-     "pra": [
-      null,
-      24.0
-     ]
-    },
-    null
-   ],
-   [
-    "Anthony Black",
-    1,
-    "G",
-    31,
-    20,
-    5.0,
-    5.0,
-    {
-     "pts": [
-      null,
-      13.0
-     ],
-     "reb": [
-      null,
-      5.0
-     ],
-     "ast": [
-      null,
-      5.0
-     ],
-     "pra": [
-      null,
-      23.0
-     ]
-    },
-    null
-   ],
-   [
-    "Wendell Carter Jr.",
-    1,
-    "C",
-    31,
-    16,
-    8.5,
-    1.5,
-    {
-     "pts": [
-      null,
-      12.0
-     ],
-     "reb": [
-      null,
-      8.5
-     ],
-     "ast": [
-      null,
-      1.5
-     ],
-     "pra": [
-      null,
-      22.0
-     ]
-    },
-    null
-   ],
-   [
-    "Kevin Porter Jr.",
-    1,
-    "G",
-    19,
-    24,
-    3.5,
-    2.0,
-    {
-     "pts": [
-      null,
-      11.0
-     ],
-     "reb": [
-      null,
-      3.5
-     ],
-     "ast": [
-      null,
-      2.0
-     ],
-     "pra": [
-      null,
-      16.5
-     ]
-    },
-    null
-   ],
-   [
-    "Nikola Vucevic",
-    1,
-    "C",
-    15,
-    16,
-    4.5,
-    1.5,
-    {
-     "pts": [
-      null,
-      5.0
-     ],
-     "reb": [
-      null,
-      4.5
-     ],
-     "ast": [
-      null,
-      1.5
-     ],
-     "pra": [
-      null,
-      11.0
-     ]
-    },
-    null
-   ],
-   [
-    "Jevon Carter",
-    1,
-    "G",
-    14,
-    16,
-    1.0,
-    1.5,
-    {
-     "pts": [
-      null,
-      4.5
-     ],
-     "reb": [
-      null,
-      1.0
-     ],
-     "ast": [
-      null,
-      1.5
-     ],
-     "pra": [
-      null,
-      7.0
-     ]
-    },
-    null
-   ]
-  ],
-  "nba-cle-was": [
-   [
-    "Donovan Mitchell",
-    0,
-    "G",
-    34,
-    30,
-    4.5,
-    5.0,
-    {
-     "pts": [
-      null,
-      25.0
-     ],
-     "reb": [
-      null,
-      4.5
-     ],
-     "ast": [
-      null,
-      5.0
-     ],
-     "pra": [
-      null,
-      34.5
-     ]
-    },
-    null
-   ],
-   [
-    "James Harden",
-    0,
-    "G",
-    34,
-    26,
-    4.5,
-    6.5,
-    {
-     "pts": [
-      null,
-      19.0
-     ],
-     "reb": [
-      null,
-      4.5
-     ],
-     "ast": [
-      null,
-      6.5
-     ],
-     "pra": [
-      null,
-      30.0
-     ]
-    },
-    null
-   ],
-   [
-    "Evan Mobley",
-    0,
-    "F",
-    32,
-    22,
-    8.0,
-    3.5,
-    {
-     "pts": [
-      null,
-      16.5
-     ],
-     "reb": [
-      null,
-      8.0
-     ],
-     "ast": [
-      null,
-      3.5
-     ],
-     "pra": [
-      null,
-      28.0
-     ]
-    },
-    null
-   ],
-   [
-    "Jarrett Allen",
-    0,
-    "C",
-    28,
-    16,
-    8.5,
-    2.0,
-    {
-     "pts": [
-      null,
-      12.5
-     ],
-     "reb": [
-      null,
-      8.5
-     ],
-     "ast": [
-      null,
-      2.0
-     ],
-     "pra": [
-      null,
-      23.0
-     ]
-    },
-    null
-   ],
-   [
-    "Peyton Watson",
-    0,
-    "F",
-    27,
-    20,
-    4.0,
-    2.0,
-    {
-     "pts": [
-      null,
-      11.5
-     ],
-     "reb": [
-      null,
-      4.0
-     ],
-     "ast": [
-      null,
-      2.0
-     ],
-     "pra": [
-      null,
-      17.5
-     ]
-    },
-    null
-   ],
-   [
-    "Meleek Thomas",
-    0,
-    "F",
-    22,
-    22,
-    2.5,
-    1.5,
-    {
-     "pts": [
-      null,
-      11.5
-     ],
-     "reb": [
-      null,
-      2.5
-     ],
-     "ast": [
-      null,
-      1.5
-     ],
-     "pra": [
-      null,
-      15.5
-     ]
-    },
-    null
-   ],
-   [
-    "Sam Merrill",
-    0,
-    "G",
-    25,
-    18,
-    2.5,
-    2.0,
-    {
-     "pts": [
-      null,
-      9.0
-     ],
-     "reb": [
-      null,
-      2.5
-     ],
-     "ast": [
-      null,
-      2.0
-     ],
-     "pra": [
-      null,
-      13.5
-     ]
-    },
-    null
-   ],
-   [
-    "Mario Hezonja",
-    0,
-    "F",
-    17,
-    18,
-    5.0,
-    1.5,
-    {
-     "pts": [
-      null,
-      7.5
-     ],
-     "reb": [
-      null,
-      5.0
-     ],
-     "ast": [
-      null,
-      1.5
-     ],
-     "pra": [
-      null,
-      14.0
-     ]
-    },
-    null
-   ],
-   [
-    "Anthony Davis",
-    1,
-    "F",
-    35,
-    28,
-    11.5,
-    2.5,
-    {
-     "pts": [
-      null,
-      24.5
-     ],
-     "reb": [
-      null,
-      11.5
-     ],
-     "ast": [
-      null,
-      2.5
-     ],
-     "pra": [
-      null,
-      38.5
-     ]
-    },
-    null
-   ],
-   [
-    "Trae Young",
-    1,
-    "G",
-    34,
-    28,
-    2.5,
-    9.0,
-    {
-     "pts": [
-      null,
-      17.5
-     ],
-     "reb": [
-      null,
-      2.5
-     ],
-     "ast": [
-      null,
-      9.0
-     ],
-     "pra": [
-      null,
-      29.0
-     ]
-    },
-    null
-   ],
-   [
-    "Kyshawn George",
-    1,
-    "F",
-    34,
-    24,
-    5.0,
-    4.0,
-    {
-     "pts": [
-      null,
-      17.5
-     ],
-     "reb": [
-      null,
-      5.0
-     ],
-     "ast": [
-      null,
-      4.0
-     ],
-     "pra": [
-      null,
-      26.5
-     ]
-    },
-    null
-   ],
-   [
-    "AJ Dybantsa",
-    1,
-    "F",
-    34,
-    24,
-    7.5,
-    3.0,
-    {
-     "pts": [
-      null,
-      17.0
-     ],
-     "reb": [
-      null,
-      7.5
-     ],
-     "ast": [
-      null,
-      3.0
-     ],
-     "pra": [
-      null,
-      27.5
-     ]
-    },
-    null
-   ],
-   [
-    "Alex Sarr",
-    1,
-    "C",
-    26,
-    18,
-    6.0,
-    1.5,
-    {
-     "pts": [
-      null,
-      10.5
-     ],
-     "reb": [
-      null,
-      6.0
-     ],
-     "ast": [
-      null,
-      1.5
-     ],
-     "pra": [
-      null,
-      18.0
-     ]
-    },
-    null
-   ],
-   [
-    "Tre Johnson",
-    1,
-    "G",
-    18,
-    20,
-    1.5,
-    1.0,
-    {
-     "pts": [
-      null,
-      8.0
-     ],
-     "reb": [
-      null,
-      1.5
-     ],
-     "ast": [
-      null,
-      1.0
-     ],
-     "pra": [
-      null,
-      10.5
-     ]
-    },
-    null
-   ],
-   [
-    "Bilal Coulibaly",
-    1,
-    "F",
-    24,
-    14,
-    3.5,
-    0.5,
-    {
-     "pts": [
-      null,
-      6.5
-     ],
-     "reb": [
-      null,
-      3.5
-     ],
-     "ast": [
-      null,
-      0.5
-     ],
-     "pra": [
-      null,
-      10.5
-     ]
-    },
-    null
-   ],
-   [
-    "Bub Carrington",
-    1,
-    "G",
-    14,
-    16,
-    1.5,
-    1.5,
-    {
-     "pts": [
-      null,
-      4.0
-     ],
-     "reb": [
-      null,
-      1.5
-     ],
-     "ast": [
-      null,
-      1.5
-     ],
-     "pra": [
-      null,
-      7.0
-     ]
-    },
-    null
-   ]
-  ],
-  "nba-por-bos": [
-   [
-    "Deni Avdija",
-    0,
-    "F",
-    33,
-    28,
-    7.5,
-    6.5,
-    {
-     "pts": [
-      null,
-      23.5
-     ],
-     "reb": [
-      null,
-      7.5
-     ],
-     "ast": [
-      null,
-      6.5
-     ],
-     "pra": [
-      null,
-      37.5
-     ]
-    },
-    null
-   ],
-   [
-    "Jrue Holiday",
-    0,
-    "G",
-    28,
-    20,
-    4.0,
-    4.5,
-    {
-     "pts": [
-      null,
-      13.5
-     ],
-     "reb": [
-      null,
-      4.0
-     ],
-     "ast": [
-      null,
-      4.5
-     ],
-     "pra": [
-      null,
-      22.0
-     ]
-    },
-    null
-   ],
-   [
-    "Toumani Camara",
-    0,
-    "F",
-    32,
-    18,
-    4.5,
-    1.5,
-    {
-     "pts": [
-      null,
-      13.5
-     ],
-     "reb": [
-      null,
-      4.5
-     ],
-     "ast": [
-      null,
-      1.5
-     ],
-     "pra": [
-      null,
-      19.5
-     ]
-    },
-    null
-   ],
-   [
-    "Scoot Henderson",
-    0,
-    "G",
-    25,
-    22,
-    2.5,
-    2.0,
-    {
-     "pts": [
-      null,
-      12.0
-     ],
-     "reb": [
-      null,
-      2.5
-     ],
-     "ast": [
-      null,
-      2.0
-     ],
-     "pra": [
-      null,
-      16.5
-     ]
-    },
-    null
-   ],
-   [
-    "Donovan Clingan",
-    0,
-    "C",
-    27,
-    16,
-    11.0,
-    2.0,
-    {
-     "pts": [
-      null,
-      11.0
-     ],
-     "reb": [
-      null,
-      11.0
-     ],
-     "ast": [
-      null,
-      2.0
-     ],
-     "pra": [
-      null,
-      24.0
-     ]
-    },
-    null
-   ],
-   [
-    "Sidy Cissoko",
-    0,
-    "F",
-    25,
-    16,
-    3.5,
-    2.0,
-    {
-     "pts": [
-      null,
-      7.5
-     ],
-     "reb": [
-      null,
-      3.5
-     ],
-     "ast": [
-      null,
-      2.0
-     ],
-     "pra": [
-      null,
-      13.0
-     ]
-    },
-    null
-   ],
-   [
-    "Robert Williams III",
-    0,
-    "C",
-    16,
-    14,
-    6.5,
-    1.0,
-    {
-     "pts": [
-      null,
-      5.5
-     ],
-     "reb": [
-      null,
-      6.5
-     ],
-     "ast": [
-      null,
-      1.0
-     ],
-     "pra": [
-      null,
-      13.0
-     ]
-    },
-    null
-   ],
-   [
-    "Jayson Kent",
-    0,
-    "F",
-    15,
-    16,
-    2.0,
-    0.5,
-    {
-     "pts": [
-      null,
-      5.0
-     ],
-     "reb": [
-      null,
-      2.0
-     ],
-     "ast": [
-      null,
-      0.5
-     ],
-     "pra": [
-      null,
-      7.5
-     ]
-    },
-    null
-   ],
-   [
-    "Jayson Tatum",
-    1,
-    "F",
-    35,
-    30,
-    7.5,
-    7.0,
-    {
-     "pts": [
-      null,
-      27.0
-     ],
-     "reb": [
-      null,
-      7.5
-     ],
-     "ast": [
-      null,
-      7.0
-     ],
-     "pra": [
-      null,
-      41.5
-     ]
-    },
-    null
-   ],
-   [
-    "Paul George",
-    1,
-    "F",
-    30,
-    24,
-    5.0,
-    4.0,
-    {
-     "pts": [
-      null,
-      19.0
-     ],
-     "reb": [
-      null,
-      5.0
-     ],
-     "ast": [
-      null,
-      4.0
-     ],
-     "pra": [
-      null,
-      28.0
-     ]
-    },
-    null
-   ],
-   [
-    "Derrick White",
-    1,
-    "G",
-    31,
-    20,
-    3.5,
-    5.0,
-    {
-     "pts": [
-      null,
-      14.0
-     ],
-     "reb": [
-      null,
-      3.5
-     ],
-     "ast": [
-      null,
-      5.0
-     ],
-     "pra": [
-      null,
-      22.5
-     ]
-    },
-    null
-   ],
-   [
-    "Payton Pritchard",
-    1,
-    "G",
-    28,
-    20,
-    2.5,
-    4.0,
-    {
-     "pts": [
-      null,
-      13.5
-     ],
-     "reb": [
-      null,
-      2.5
-     ],
-     "ast": [
-      null,
-      4.0
-     ],
-     "pra": [
-      null,
-      20.0
-     ]
-    },
-    null
-   ],
-   [
-    "Neemias Queta",
-    1,
-    "C",
-    23,
-    16,
-    7.5,
-    2.0,
-    {
-     "pts": [
-      null,
-      10.5
-     ],
-     "reb": [
-      null,
-      7.5
-     ],
-     "ast": [
-      null,
-      2.0
-     ],
-     "pra": [
-      null,
-      20.0
-     ]
-    },
-    null
-   ],
-   [
-    "Sam Hauser",
-    1,
-    "F",
-    21,
-    16,
-    3.0,
-    1.5,
-    {
-     "pts": [
-      null,
-      8.0
-     ],
-     "reb": [
-      null,
-      3.0
-     ],
-     "ast": [
-      null,
-      1.5
-     ],
-     "pra": [
-      null,
-      12.5
-     ]
-    },
-    null
-   ],
-   [
-    "Baylor Scheierman",
-    1,
-    "G",
-    20,
-    16,
-    4.5,
-    1.5,
-    {
-     "pts": [
-      null,
-      7.0
-     ],
-     "reb": [
-      null,
-      4.5
-     ],
-     "ast": [
-      null,
-      1.5
-     ],
-     "pra": [
-      null,
-      13.0
-     ]
-    },
-    null
-   ],
-   [
-    "Mitchell Robinson",
-    1,
-    "C",
-    19,
-    12,
-    6.5,
-    1.0,
-    {
-     "pts": [
-      null,
-      5.5
-     ],
-     "reb": [
-      null,
-      6.5
-     ],
-     "ast": [
-      null,
-      1.0
-     ],
-     "pra": [
-      null,
-      13.0
-     ]
-    },
-    null
-   ]
-  ],
-  "nba-sas-bkn": [
-   [
-    "Victor Wembanyama",
-    0,
-    "C",
-    32,
-    32,
-    12.5,
-    3.0,
-    {
-     "pts": [
-      null,
-      32.0
-     ],
-     "reb": [
-      null,
-      12.5
-     ],
-     "ast": [
-      null,
-      3.0
-     ],
-     "pra": [
-      null,
-      47.5
-     ]
-    },
-    null
-   ],
-   [
-    "Dylan Harper",
-    0,
-    "G",
-    30,
-    24,
-    5.0,
-    4.5,
-    {
-     "pts": [
-      null,
-      19.0
-     ],
-     "reb": [
-      null,
-      5.0
-     ],
-     "ast": [
-      null,
-      4.5
-     ],
-     "pra": [
-      null,
-      28.5
-     ]
-    },
-    null
-   ],
-   [
-    "Stephon Castle",
-    0,
-    "G",
-    32,
-    24,
-    5.5,
-    7.0,
-    {
-     "pts": [
-      null,
-      18.0
-     ],
-     "reb": [
-      null,
-      5.5
-     ],
-     "ast": [
-      null,
-      7.0
-     ],
-     "pra": [
-      null,
-      30.5
-     ]
-    },
-    null
-   ],
-   [
-    "Devin Vassell",
-    0,
-    "G",
-    32,
-    20,
-    4.0,
-    3.0,
-    {
-     "pts": [
-      null,
-      12.5
-     ],
-     "reb": [
-      null,
-      4.0
-     ],
-     "ast": [
-      null,
-      3.0
-     ],
-     "pra": [
-      null,
-      19.5
-     ]
-    },
-    null
-   ],
-   [
-    "Julian Champagnie",
-    0,
-    "F",
-    29,
-    18,
-    5.0,
-    1.5,
-    {
-     "pts": [
-      null,
-      10.5
-     ],
-     "reb": [
-      null,
-      5.0
-     ],
-     "ast": [
-      null,
-      1.5
-     ],
-     "pra": [
-      null,
-      17.0
-     ]
-    },
-    null
-   ],
-   [
-    "Tobias Harris",
-    0,
-    "F",
-    22,
-    20,
-    6.5,
-    1.5,
-    {
-     "pts": [
-      null,
-      11.0
-     ],
-     "reb": [
-      null,
-      6.5
-     ],
-     "ast": [
-      null,
-      1.5
-     ],
-     "pra": [
-      null,
-      19.0
-     ]
-    },
-    null
-   ],
-   [
-    "Carter Bryant",
-    0,
-    "F",
-    16,
-    16,
-    2.5,
-    1.0,
-    {
-     "pts": [
-      null,
-      4.5
-     ],
-     "reb": [
-      null,
-      2.5
-     ],
-     "ast": [
-      null,
-      1.0
-     ],
-     "pra": [
-      null,
-      8.0
-     ]
-    },
-    null
-   ],
-   [
-    "Luke Kornet",
-    0,
-    "C",
-    15,
-    12,
-    3.5,
-    1.0,
-    {
-     "pts": [
-      null,
-      3.5
-     ],
-     "reb": [
-      null,
-      3.5
-     ],
-     "ast": [
-      null,
-      1.0
-     ],
-     "pra": [
-      null,
-      8.0
-     ]
-    },
-    null
-   ],
-   [
-    "Julius Randle",
-    1,
-    "F",
-    34,
-    26,
-    6.5,
-    4.5,
-    {
-     "pts": [
-      null,
-      22.0
-     ],
-     "reb": [
-      null,
-      6.5
-     ],
-     "ast": [
-      null,
-      4.5
-     ],
-     "pra": [
-      null,
-      33.0
-     ]
-    },
-    null
-   ],
-   [
-    "Trey Murphy III",
-    1,
-    "F",
-    33,
-    24,
-    4.5,
-    3.0,
-    {
-     "pts": [
-      null,
-      17.0
-     ],
-     "reb": [
-      null,
-      4.5
-     ],
-     "ast": [
-      null,
-      3.0
-     ],
-     "pra": [
-      null,
-      24.5
-     ]
-    },
-    null
-   ],
-   [
-    "Mikel Brown Jr.",
-    1,
-    "G",
-    26,
-    24,
-    2.5,
-    4.0,
-    {
-     "pts": [
-      null,
-      15.0
-     ],
-     "reb": [
-      null,
-      2.5
-     ],
-     "ast": [
-      null,
-      4.0
-     ],
-     "pra": [
-      null,
-      21.5
-     ]
-    },
-    null
-   ],
-   [
-    "Egor Demin",
-    1,
-    "G",
-    23,
-    20,
-    2.0,
-    3.0,
-    {
-     "pts": [
-      null,
-      11.5
-     ],
-     "reb": [
-      null,
-      2.0
-     ],
-     "ast": [
-      null,
-      3.0
-     ],
-     "pra": [
-      null,
-      16.5
-     ]
-    },
-    null
-   ],
-   [
-    "Jordan Poole",
-    1,
-    "G",
-    21,
-    22,
-    1.5,
-    2.5,
-    {
-     "pts": [
-      null,
-      11.5
-     ],
-     "reb": [
-      null,
-      1.5
-     ],
-     "ast": [
-      null,
-      2.5
-     ],
-     "pra": [
-      null,
-      15.5
-     ]
-    },
-    null
-   ],
-   [
-    "Day'Ron Sharpe",
-    1,
-    "C",
-    26,
-    16,
-    8.0,
-    4.0,
-    {
-     "pts": [
-      null,
-      9.0
-     ],
-     "reb": [
-      null,
-      8.0
-     ],
-     "ast": [
-      null,
-      4.0
-     ],
-     "pra": [
-      null,
-      21.0
-     ]
-    },
-    null
-   ],
-   [
-    "Danny Wolf",
-    1,
-    "F",
-    24,
-    18,
-    5.5,
-    2.0,
-    {
-     "pts": [
-      null,
-      9.0
-     ],
-     "reb": [
-      null,
-      5.5
-     ],
-     "ast": [
-      null,
-      2.0
-     ],
-     "pra": [
-      null,
-      16.5
-     ]
-    },
-    null
-   ],
-   [
-    "Noah Clowney",
-    1,
-    "F",
-    23,
-    18,
-    4.0,
-    1.5,
-    {
-     "pts": [
-      null,
-      8.0
-     ],
-     "reb": [
-      null,
-      4.0
-     ],
-     "ast": [
-      null,
-      1.5
-     ],
-     "pra": [
-      null,
-      13.5
-     ]
-    },
-    null
-   ]
-  ],
-  "nba-chi-mia": [
-   [
-    "Norman Powell",
-    0,
-    "G",
-    30,
-    29,
-    2.5,
-    2.0,
-    {
-     "pts": [
-      null,
-      21.5
-     ],
-     "reb": [
-      null,
-      2.5
-     ],
-     "ast": [
-      null,
-      2.0
-     ],
-     "pra": [
-      null,
-      26.0
-     ]
-    },
-    null
-   ],
-   [
-    "Matas Buzelis",
-    0,
-    "F",
-    28,
-    22,
-    5.0,
-    2.0,
-    {
-     "pts": [
-      null,
-      16.0
-     ],
-     "reb": [
-      null,
-      5.0
-     ],
-     "ast": [
-      null,
-      2.0
-     ],
-     "pra": [
-      null,
-      23.0
-     ]
-    },
-    null
-   ],
-   [
-    "Josh Giddey",
-    0,
-    "G",
-    29,
-    20,
-    6.5,
-    9.0,
-    {
-     "pts": [
-      null,
-      10.5
-     ],
-     "reb": [
-      null,
-      6.5
-     ],
-     "ast": [
-      null,
-      9.0
-     ],
-     "pra": [
-      null,
-      26.0
-     ]
-    },
-    null
-   ],
-   [
-    "Tre Jones",
-    0,
-    "G",
-    20,
-    25,
-    2.5,
-    4.5,
-    {
-     "pts": [
-      null,
-      12.5
-     ],
-     "reb": [
-      null,
-      2.5
-     ],
-     "ast": [
-      null,
-      4.5
-     ],
-     "pra": [
-      null,
-      19.5
-     ]
-    },
-    null
-   ],
-   [
-    "Buddy Hield",
-    0,
-    "G",
-    19,
-    19,
-    3.0,
-    2.0,
-    {
-     "pts": [
-      null,
-      10.0
-     ],
-     "reb": [
-      null,
-      3.0
-     ],
-     "ast": [
-      null,
-      2.0
-     ],
-     "pra": [
-      null,
-      15.0
-     ]
-    },
-    null
-   ],
-   [
-    "Isaac Okoro",
-    0,
-    "F",
-    25,
-    13,
-    3.0,
-    2.0,
-    {
-     "pts": [
-      null,
-      8.0
-     ],
-     "reb": [
-      null,
-      3.0
-     ],
-     "ast": [
-      null,
-      2.0
-     ],
-     "pra": [
-      null,
-      13.0
-     ]
-    },
-    null
-   ],
-   [
-    "Nic Claxton",
-    0,
-    "C",
-    22,
-    14,
-    4.5,
-    1.5,
-    {
-     "pts": [
-      null,
-      8.5
-     ],
-     "reb": [
-      null,
-      4.5
-     ],
-     "ast": [
-      null,
-      1.5
-     ],
-     "pra": [
-      null,
-      14.5
-     ]
-    },
-    null
-   ],
-   [
-    "Patrick Williams",
-    0,
-    "F",
-    20,
-    15,
-    3.0,
-    1.5,
-    {
-     "pts": [
-      null,
-      6.5
-     ],
-     "reb": [
-      null,
-      3.0
-     ],
-     "ast": [
-      null,
-      1.5
-     ],
-     "pra": [
-      null,
-      11.0
-     ]
-    },
-    null
-   ],
-   [
-    "Giannis Antetokounmpo",
-    1,
-    "F",
-    32,
-    32,
-    12.5,
-    5.5,
-    {
-     "pts": [
-      null,
-      27.5
-     ],
-     "reb": [
-      null,
-      12.5
-     ],
-     "ast": [
-      null,
-      5.5
-     ],
-     "pra": [
-      null,
-      45.5
-     ]
-    },
-    null
-   ],
-   [
-    "Bam Adebayo",
-    1,
-    "C",
-    33,
-    22,
-    8.5,
-    3.5,
-    {
-     "pts": [
-      null,
-      20.0
-     ],
-     "reb": [
-      null,
-      8.5
-     ],
-     "ast": [
-      null,
-      3.5
-     ],
-     "pra": [
-      null,
-      32.0
-     ]
-    },
-    null
-   ],
-   [
-    "Davion Mitchell",
-    1,
-    "G",
-    35,
-    18,
-    2.5,
-    9.0,
-    {
-     "pts": [
-      null,
-      15.5
-     ],
-     "reb": [
-      null,
-      2.5
-     ],
-     "ast": [
-      null,
-      9.0
-     ],
-     "pra": [
-      null,
-      27.0
-     ]
-    },
-    null
-   ],
-   [
-    "Klay Thompson",
-    1,
-    "G",
-    25,
-    21,
-    2.0,
-    2.0,
-    {
-     "pts": [
-      null,
-      14.5
-     ],
-     "reb": [
-      null,
-      2.0
-     ],
-     "ast": [
-      null,
-      2.0
-     ],
-     "pra": [
-      null,
-      18.5
-     ]
-    },
-    null
-   ],
-   [
-    "Pelle Larsson",
-    1,
-    "G",
-    28,
-    16,
-    3.5,
-    3.0,
-    {
-     "pts": [
-      null,
-      11.0
-     ],
-     "reb": [
-      null,
-      3.5
-     ],
-     "ast": [
-      null,
-      3.0
-     ],
-     "pra": [
-      null,
-      17.5
-     ]
-    },
-    null
-   ],
-   [
-    "Andrew Wiggins",
-    1,
-    "F",
-    24,
-    15,
-    2.5,
-    1.5,
-    {
-     "pts": [
-      null,
-      8.5
-     ],
-     "reb": [
-      null,
-      2.5
-     ],
-     "ast": [
-      null,
-      1.5
-     ],
-     "pra": [
-      null,
-      12.5
-     ]
-    },
-    null
-   ],
-   [
-    "Ryan Conwell",
-    1,
-    "G",
-    20,
-    17,
-    2.0,
-    1.5,
-    {
-     "pts": [
-      null,
-      8.5
-     ],
-     "reb": [
-      null,
-      2.0
-     ],
-     "ast": [
-      null,
-      1.5
-     ],
-     "pra": [
-      null,
-      12.0
-     ]
-    },
-    null
-   ],
-   [
-    "Bobby Portis Jr.",
-    1,
-    "F",
-    18,
-    19,
-    5.5,
-    1.0,
-    {
-     "pts": [
-      null,
-      7.5
-     ],
-     "reb": [
-      null,
-      5.5
-     ],
-     "ast": [
-      null,
-      1.0
-     ],
-     "pra": [
-      null,
-      14.0
-     ]
-    },
-    null
-   ]
-  ],
-  "nba-uta-nyk": [
-   [
-    "Keyonte George",
-    0,
-    "G",
-    34,
-    26,
-    3.5,
-    6.5,
-    {
-     "pts": [
-      null,
-      20.5
-     ],
-     "reb": [
-      null,
-      3.5
-     ],
-     "ast": [
-      null,
-      6.5
-     ],
-     "pra": [
-      null,
-      30.5
-     ]
-    },
-    null
-   ],
-   [
-    "Lauri Markkanen",
-    0,
-    "F",
-    30,
-    24,
-    6.0,
-    2.0,
-    {
-     "pts": [
-      null,
-      17.0
-     ],
-     "reb": [
-      null,
-      6.0
-     ],
-     "ast": [
-      null,
-      2.0
-     ],
-     "pra": [
-      null,
-      25.0
-     ]
-    },
-    null
-   ],
-   [
-    "Ace Bailey",
-    0,
-    "F",
-    31,
-    20,
-    5.5,
-    2.0,
-    {
-     "pts": [
-      null,
-      14.5
-     ],
-     "reb": [
-      null,
-      5.5
-     ],
-     "ast": [
-      null,
-      2.0
-     ],
-     "pra": [
-      null,
-      22.0
-     ]
-    },
-    null
-   ],
-   [
-    "Jaren Jackson Jr.",
-    0,
-    "F",
-    22,
-    29,
-    4.5,
-    1.5,
-    {
-     "pts": [
-      null,
-      14.5
-     ],
-     "reb": [
-      null,
-      4.5
-     ],
-     "ast": [
-      null,
-      1.5
-     ],
-     "pra": [
-      null,
-      20.5
-     ]
-    },
-    null
-   ],
-   [
-    "Brice Sensabaugh",
-    0,
-    "F",
-    21,
-    24,
-    4.0,
-    1.5,
-    {
-     "pts": [
-      null,
-      12.5
-     ],
-     "reb": [
-      null,
-      4.0
-     ],
-     "ast": [
-      null,
-      1.5
-     ],
-     "pra": [
-      null,
-      18.0
-     ]
-    },
-    null
-   ],
-   [
-    "Jaxson Hayes",
-    0,
-    "C",
-    23,
-    15,
-    6.5,
-    2.0,
-    {
-     "pts": [
-      null,
-      9.5
-     ],
-     "reb": [
-      null,
-      6.5
-     ],
-     "ast": [
-      null,
-      2.0
-     ],
-     "pra": [
-      null,
-      18.0
-     ]
-    },
-    null
-   ],
-   [
-    "Jusuf Nurkic",
-    0,
-    "C",
-    21,
-    18,
-    8.5,
-    7.0,
-    {
-     "pts": [
-      null,
-      7.0
-     ],
-     "reb": [
-      null,
-      8.5
-     ],
-     "ast": [
-      null,
-      7.0
-     ],
-     "pra": [
-      null,
-      22.5
-     ]
-    },
-    null
-   ],
-   [
-    "Svi Mykhailiuk",
-    0,
-    "G",
-    20,
-    15,
-    2.0,
-    1.5,
-    {
-     "pts": [
-      null,
-      7.0
-     ],
-     "reb": [
-      null,
-      2.0
-     ],
-     "ast": [
-      null,
-      1.5
-     ],
-     "pra": [
-      null,
-      10.5
-     ]
-    },
-    null
-   ],
-   [
-    "Jalen Brunson",
-    1,
-    "G",
-    35,
-    32,
-    3.0,
-    6.0,
-    {
-     "pts": [
-      null,
-      25.5
-     ],
-     "reb": [
-      null,
-      3.0
-     ],
-     "ast": [
-      null,
-      6.0
-     ],
-     "pra": [
-      null,
-      34.5
-     ]
-    },
-    null
-   ],
-   [
-    "Karl-Anthony Towns",
-    1,
-    "C",
-    33,
-    25,
-    13.5,
-    4.0,
-    {
-     "pts": [
-      null,
-      21.5
-     ],
-     "reb": [
-      null,
-      13.5
-     ],
-     "ast": [
-      null,
-      4.0
-     ],
-     "pra": [
-      null,
-      39.0
-     ]
-    },
-    null
-   ],
-   [
-    "OG Anunoby",
-    1,
-    "F",
-    34,
-    21,
-    5.5,
-    2.0,
-    {
-     "pts": [
-      null,
-      16.5
-     ],
-     "reb": [
-      null,
-      5.5
-     ],
-     "ast": [
-      null,
-      2.0
-     ],
-     "pra": [
-      null,
-      24.0
-     ]
-    },
-    null
-   ],
-   [
-    "Mikal Bridges",
-    1,
-    "F",
-    30,
-    17,
-    4.0,
-    3.0,
-    {
-     "pts": [
-      null,
-      11.0
-     ],
-     "reb": [
-      null,
-      4.0
-     ],
-     "ast": [
-      null,
-      3.0
-     ],
-     "pra": [
-      null,
-      18.0
-     ]
-    },
-    null
-   ],
-   [
-    "Josh Hart",
-    1,
-    "F",
-    32,
-    14,
-    6.5,
-    4.5,
-    {
-     "pts": [
-      null,
-      8.0
-     ],
-     "reb": [
-      null,
-      6.5
-     ],
-     "ast": [
-      null,
-      4.5
-     ],
-     "pra": [
-      null,
-      19.0
-     ]
-    },
-    null
-   ],
-   [
-    "Andre Drummond",
-    1,
-    "C",
-    13,
-    16,
-    7.0,
-    1.0,
-    {
-     "pts": [
-      null,
-      3.5
-     ],
-     "reb": [
-      null,
-      7.0
-     ],
-     "ast": [
-      null,
-      1.0
-     ],
-     "pra": [
-      null,
-      11.5
-     ]
-    },
-    null
-   ],
-   [
-    "Tyler Kolek",
-    1,
-    "G",
-    13,
-    17,
-    1.5,
-    3.5,
-    {
-     "pts": [
-      null,
-      4.5
-     ],
-     "reb": [
-      null,
-      1.5
-     ],
-     "ast": [
-      null,
-      3.5
-     ],
-     "pra": [
-      null,
-      9.5
-     ]
-    },
-    null
-   ],
-   [
-    "Jose Alvarado",
-    1,
-    "G",
-    12,
-    16,
-    1.0,
-    2.0,
-    {
-     "pts": [
-      null,
-      4.5
-     ],
-     "reb": [
-      null,
-      1.0
-     ],
-     "ast": [
-      null,
-      2.0
-     ],
-     "pra": [
-      null,
-      7.5
-     ]
-    },
-    null
-   ]
-  ],
-  "nba-tor-mem": [
-   [
-    "RJ Barrett",
-    0,
-    "F",
-    34,
-    26,
-    6.0,
-    4.0,
-    {
-     "pts": [
-      null,
-      19.5
-     ],
-     "reb": [
-      null,
-      6.0
-     ],
-     "ast": [
-      null,
-      4.0
-     ],
-     "pra": [
-      null,
-      29.5
-     ]
-    },
-    null
-   ],
-   [
-    "Immanuel Quickley",
-    0,
-    "G",
-    33,
-    23,
-    3.5,
-    7.0,
-    {
-     "pts": [
-      null,
-      18.0
-     ],
-     "reb": [
-      null,
-      3.5
-     ],
-     "ast": [
-      null,
-      7.0
-     ],
-     "pra": [
-      null,
-      28.5
-     ]
-    },
-    null
-   ],
-   [
-    "Collin Murray-Boyles",
-    0,
-    "F",
-    25,
-    20,
-    5.5,
-    2.0,
-    {
-     "pts": [
-      null,
-      11.5
-     ],
-     "reb": [
-      null,
-      5.5
-     ],
-     "ast": [
-      null,
-      2.0
-     ],
-     "pra": [
-      null,
-      19.0
-     ]
-    },
-    null
-   ],
-   [
-    "Ja'Kobe Walter",
-    0,
-    "G",
-    31,
-    15,
-    4.0,
-    2.0,
-    {
-     "pts": [
-      null,
-      11.5
-     ],
-     "reb": [
-      null,
-      4.0
-     ],
-     "ast": [
-      null,
-      2.0
-     ],
-     "pra": [
-      null,
-      17.5
-     ]
-    },
-    null
-   ],
-   [
-    "Jamal Shead",
-    0,
-    "G",
-    24,
-    17,
-    2.0,
-    6.0,
-    {
-     "pts": [
-      null,
-      8.0
-     ],
-     "reb": [
-      null,
-      2.0
-     ],
-     "ast": [
-      null,
-      6.0
-     ],
-     "pra": [
-      null,
-      16.0
-     ]
-    },
-    null
-   ],
-   [
-    "Jamison Battle",
-    0,
-    "F",
-    21,
-    17,
-    3.0,
-    0.5,
-    {
-     "pts": [
-      null,
-      10.0
-     ],
-     "reb": [
-      null,
-      3.0
-     ],
-     "ast": [
-      null,
-      0.5
-     ],
-     "pra": [
-      null,
-      13.5
-     ]
-    },
-    null
-   ],
-   [
-    "Allen Graves",
-    0,
-    "F",
-    20,
-    13,
-    4.0,
-    0.5,
-    {
-     "pts": [
-      null,
-      6.0
-     ],
-     "reb": [
-      null,
-      4.0
-     ],
-     "ast": [
-      null,
-      0.5
-     ],
-     "pra": [
-      null,
-      10.5
-     ]
-    },
-    null
-   ],
-   [
-    "Alijah Martin",
-    0,
-    "G",
-    13,
-    16,
-    2.0,
-    0.5,
-    {
-     "pts": [
-      null,
-      5.0
-     ],
-     "reb": [
-      null,
-      2.0
-     ],
-     "ast": [
-      null,
-      0.5
-     ],
-     "pra": [
-      null,
-      7.5
-     ]
-    },
-    null
-   ],
-   [
-    "Cedric Coward",
-    1,
-    "F",
-    30,
-    25,
-    8.0,
-    3.5,
-    {
-     "pts": [
-      null,
-      17.5
-     ],
-     "reb": [
-      null,
-      8.0
-     ],
-     "ast": [
-      null,
-      3.5
-     ],
-     "pra": [
-      null,
-      29.0
-     ]
-    },
-    null
-   ],
-   [
-    "Cameron Boozer",
-    1,
-    "F",
-    30,
-    25,
-    9.0,
-    5.0,
-    {
-     "pts": [
-      null,
-      16.0
-     ],
-     "reb": [
-      null,
-      9.0
-     ],
-     "ast": [
-      null,
-      5.0
-     ],
-     "pra": [
-      null,
-      30.0
-     ]
-    },
-    null
-   ],
-   [
-    "Cam Spencer",
-    1,
-    "G",
-    26,
-    20,
-    3.5,
-    6.0,
-    {
-     "pts": [
-      null,
-      14.0
-     ],
-     "reb": [
-      null,
-      3.5
-     ],
-     "ast": [
-      null,
-      6.0
-     ],
-     "pra": [
-      null,
-      23.5
-     ]
-    },
-    null
-   ],
-   [
-    "Zach Edey",
-    1,
-    "C",
-    21,
-    16,
-    7.0,
-    1.0,
-    {
-     "pts": [
-      null,
-      9.0
-     ],
-     "reb": [
-      null,
-      7.0
-     ],
-     "ast": [
-      null,
-      1.0
-     ],
-     "pra": [
-      null,
-      17.0
-     ]
-    },
-    null
-   ],
-   [
-    "Isaiah Stewart",
-    1,
-    "C",
-    19,
-    21,
-    4.5,
-    0.5,
-    {
-     "pts": [
-      null,
-      10.5
-     ],
-     "reb": [
-      null,
-      4.5
-     ],
-     "ast": [
-      null,
-      0.5
-     ],
-     "pra": [
-      null,
-      15.5
-     ]
-    },
-    null
-   ],
-   [
-    "Javon Small",
-    1,
-    "G",
-    18,
-    22,
-    3.0,
-    4.5,
-    {
-     "pts": [
-      null,
-      9.0
-     ],
-     "reb": [
-      null,
-      3.0
-     ],
-     "ast": [
-      null,
-      4.5
-     ],
-     "pra": [
-      null,
-      16.5
-     ]
-    },
-    null
-   ],
-   [
-    "Jerami Grant",
-    1,
-    "F",
-    22,
-    19,
-    2.0,
-    2.0,
-    {
-     "pts": [
-      null,
-      10.5
-     ],
-     "reb": [
-      null,
-      2.0
-     ],
-     "ast": [
-      null,
-      2.0
-     ],
-     "pra": [
-      null,
-      14.5
-     ]
-    },
-    null
-   ],
-   [
-    "Taylor Hendricks",
-    1,
-    "F",
-    18,
-    18,
-    3.5,
-    1.0,
-    {
-     "pts": [
-      null,
-      8.0
-     ],
-     "reb": [
-      null,
-      3.5
-     ],
-     "ast": [
-      null,
-      1.0
-     ],
-     "pra": [
-      null,
-      12.5
-     ]
-    },
-    null
-   ]
-  ],
-  "nba-min-mil": [
-   [
-    "LaMelo Ball",
-    0,
-    "G",
-    29,
-    30,
-    4.5,
-    6.5,
-    {
-     "pts": [
-      null,
-      19.5
-     ],
-     "reb": [
-      null,
-      4.5
-     ],
-     "ast": [
-      null,
-      6.5
-     ],
-     "pra": [
-      null,
-      30.5
-     ]
-    },
-    null
-   ],
-   [
-    "Ayo Dosunmu",
-    0,
-    "G",
-    33,
-    22,
-    4.0,
-    3.5,
-    {
-     "pts": [
-      null,
-      18.0
-     ],
-     "reb": [
-      null,
-      4.0
-     ],
-     "ast": [
-      null,
-      3.5
-     ],
-     "pra": [
-      null,
-      25.5
-     ]
-    },
-    null
-   ],
-   [
-    "Jaden McDaniels",
-    0,
-    "F",
-    34,
-    20,
-    6.5,
-    4.0,
-    {
-     "pts": [
-      null,
-      17.5
-     ],
-     "reb": [
-      null,
-      6.5
-     ],
-     "ast": [
-      null,
-      4.0
-     ],
-     "pra": [
-      null,
-      28.0
-     ]
-    },
-    null
-   ],
-   [
-    "Jonathan Kuminga",
-    0,
-    "F",
-    32,
-    20,
-    5.5,
-    2.5,
-    {
-     "pts": [
-      null,
-      14.0
-     ],
-     "reb": [
-      null,
-      5.5
-     ],
-     "ast": [
-      null,
-      2.5
-     ],
-     "pra": [
-      null,
-      22.0
-     ]
-    },
-    null
-   ],
-   [
-    "Rudy Gobert",
-    0,
-    "C",
-    30,
-    14,
-    10.0,
-    2.0,
-    {
-     "pts": [
-      null,
-      9.0
-     ],
-     "reb": [
-      null,
-      10.0
-     ],
-     "ast": [
-      null,
-      2.0
-     ],
-     "pra": [
-      null,
-      21.0
-     ]
-    },
-    null
-   ],
-   [
-    "Terrence Shannon Jr.",
-    0,
-    "G",
-    25,
-    22,
-    3.0,
-    3.0,
-    {
-     "pts": [
-      null,
-      13.5
-     ],
-     "reb": [
-      null,
-      3.0
-     ],
-     "ast": [
-      null,
-      3.0
-     ],
-     "pra": [
-      null,
-      19.5
-     ]
-    },
-    null
-   ],
-   [
-    "Bones Hyland",
-    0,
-    "G",
-    18,
-    27,
-    2.0,
-    3.5,
-    {
-     "pts": [
-      null,
-      13.0
-     ],
-     "reb": [
-      null,
-      2.0
-     ],
-     "ast": [
-      null,
-      3.5
-     ],
-     "pra": [
-      null,
-      18.5
-     ]
-    },
-    null
-   ],
-   [
-    "Trey Lyles",
-    0,
-    "F",
-    21,
-    14,
-    5.0,
-    1.0,
-    {
-     "pts": [
-      null,
-      7.5
-     ],
-     "reb": [
-      null,
-      5.0
-     ],
-     "ast": [
-      null,
-      1.0
-     ],
-     "pra": [
-      null,
-      13.5
-     ]
-    },
-    null
-   ],
-   [
-    "Tyler Herro",
-    1,
-    "G",
-    32,
-    28,
-    4.0,
-    4.5,
-    {
-     "pts": [
-      null,
-      21.0
-     ],
-     "reb": [
-      null,
-      4.0
-     ],
-     "ast": [
-      null,
-      4.5
-     ],
-     "pra": [
-      null,
-      29.5
-     ]
-    },
-    null
-   ],
-   [
-    "Kel'el Ware",
-    1,
-    "C",
-    23,
-    21,
-    8.0,
-    1.5,
-    {
-     "pts": [
-      null,
-      11.5
-     ],
-     "reb": [
-      null,
-      8.0
-     ],
-     "ast": [
-      null,
-      1.5
-     ],
-     "pra": [
-      null,
-      21.0
-     ]
-    },
-    null
-   ],
-   [
-    "Ryan Rollins",
-    1,
-    "G",
-    26,
-    24,
-    4.0,
-    4.5,
-    {
-     "pts": [
-      null,
-      12.5
-     ],
-     "reb": [
-      null,
-      4.0
-     ],
-     "ast": [
-      null,
-      4.5
-     ],
-     "pra": [
-      null,
-      21.0
-     ]
-    },
-    null
-   ],
-   [
-    "Brayden Burries",
-    1,
-    "G",
-    25,
-    21,
-    5.5,
-    3.0,
-    {
-     "pts": [
-      null,
-      12.5
-     ],
-     "reb": [
-      null,
-      5.5
-     ],
-     "ast": [
-      null,
-      3.0
-     ],
-     "pra": [
-      null,
-      21.0
-     ]
-    },
-    null
-   ],
-   [
-    "Kasparas Jakucionis",
-    1,
-    "G",
-    17,
-    21,
-    2.5,
-    3.0,
-    {
-     "pts": [
-      null,
-      8.0
-     ],
-     "reb": [
-      null,
-      2.5
-     ],
-     "ast": [
-      null,
-      3.0
-     ],
-     "pra": [
-      null,
-      13.5
-     ]
-    },
-    null
-   ],
-   [
-    "AJ Green",
-    1,
-    "G",
-    16,
-    15,
-    1.5,
-    1.0,
-    {
-     "pts": [
-      null,
-      6.5
-     ],
-     "reb": [
-      null,
-      1.5
-     ],
-     "ast": [
-      null,
-      1.0
-     ],
-     "pra": [
-      null,
-      9.0
-     ]
-    },
-    null
-   ],
-   [
-    "Nate Ament",
-    1,
-    "F",
-    19,
-    17,
-    3.0,
-    0.5,
-    {
-     "pts": [
-      null,
-      7.0
-     ],
-     "reb": [
-      null,
-      3.0
-     ],
-     "ast": [
-      null,
-      0.5
-     ],
-     "pra": [
-      null,
-      10.5
-     ]
-    },
-    null
-   ],
-   [
-    "Ousmane Dieng",
-    1,
-    "F",
-    18,
-    16,
-    3.0,
-    3.0,
-    {
-     "pts": [
-      null,
-      6.0
-     ],
-     "reb": [
-      null,
-      3.0
-     ],
-     "ast": [
-      null,
-      3.0
-     ],
-     "pra": [
-      null,
-      12.0
-     ]
-    },
-    null
-   ]
-  ],
-  "nba-okc-nop": [
-   [
-    "Shai Gilgeous-Alexander",
-    0,
-    "G",
-    34,
-    32,
-    4.0,
-    5.0,
-    {
-     "pts": [
-      null,
-      31.0
-     ],
-     "reb": [
-      null,
-      4.0
-     ],
-     "ast": [
-      null,
-      5.0
-     ],
-     "pra": [
-      null,
-      40.5
-     ]
-    },
-    null
-   ],
-   [
-    "Jared McCain",
-    0,
-    "G",
-    29,
-    20,
-    3.0,
-    1.5,
-    {
-     "pts": [
-      null,
-      15.5
-     ],
-     "reb": [
-      null,
-      3.0
-     ],
-     "ast": [
-      null,
-      1.5
-     ],
-     "pra": [
-      null,
-      20.0
-     ]
-    },
-    null
-   ],
-   [
-    "Aday Mara",
-    0,
-    "C",
-    24,
-    18,
-    7.5,
-    2.0,
-    {
-     "pts": [
-      null,
-      11.0
-     ],
-     "reb": [
-      null,
-      7.5
-     ],
-     "ast": [
-      null,
-      2.0
-     ],
-     "pra": [
-      null,
-      20.5
-     ]
-    },
-    null
-   ],
-   [
-    "Isaiah Hartenstein",
-    0,
-    "C",
-    27,
-    14,
-    11.0,
-    3.5,
-    {
-     "pts": [
-      null,
-      8.0
-     ],
-     "reb": [
-      null,
-      11.0
-     ],
-     "ast": [
-      null,
-      3.5
-     ],
-     "pra": [
-      null,
-      22.5
-     ]
-    },
-    null
-   ],
-   [
-    "Kenrich Williams",
-    0,
-    "F",
-    23,
-    17,
-    4.0,
-    1.5,
-    {
-     "pts": [
-      null,
-      8.5
-     ],
-     "reb": [
-      null,
-      4.0
-     ],
-     "ast": [
-      null,
-      1.5
-     ],
-     "pra": [
-      null,
-      14.5
-     ]
-    },
-    null
-   ],
-   [
-    "Bennett Stirtz",
-    0,
-    "G",
-    20,
-    18,
-    2.0,
-    1.5,
-    {
-     "pts": [
-      null,
-      9.0
-     ],
-     "reb": [
-      null,
-      2.0
-     ],
-     "ast": [
-      null,
-      1.5
-     ],
-     "pra": [
-      null,
-      12.0
-     ]
-    },
-    null
-   ],
-   [
-    "Micah Peavy",
-    0,
-    "F",
-    17,
-    15,
-    3.5,
-    0.5,
-    {
-     "pts": [
-      null,
-      3.0
-     ],
-     "reb": [
-      null,
-      3.5
-     ],
-     "ast": [
-      null,
-      0.5
-     ],
-     "pra": [
-      null,
-      7.5
-     ]
-    },
-    null
-   ],
-   [
-    "Nique Clifford",
-    0,
-    "G",
-    12,
-    15,
-    2.0,
-    0.5,
-    {
-     "pts": [
-      null,
-      3.5
-     ],
-     "reb": [
-      null,
-      2.0
-     ],
-     "ast": [
-      null,
-      0.5
-     ],
-     "pra": [
-      null,
-      6.0
-     ]
-    },
-    null
-   ],
-   [
-    "Zion Williamson",
-    1,
-    "F",
-    34,
-    28,
-    5.5,
-    3.0,
-    {
-     "pts": [
-      null,
-      23.0
-     ],
-     "reb": [
-      null,
-      5.5
-     ],
-     "ast": [
-      null,
-      3.0
-     ],
-     "pra": [
-      null,
-      31.5
-     ]
-    },
-    null
-   ],
-   [
-    "Michael Porter Jr.",
-    1,
-    "F",
-    34,
-    24,
-    7.0,
-    2.0,
-    {
-     "pts": [
-      null,
-      20.0
-     ],
-     "reb": [
-      null,
-      7.0
-     ],
-     "ast": [
-      null,
-      2.0
-     ],
-     "pra": [
-      null,
-      29.0
-     ]
-    },
-    null
-   ],
-   [
-    "Jeremiah Fears",
-    1,
-    "G",
-    31,
-    22,
-    4.5,
-    5.5,
-    {
-     "pts": [
-      null,
-      15.0
-     ],
-     "reb": [
-      null,
-      4.5
-     ],
-     "ast": [
-      null,
-      5.5
-     ],
-     "pra": [
-      null,
-      24.5
-     ]
-    },
-    null
-   ],
-   [
-    "Saddiq Bey",
-    1,
-    "F",
-    29,
-    20,
-    4.5,
-    2.5,
-    {
-     "pts": [
-      null,
-      14.0
-     ],
-     "reb": [
-      null,
-      4.5
-     ],
-     "ast": [
-      null,
-      2.5
-     ],
-     "pra": [
-      null,
-      21.0
-     ]
-    },
-    null
-   ],
-   [
-    "Jalen Green",
-    1,
-    "G",
-    28,
-    22,
-    3.5,
-    3.0,
-    {
-     "pts": [
-      null,
-      14.0
-     ],
-     "reb": [
-      null,
-      3.5
-     ],
-     "ast": [
-      null,
-      3.0
-     ],
-     "pra": [
-      null,
-      20.5
-     ]
-    },
-    null
-   ],
-   [
-    "Derik Queen",
-    1,
-    "C",
-    22,
-    20,
-    7.0,
-    2.0,
-    {
-     "pts": [
-      null,
-      11.5
-     ],
-     "reb": [
-      null,
-      7.0
-     ],
-     "ast": [
-      null,
-      2.0
-     ],
-     "pra": [
-      null,
-      20.5
-     ]
-    },
-    null
-   ],
-   [
-    "Herbert Jones",
-    1,
-    "F",
-    24,
-    13,
-    2.5,
-    1.5,
-    {
-     "pts": [
-      null,
-      6.0
-     ],
-     "reb": [
-      null,
-      2.5
-     ],
-     "ast": [
-      null,
-      1.5
-     ],
-     "pra": [
-      null,
-      10.0
-     ]
-    },
-    null
-   ],
-   [
-    "Yves Missi",
-    1,
-    "C",
-    20,
-    14,
-    8.0,
-    1.0,
-    {
-     "pts": [
-      null,
-      5.5
-     ],
-     "reb": [
-      null,
-      8.0
-     ],
-     "ast": [
-      null,
-      1.0
-     ],
-     "pra": [
-      null,
-      14.5
-     ]
-    },
-    null
-   ]
-  ],
-  "nba-ind-phx": [
-   [
-    "Pascal Siakam",
-    0,
-    "F",
-    32,
-    26,
-    5.5,
-    3.5,
-    {
-     "pts": [
-      null,
-      22.0
-     ],
-     "reb": [
-      null,
-      5.5
-     ],
-     "ast": [
-      null,
-      3.5
-     ],
-     "pra": [
-      null,
-      30.5
-     ]
-    },
-    null
-   ],
-   [
-    "Andrew Nembhard",
-    0,
-    "G",
-    32,
-    20,
-    2.5,
-    7.5,
-    {
-     "pts": [
-      null,
-      13.5
-     ],
-     "reb": [
-      null,
-      2.5
-     ],
-     "ast": [
-      null,
-      7.5
-     ],
-     "pra": [
-      null,
-      23.5
-     ]
-    },
-    null
-   ],
-   [
-    "Kelly Oubre Jr.",
-    0,
-    "F",
-    26,
-    20,
-    3.5,
-    1.0,
-    {
-     "pts": [
-      null,
-      13.5
-     ],
-     "reb": [
-      null,
-      3.5
-     ],
-     "ast": [
-      null,
-      1.0
-     ],
-     "pra": [
-      null,
-      18.0
-     ]
-    },
-    null
-   ],
-   [
-    "Aaron Nesmith",
-    0,
-    "F",
-    29,
-    19,
-    3.5,
-    2.5,
-    {
-     "pts": [
-      null,
-      12.5
-     ],
-     "reb": [
-      null,
-      3.5
-     ],
-     "ast": [
-      null,
-      2.5
-     ],
-     "pra": [
-      null,
-      18.5
-     ]
-    },
-    null
-   ],
-   [
-    "Ivica Zubac",
-    0,
-    "C",
-    26,
-    17,
-    10.5,
-    2.0,
-    {
-     "pts": [
-      null,
-      12.0
-     ],
-     "reb": [
-      null,
-      10.5
-     ],
-     "ast": [
-      null,
-      2.0
-     ],
-     "pra": [
-      null,
-      24.5
-     ]
-    },
-    null
-   ],
-   [
-    "Obi Toppin",
-    0,
-    "F",
-    20,
-    19,
-    4.0,
-    1.5,
-    {
-     "pts": [
-      null,
-      11.5
-     ],
-     "reb": [
-      null,
-      4.0
-     ],
-     "ast": [
-      null,
-      1.5
-     ],
-     "pra": [
-      null,
-      17.0
-     ]
-    },
-    null
-   ],
-   [
-    "T.J. McConnell",
-    0,
-    "G",
-    15,
-    24,
-    2.0,
-    4.5,
-    {
-     "pts": [
-      null,
-      7.5
-     ],
-     "reb": [
-      null,
-      2.0
-     ],
-     "ast": [
-      null,
-      4.5
-     ],
-     "pra": [
-      null,
-      14.0
-     ]
-    },
-    null
-   ],
-   [
-    "Jay Huff",
-    0,
-    "C",
-    14,
-    16,
-    2.5,
-    0.5,
-    {
-     "pts": [
-      null,
-      6.5
-     ],
-     "reb": [
-      null,
-      2.5
-     ],
-     "ast": [
-      null,
-      0.5
-     ],
-     "pra": [
-      null,
-      9.5
-     ]
-    },
-    null
-   ],
-   [
-    "Devin Booker",
-    1,
-    "G",
-    35,
-    30,
-    3.0,
-    5.0,
-    {
-     "pts": [
-      null,
-      26.0
-     ],
-     "reb": [
-      null,
-      3.0
-     ],
-     "ast": [
-      null,
-      5.0
-     ],
-     "pra": [
-      null,
-      34.0
-     ]
-    },
-    null
-   ],
-   [
-    "Miles Bridges",
-    1,
-    "F",
-    30,
-    21,
-    6.5,
-    3.0,
-    {
-     "pts": [
-      null,
-      15.0
-     ],
-     "reb": [
-      null,
-      6.5
-     ],
-     "ast": [
-      null,
-      3.0
-     ],
-     "pra": [
-      null,
-      24.5
-     ]
-    },
-    null
-   ],
-   [
-    "Collin Gillespie",
-    1,
-    "G",
-    26,
-    19,
-    3.5,
-    4.0,
-    {
-     "pts": [
-      null,
-      10.5
-     ],
-     "reb": [
-      null,
-      3.5
-     ],
-     "ast": [
-      null,
-      4.0
-     ],
-     "pra": [
-      null,
-      17.5
-     ]
-    },
-    null
-   ],
-   [
-    "Khaman Maluach",
-    1,
-    "C",
-    20,
-    15,
-    6.5,
-    1.0,
-    {
-     "pts": [
-      null,
-      8.0
-     ],
-     "reb": [
-      null,
-      6.5
-     ],
-     "ast": [
-      null,
-      1.0
-     ],
-     "pra": [
-      null,
-      15.5
-     ]
-    },
-    null
-   ],
-   [
-    "Jordan Goodwin",
-    1,
-    "G",
-    21,
-    17,
-    4.5,
-    2.5,
-    {
-     "pts": [
-      null,
-      8.0
-     ],
-     "reb": [
-      null,
-      4.5
-     ],
-     "ast": [
-      null,
-      2.5
-     ],
-     "pra": [
-      null,
-      15.0
-     ]
-    },
-    null
-   ],
-   [
-    "Luke Kennard",
-    1,
-    "G",
-    17,
-    16,
-    1.5,
-    1.5,
-    {
-     "pts": [
-      null,
-      7.0
-     ],
-     "reb": [
-      null,
-      1.5
-     ],
-     "ast": [
-      null,
-      1.5
-     ],
-     "pra": [
-      null,
-      10.0
-     ]
-    },
-    null
-   ],
-   [
-    "Oso Ighodaro",
-    1,
-    "F",
-    23,
-    13,
-    5.0,
-    3.0,
-    {
-     "pts": [
-      null,
-      5.5
-     ],
-     "reb": [
-      null,
-      5.0
-     ],
-     "ast": [
-      null,
-      3.0
-     ],
-     "pra": [
-      null,
-      13.5
-     ]
-    },
-    null
-   ],
-   [
-    "Ryan Dunn",
-    1,
-    "F",
-    16,
-    13,
-    4.0,
-    1.0,
-    {
-     "pts": [
-      null,
-      4.0
-     ],
-     "reb": [
-      null,
-      4.0
-     ],
-     "ast": [
-      null,
-      1.0
-     ],
-     "pra": [
-      null,
-      9.0
-     ]
-    },
-    null
-   ]
-  ],
-  "nba-den-lal": [
-   [
-    "Jamal Murray",
-    0,
-    "G",
-    36,
-    27,
-    4.5,
-    5.5,
-    {
-     "pts": [
-      null,
-      26.0
-     ],
-     "reb": [
-      null,
-      4.5
-     ],
-     "ast": [
-      null,
-      5.5
-     ],
-     "pra": [
-      null,
-      36.0
-     ]
-    },
-    null
-   ],
-   [
-    "Nikola Jokic",
-    0,
-    "C",
-    36,
-    29,
-    10.0,
-    8.5,
-    {
-     "pts": [
-      null,
-      24.0
-     ],
-     "reb": [
-      null,
-      10.0
-     ],
-     "ast": [
-      null,
-      8.5
-     ],
-     "pra": [
-      null,
-      43.0
-     ]
-    },
-    null
-   ],
-   [
-    "Rui Hachimura",
-    0,
-    "F",
-    30,
-    19,
-    6.0,
-    1.5,
-    {
-     "pts": [
-      null,
-      14.0
-     ],
-     "reb": [
-      null,
-      6.0
-     ],
-     "ast": [
-      null,
-      1.5
-     ],
-     "pra": [
-      null,
-      21.5
-     ]
-    },
-    null
-   ],
-   [
-    "Christian Braun",
-    0,
-    "G",
-    33,
-    18,
-    4.5,
-    2.5,
-    {
-     "pts": [
-      null,
-      13.0
-     ],
-     "reb": [
-      null,
-      4.5
-     ],
-     "ast": [
-      null,
-      2.5
-     ],
-     "pra": [
-      null,
-      20.0
-     ]
-    },
-    null
-   ],
-   [
-    "Cameron Johnson",
-    0,
-    "F",
-    28,
-    18,
-    3.5,
-    2.5,
-    {
-     "pts": [
-      null,
-      12.0
-     ],
-     "reb": [
-      null,
-      3.5
-     ],
-     "ast": [
-      null,
-      2.5
-     ],
-     "pra": [
-      null,
-      18.0
-     ]
-    },
-    null
-   ],
-   [
-    "Derrick Jones Jr.",
-    0,
-    "F",
-    28,
-    16,
-    4.5,
-    1.0,
-    {
-     "pts": [
-      null,
-      11.0
-     ],
-     "reb": [
-      null,
-      4.5
-     ],
-     "ast": [
-      null,
-      1.0
-     ],
-     "pra": [
-      null,
-      16.5
-     ]
-    },
-    null
-   ],
-   [
-    "DeMar DeRozan",
-    0,
-    "F",
-    22,
-    20,
-    2.5,
-    2.0,
-    {
-     "pts": [
-      null,
-      10.0
-     ],
-     "reb": [
-      null,
-      2.5
-     ],
-     "ast": [
-      null,
-      2.0
-     ],
-     "pra": [
-      null,
-      14.5
-     ]
-    },
-    null
-   ],
-   [
-    "Kris Dunn",
-    0,
-    "G",
-    23,
-    14,
-    3.5,
-    3.5,
-    {
-     "pts": [
-      null,
-      6.0
-     ],
-     "reb": [
-      null,
-      3.5
-     ],
-     "ast": [
-      null,
-      3.5
-     ],
-     "pra": [
-      null,
-      13.5
-     ]
-    },
-    null
-   ],
-   [
-    "Luka Doncic",
-    1,
-    "G",
-    36,
-    32,
-    6.5,
-    8.0,
-    {
-     "pts": [
-      null,
-      36.5
-     ],
-     "reb": [
-      null,
-      6.5
-     ],
-     "ast": [
-      null,
-      8.0
-     ],
-     "pra": [
-      null,
-      51.0
-     ]
-    },
-    null
-   ],
-   [
-    "Austin Reaves",
-    1,
-    "G",
-    36,
-    27,
-    4.0,
-    5.0,
-    {
-     "pts": [
-      null,
-      26.0
-     ],
-     "reb": [
-      null,
-      4.0
-     ],
-     "ast": [
-      null,
-      5.0
-     ],
-     "pra": [
-      null,
-      35.0
-     ]
-    },
-    null
-   ],
-   [
-    "Quentin Grimes",
-    1,
-    "G",
-    30,
-    19,
-    3.0,
-    3.0,
-    {
-     "pts": [
-      null,
-      13.0
-     ],
-     "reb": [
-      null,
-      3.0
-     ],
-     "ast": [
-      null,
-      3.0
-     ],
-     "pra": [
-      null,
-      19.0
-     ]
-    },
-    null
-   ],
-   [
-    "Walker Kessler",
-    1,
-    "C",
-    32,
-    15,
-    11.0,
-    2.0,
-    {
-     "pts": [
-      null,
-      12.5
-     ],
-     "reb": [
-      null,
-      11.0
-     ],
-     "ast": [
-      null,
-      2.0
-     ],
-     "pra": [
-      null,
-      25.5
-     ]
-    },
-    null
-   ],
-   [
-    "Collin Sexton",
-    1,
-    "G",
-    18,
-    20,
-    2.0,
-    2.5,
-    {
-     "pts": [
-      null,
-      10.0
-     ],
-     "reb": [
-      null,
-      2.0
-     ],
-     "ast": [
-      null,
-      2.5
-     ],
-     "pra": [
-      null,
-      14.5
-     ]
-    },
-    null
-   ],
-   [
-    "Ziaire Williams",
-    1,
-    "F",
-    22,
-    17,
-    2.5,
-    1.5,
-    {
-     "pts": [
-      null,
-      8.5
-     ],
-     "reb": [
-      null,
-      2.5
-     ],
-     "ast": [
-      null,
-      1.5
-     ],
-     "pra": [
-      null,
-      13.0
-     ]
-    },
-    null
-   ],
-   [
-    "Sandro Mamukelashvili",
-    1,
-    "F",
-    21,
-    16,
-    4.0,
-    1.5,
-    {
-     "pts": [
-      null,
-      8.0
-     ],
-     "reb": [
-      null,
-      4.0
-     ],
-     "ast": [
-      null,
-      1.5
-     ],
-     "pra": [
-      null,
-      13.5
-     ]
-    },
-    null
-   ],
-   [
-    "Jake LaRavia",
-    1,
-    "F",
-    26,
-    15,
-    4.5,
-    2.0,
-    {
-     "pts": [
-      null,
-      7.0
-     ],
-     "reb": [
-      null,
-      4.5
-     ],
-     "ast": [
-      null,
-      2.0
-     ],
-     "pra": [
-      null,
-      13.5
-     ]
-    },
-    null
-   ]
-  ],
-  "nba-dal-sac": [
-   [
-    "Cooper Flagg",
-    0,
-    "F",
-    35,
-    28,
-    7.0,
-    7.5,
-    {
-     "pts": [
-      null,
-      26.5
-     ],
-     "reb": [
-      null,
-      7.0
-     ],
-     "ast": [
-      null,
-      7.5
-     ],
-     "pra": [
-      null,
-      41.0
-     ]
-    },
-    null
-   ],
-   [
-    "Naji Marshall",
-    0,
-    "F",
-    23,
-    19,
-    2.5,
-    3.0,
-    {
-     "pts": [
-      null,
-      10.5
-     ],
-     "reb": [
-      null,
-      2.5
-     ],
-     "ast": [
-      null,
-      3.0
-     ],
-     "pra": [
-      null,
-      16.0
-     ]
-    },
-    null
-   ],
-   [
-    "Daniel Gafford",
-    0,
-    "C",
-    24,
-    14,
-    6.0,
-    2.0,
-    {
-     "pts": [
-      null,
-      10.5
-     ],
-     "reb": [
-      null,
-      6.0
-     ],
-     "ast": [
-      null,
-      2.0
-     ],
-     "pra": [
-      null,
-      18.5
-     ]
-    },
-    null
-   ],
-   [
-    "Zaccharie Risacher",
-    0,
-    "F",
-    24,
-    17,
-    4.5,
-    1.0,
-    {
-     "pts": [
-      null,
-      9.5
-     ],
-     "reb": [
-      null,
-      4.5
-     ],
-     "ast": [
-      null,
-      1.0
-     ],
-     "pra": [
-      null,
-      15.0
-     ]
-    },
-    null
-   ],
-   [
-    "Walter Clayton Jr.",
-    0,
-    "G",
-    16,
-    19,
-    2.0,
-    3.0,
-    {
-     "pts": [
-      null,
-      7.5
-     ],
-     "reb": [
-      null,
-      2.0
-     ],
-     "ast": [
-      null,
-      3.0
-     ],
-     "pra": [
-      null,
-      12.5
-     ]
-    },
-    null
-   ],
-   [
-    "Santi Aldama",
-    0,
-    "F",
-    16,
-    17,
-    3.5,
-    1.5,
-    {
-     "pts": [
-      null,
-      7.5
-     ],
-     "reb": [
-      null,
-      3.5
-     ],
-     "ast": [
-      null,
-      1.5
-     ],
-     "pra": [
-      null,
-      12.5
-     ]
-    },
-    null
-   ],
-   [
-    "Morez Johnson Jr.",
-    0,
-    "F",
-    19,
-    16,
-    5.0,
-    1.5,
-    {
-     "pts": [
-      null,
-      7.0
-     ],
-     "reb": [
-      null,
-      5.0
-     ],
-     "ast": [
-      null,
-      1.5
-     ],
-     "pra": [
-      null,
-      13.5
-     ]
-    },
-    null
-   ],
-   [
-    "Caleb Martin",
-    0,
-    "F",
-    23,
-    15,
-    3.5,
-    3.0,
-    {
-     "pts": [
-      null,
-      6.5
-     ],
-     "reb": [
-      null,
-      3.5
-     ],
-     "ast": [
-      null,
-      3.0
-     ],
-     "pra": [
-      null,
-      13.0
-     ]
-    },
-    null
-   ],
-   [
-    "Darius Acuff Jr.",
-    1,
-    "G",
-    37,
-    28,
-    3.5,
-    7.0,
-    {
-     "pts": [
-      null,
-      24.5
-     ],
-     "reb": [
-      null,
-      3.5
-     ],
-     "ast": [
-      null,
-      7.0
-     ],
-     "pra": [
-      null,
-      35.5
-     ]
-    },
-    null
-   ],
-   [
-    "Zach LaVine",
-    1,
-    "G",
-    32,
-    24,
-    4.0,
-    2.5,
-    {
-     "pts": [
-      null,
-      20.0
-     ],
-     "reb": [
-      null,
-      4.0
-     ],
-     "ast": [
-      null,
-      2.5
-     ],
-     "pra": [
-      null,
-      26.5
-     ]
-    },
-    null
-   ],
-   [
-    "De'Andre Hunter",
-    1,
-    "F",
-    34,
-    20,
-    4.5,
-    2.0,
-    {
-     "pts": [
-      null,
-      15.0
-     ],
-     "reb": [
-      null,
-      4.5
-     ],
-     "ast": [
-      null,
-      2.0
-     ],
-     "pra": [
-      null,
-      21.5
-     ]
-    },
-    null
-   ],
-   [
-    "Domantas Sabonis",
-    1,
-    "C",
-    32,
-    19,
-    13.0,
-    4.5,
-    {
-     "pts": [
-      null,
-      14.5
-     ],
-     "reb": [
-      null,
-      13.0
-     ],
-     "ast": [
-      null,
-      4.5
-     ],
-     "pra": [
-      null,
-      32.0
-     ]
-    },
-    null
-   ],
-   [
-    "Precious Achiuwa",
-    1,
-    "F",
-    24,
-    16,
-    6.0,
-    1.0,
-    {
-     "pts": [
-      null,
-      10.0
-     ],
-     "reb": [
-      null,
-      6.0
-     ],
-     "ast": [
-      null,
-      1.0
-     ],
-     "pra": [
-      null,
-      17.0
-     ]
-    },
-    null
-   ],
-   [
-    "Malik Monk",
-    1,
-    "G",
-    16,
-    20,
-    1.0,
-    3.0,
-    {
-     "pts": [
-      null,
-      7.5
-     ],
-     "reb": [
-      null,
-      1.0
-     ],
-     "ast": [
-      null,
-      3.0
-     ],
-     "pra": [
-      null,
-      12.0
-     ]
-    },
-    null
-   ],
-   [
-    "Emanuel Sharp",
-    1,
-    "G",
-    17,
-    16,
-    1.5,
-    1.0,
-    {
-     "pts": [
-      null,
-      5.0
-     ],
-     "reb": [
-      null,
-      1.5
-     ],
-     "ast": [
-      null,
-      1.0
-     ],
-     "pra": [
-      null,
-      7.5
-     ]
-    },
-    null
-   ],
-   [
-    "Dylan Cardwell",
-    1,
-    "C",
-    12,
-    12,
-    4.5,
-    0.5,
-    {
-     "pts": [
-      null,
-      3.0
-     ],
-     "reb": [
-      null,
-      4.5
-     ],
-     "ast": [
-      null,
-      0.5
-     ],
-     "pra": [
-      null,
-      8.0
-     ]
-    },
-    null
-   ]
-  ],
-  "nba-gsw-lac": [
-   [
-    "Yaxel Lendeborg",
-    0,
-    "F",
-    32,
-    23,
-    7.0,
-    4.0,
-    {
-     "pts": [
-      null,
-      19.0
-     ],
-     "reb": [
-      null,
-      7.0
-     ],
-     "ast": [
-      null,
-      4.0
-     ],
-     "pra": [
-      null,
-      30.0
-     ]
-    },
-    null
-   ],
-   [
-    "Brandin Podziemski",
-    0,
-    "G",
-    33,
-    22,
-    5.0,
-    4.0,
-    {
-     "pts": [
-      null,
-      16.5
-     ],
-     "reb": [
-      null,
-      5.0
-     ],
-     "ast": [
-      null,
-      4.0
-     ],
-     "pra": [
-      null,
-      25.5
-     ]
-    },
-    null
-   ],
-   [
-    "Brandon Williams",
-    0,
-    "G",
-    16,
-    22,
-    2.0,
-    2.0,
-    {
-     "pts": [
-      null,
-      11.0
-     ],
-     "reb": [
-      null,
-      2.0
-     ],
-     "ast": [
-      null,
-      2.0
-     ],
-     "pra": [
-      null,
-      15.0
-     ]
-    },
-    null
-   ],
-   [
-    "Charles Bassey",
-    0,
-    "C",
-    18,
-    16,
-    6.5,
-    1.0,
-    {
-     "pts": [
-      null,
-      9.5
-     ],
-     "reb": [
-      null,
-      6.5
-     ],
-     "ast": [
-      null,
-      1.0
-     ],
-     "pra": [
-      null,
-      17.5
-     ]
-    },
-    null
-   ],
-   [
-    "Gui Santos",
-    0,
-    "F",
-    20,
-    17,
-    3.5,
-    2.0,
-    {
-     "pts": [
-      null,
-      8.0
-     ],
-     "reb": [
-      null,
-      3.5
-     ],
-     "ast": [
-      null,
-      2.0
-     ],
-     "pra": [
-      null,
-      14.0
-     ]
-    },
-    null
-   ],
-   [
-    "Georges Niang",
-    0,
-    "F",
-    18,
-    15,
-    2.5,
-    1.5,
-    {
-     "pts": [
-      null,
-      6.0
-     ],
-     "reb": [
-      null,
-      2.5
-     ],
-     "ast": [
-      null,
-      1.5
-     ],
-     "pra": [
-      null,
-      10.0
-     ]
-    },
-    null
-   ],
-   [
-    "Will Richard",
-    0,
-    "G",
-    18,
-    15,
-    2.5,
-    1.0,
-    {
-     "pts": [
-      null,
-      6.0
-     ],
-     "reb": [
-      null,
-      2.5
-     ],
-     "ast": [
-      null,
-      1.0
-     ],
-     "pra": [
-      null,
-      9.5
-     ]
-    },
-    null
-   ],
-   [
-    "Gary Payton II",
-    0,
-    "G",
-    15,
-    14,
-    2.5,
-    1.0,
-    {
-     "pts": [
-      null,
-      5.5
-     ],
-     "reb": [
-      null,
-      2.5
-     ],
-     "ast": [
-      null,
-      1.0
-     ],
-     "pra": [
-      null,
-      8.5
-     ]
-    },
-    null
-   ],
-   [
-    "Darius Garland",
-    1,
-    "G",
-    32,
-    26,
-    2.0,
-    7.0,
-    {
-     "pts": [
-      null,
-      19.5
-     ],
-     "reb": [
-      null,
-      2.0
-     ],
-     "ast": [
-      null,
-      7.0
-     ],
-     "pra": [
-      null,
-      28.5
-     ]
-    },
-    null
-   ],
-   [
-    "Brandon Ingram",
-    1,
-    "F",
-    29,
-    28,
-    5.0,
-    4.0,
-    {
-     "pts": [
-      null,
-      16.5
-     ],
-     "reb": [
-      null,
-      5.0
-     ],
-     "ast": [
-      null,
-      4.0
-     ],
-     "pra": [
-      null,
-      25.0
-     ]
-    },
-    null
-   ],
-   [
-    "Brook Lopez",
-    1,
-    "C",
-    24,
-    16,
-    5.0,
-    1.5,
-    {
-     "pts": [
-      null,
-      13.0
-     ],
-     "reb": [
-      null,
-      5.0
-     ],
-     "ast": [
-      null,
-      1.5
-     ],
-     "pra": [
-      null,
-      20.0
-     ]
-    },
-    null
-   ],
-   [
-    "Aaron Gordon",
-    1,
-    "F",
-    28,
-    18,
-    5.0,
-    2.5,
-    {
-     "pts": [
-      null,
-      10.0
-     ],
-     "reb": [
-      null,
-      5.0
-     ],
-     "ast": [
-      null,
-      2.5
-     ],
-     "pra": [
-      null,
-      17.5
-     ]
-    },
-    null
-   ],
-   [
-    "Max Strus",
-    1,
-    "G",
-    25,
-    17,
-    4.0,
-    3.0,
-    {
-     "pts": [
-      null,
-      8.0
-     ],
-     "reb": [
-      null,
-      4.0
-     ],
-     "ast": [
-      null,
-      3.0
-     ],
-     "pra": [
-      null,
-      15.0
-     ]
-    },
-    null
-   ],
-   [
-    "Kobe Sanders",
-    1,
-    "G",
-    19,
-    16,
-    2.0,
-    1.5,
-    {
-     "pts": [
-      null,
-      6.5
-     ],
-     "reb": [
-      null,
-      2.0
-     ],
-     "ast": [
-      null,
-      1.5
-     ],
-     "pra": [
-      null,
-      10.5
-     ]
-    },
-    null
-   ],
-   [
-    "Gradey Dick",
-    1,
-    "G",
-    15,
-    15,
-    2.5,
-    0.5,
-    {
-     "pts": [
-      null,
-      6.5
-     ],
-     "reb": [
-      null,
-      2.5
-     ],
-     "ast": [
-      null,
-      0.5
-     ],
-     "pra": [
-      null,
-      10.0
-     ]
-    },
-    null
-   ],
-   [
-    "Baba Miller",
-    1,
-    "F",
-    10,
-    13,
-    2.5,
-    1.0,
-    {
-     "pts": [
-      null,
-      4.5
-     ],
-     "reb": [
-      null,
-      2.5
-     ],
-     "ast": [
-      null,
-      1.0
-     ],
-     "pra": [
-      null,
-      8.0
-     ]
-    },
-    null
-   ]
-  ],
-  "cfb-ula-jvst": [
-   [
-    "Lunch Winfield",
-    0,
-    "QB",
-    0,
-    0.12,
-    0.1,
-    0.99,
-    {
-     "pass": [
-      170.5,
-      167
-     ],
-     "rush": [
-      44.5,
-      53
-     ]
-    }
-   ],
-   [
-    "Steven Blanco",
-    0,
-    "RB",
-    0.05,
-    0.55,
-    0.32,
-    0.72,
-    {
-     "rush": [
-      88.5,
-      48
-     ],
-     "rec": [
-      null,
-      3
-     ]
-    }
-   ],
-   [
-    "Shelton Sampson Jr.",
-    0,
-    "WR",
-    0.24,
-    0,
-    0.22,
-    0.86,
-    {
-     "rec": [
-      null,
-      24
-     ],
-     "receptions": [
-      null,
-      1.6
-     ]
-    }
-   ],
-   [
-    "KeDarius Wade",
-    0,
-    "WR",
-    0.2,
-    0,
-    0.16,
-    0.82,
-    {
-     "rec": [
-      null,
-      34
-     ],
-     "receptions": [
-      null,
-      1.7
-     ]
-    }
-   ],
-   [
-    "Trenton Chaney",
-    0,
-    "WR",
-    0.15,
-    0,
-    0.1,
-    0.78,
-    {
-     "rec": [
-      null,
-      26
-     ],
-     "receptions": [
-      null,
-      2.1
-     ]
-    }
-   ],
-   [
-    "Caden Jensen",
-    0,
-    "TE",
-    0.15,
-    0,
-    0.12,
-    0.8,
-    {
-     "rec": [
-      null,
-      26
-     ],
-     "receptions": [
-      null,
-      2.1
-     ]
-    }
-   ],
-   [
-    "Brock Chappell",
-    0,
-    "TE",
-    0.11,
-    0,
-    0.08,
-    0.74,
-    {
-     "rec": [
-      null,
-      18
-     ],
-     "receptions": [
-      null,
-      1.8
-     ]
-    }
-   ],
-   [
-    "Jack Moran",
-    1,
-    "QB",
-    0,
-    0.04,
-    0.03,
-    0.7,
-    {
-     "pass": [
-      null,
-      105
-     ],
-     "rush": [
-      null,
-      2
-     ]
-    }
-   ],
-   [
-    "Khristian Lando",
-    1,
-    "RB",
-    0.04,
-    0.35,
-    0.18,
-    0.55,
-    {
-     "rush": [
-      22.5,
-      17
-     ],
-     "rec": [
-      null,
-      6
-     ]
-    }
-   ],
-   [
-    "Deondre Johnson",
-    1,
-    "WR",
-    0.26,
-    0,
-    0.24,
-    0.88,
-    {
-     "rec": [
-      null,
-      56
-     ],
-     "receptions": [
-      null,
-      2.8
-     ]
-    }
-   ],
-   [
-    "Darius Cannon",
-    1,
-    "WR",
-    0.18,
-    0,
-    0.14,
-    0.8,
-    {
-     "rec": [
-      null,
-      31
-     ],
-     "receptions": [
-      null,
-      3.1
-     ]
-    }
-   ]
-  ],
-  "cfb-utsa-af": [
-   [
-    "Owen McCown",
-    0,
-    "QB",
-    0,
-    0.06,
-    0.04,
-    0.99,
-    {
-     "pass": [
-      null,
-      210
-     ],
-     "rush": [
-      null,
-      8
-     ]
-    }
-   ],
-   [
-    "Will Henderson III",
-    0,
-    "RB",
-    0.06,
-    0.55,
-    0.32,
-    0.75,
-    {
-     "rush": [
-      null,
-      75
-     ],
-     "rec": [
-      null,
-      13
-     ]
-    }
-   ],
-   [
-    "Brandon High Jr.",
-    0,
-    "RB",
-    0.04,
-    0.25,
-    0.14,
-    0.45,
-    {
-     "rush": [
-      null,
-      30
-     ],
-     "rec": [
-      null,
-      4
-     ]
-    }
-   ],
-   [
-    "AJ Wilson",
-    0,
-    "WR",
-    0.24,
-    0,
-    0.22,
-    0.86,
-    {
-     "rec": [
-      null,
-      37
-     ],
-     "receptions": [
-      null,
-      2.3
-     ]
-    }
-   ],
-   [
-    "Mekhi Anderson",
-    0,
-    "WR",
-    0.2,
-    0,
-    0.16,
-    0.82,
-    {
-     "rec": [
-      null,
-      38
-     ],
-     "receptions": [
-      null,
-      3.0
-     ]
-    }
-   ],
-   [
-    "David Amador II",
-    0,
-    "WR",
-    0.21,
-    0,
-    0.14,
-    0.84,
-    {
-     "rec": [
-      null,
-      38
-     ],
-     "receptions": [
-      null,
-      4.5
-     ]
-    }
-   ],
-   [
-    "DJ Allen Jr.",
-    0,
-    "WR",
-    0.18,
-    0,
-    0.16,
-    0.8,
-    {
-     "rec": [
-      null,
-      40
-     ],
-     "receptions": [
-      null,
-      3.0
-     ]
-    }
-   ],
-   [
-    "Evan Medders",
-    1,
-    "QB",
-    0,
-    0.3,
-    0.28,
-    0.99,
-    {
-     "pass": [
-      null,
-      49
-     ],
-     "rush": [
-      null,
-      80
-     ]
-    }
-   ],
-   [
-    "Owen Allen",
-    1,
-    "RB",
-    0.04,
-    0.55,
-    0.38,
-    0.8,
-    {
-     "rush": [
-      null,
-      49
-     ]
-    }
-   ],
-   [
-    "Matt Long",
-    1,
-    "WR",
-    0.15,
-    0.05,
-    0.1,
-    0.6,
-    {
-     "rec": [
-      null,
-      12
-     ],
-     "receptions": [
-      null,
-      0.8
-     ],
-     "rush": [
-      null,
-      14
-     ]
-    }
-   ],
-   [
-    "Simon Kibbee",
-    1,
-    "TE",
-    0.14,
-    0,
-    0.14,
-    0.76,
-    {
-     "rec": [
-      null,
-      15
-     ],
-     "receptions": [
-      null,
-      1.0
-     ]
-    }
-   ],
-   [
-    "Adam Hrynciw",
-    1,
-    "WR",
-    0.13,
-    0,
-    0.1,
-    0.68,
-    {
-     "rec": [
-      null,
-      15
-     ],
-     "receptions": [
-      null,
-      0.8
-     ]
-    }
-   ]
-  ],
-  "cfb-stan-orsu": [
-   [
-    "Davis Warren",
-    0,
-    "QB",
-    0,
-    0.03,
-    0.02,
-    0.99,
-    {
-     "pass": [
-      null,
-      251
-     ],
-     "rush": [
-      null,
-      0
-     ]
-    }
-   ],
-   [
-    "Micah Ford",
-    0,
-    "RB",
-    0.07,
-    0.62,
-    0.38,
-    0.82,
-    {
-     "rush": [
-      null,
-      95
-     ],
-     "rec": [
-      null,
-      22
-     ]
-    }
-   ],
-   [
-    "Nico Brown",
-    0,
-    "WR",
-    0.25,
-    0,
-    0.23,
-    0.87,
-    {
-     "rec": [
-      null,
-      54
-     ],
-     "receptions": [
-      null,
-      4.3
-     ]
-    }
-   ],
-   [
-    "Caden High",
-    0,
-    "WR",
-    0.22,
-    0,
-    0.2,
-    0.85,
-    {
-     "rec": [
-      null,
-      51
-     ],
-     "receptions": [
-      null,
-      3.9
-     ]
-    }
-   ],
-   [
-    "Benji Blackburn",
-    0,
-    "TE",
-    0.17,
-    0,
-    0.16,
-    0.82,
-    {
-     "rec": [
-      null,
-      36
-     ],
-     "receptions": [
-      null,
-      3.6
-     ]
-    }
-   ],
-   [
-    "JonAnthony Hall",
-    0,
-    "WR",
-    0.13,
-    0,
-    0.1,
-    0.74,
-    {
-     "rec": [
-      null,
-      27
-     ],
-     "receptions": [
-      null,
-      1.5
-     ]
-    }
-   ],
-   [
-    "Maalik Murphy",
-    1,
-    "QB",
-    0,
-    0.03,
-    0.02,
-    0.9,
-    {
-     "pass": [
-      null,
-      212
-     ],
-     "rush": [
-      null,
-      0
-     ]
-    }
-   ],
-   [
-    "AJ Newberry",
-    1,
-    "RB",
-    0.08,
-    0.45,
-    0.25,
-    0.7,
-    {
-     "rush": [
-      null,
-      46
-     ],
-     "rec": [
-      null,
-      27
-     ]
-    }
-   ],
-   [
-    "Jake Reichle",
-    1,
-    "RB",
-    0.04,
-    0.25,
-    0.3,
-    0.45,
-    {
-     "rush": [
-      null,
-      17
-     ],
-     "rec": [
-      null,
-      5
-     ]
-    }
-   ],
-   [
-    "Jesse Legree",
-    1,
-    "WR",
-    0.3,
-    0,
-    0.28,
-    0.92,
-    {
-     "rec": [
-      null,
-      128
-     ],
-     "receptions": [
-      null,
-      7.3
-     ]
-    }
-   ]
-  ],
-  "cfb-lib-nm": [
-   [
-    "Deshawn Purdie",
-    0,
-    "QB",
-    0,
-    0.1,
-    0.08,
-    0.99,
-    {
-     "pass": [
-      null,
-      199
-     ],
-     "rush": [
-      null,
-      27
-     ]
-    }
-   ],
-   [
-    "Kam Davis",
-    0,
-    "RB",
-    0.03,
-    0.55,
-    0.34,
-    0.7,
-    {
-     "rush": [
-      null,
-      78
-     ],
-     "rec": [
-      null,
-      1
-     ]
-    }
-   ],
-   [
-    "Jaylon Coleman",
-    0,
-    "RB",
-    0.06,
-    0.22,
-    0.12,
-    0.45,
-    {
-     "rush": [
-      null,
-      30
-     ],
-     "rec": [
-      null,
-      15
-     ]
-    }
-   ],
-   [
-    "Makai Jackson",
-    0,
-    "WR",
-    0.26,
-    0,
-    0.24,
-    0.88,
-    {
-     "rec": [
-      null,
-      71
-     ],
-     "receptions": [
-      null,
-      3.6
-     ]
-    }
-   ],
-   [
-    "Jamari Person",
-    0,
-    "WR",
-    0.19,
-    0,
-    0.14,
-    0.8,
-    {
-     "rec": [
-      null,
-      38
-     ],
-     "receptions": [
-      null,
-      2.3
-     ]
-    }
-   ],
-   [
-    "Darius Copeland",
-    0,
-    "WR",
-    0.15,
-    0,
-    0.12,
-    0.76,
-    {
-     "rec": [
-      null,
-      31
-     ],
-     "receptions": [
-      null,
-      1.9
-     ]
-    }
-   ],
-   [
-    "Luke Moga",
-    1,
-    "QB",
-    0,
-    0.04,
-    0.03,
-    0.9,
-    {
-     "pass": [
-      null,
-      122
-     ],
-     "rush": [
-      null,
-      1
-     ]
-    }
-   ],
-   [
-    "Kiefer Sibley",
-    1,
-    "RB",
-    0.06,
-    0.58,
-    0.36,
-    0.78,
-    {
-     "rush": [
-      null,
-      66
-     ],
-     "rec": [
-      null,
-      13
-     ]
-    }
-   ],
-   [
-    "Bailen George",
-    1,
-    "WR",
-    0.24,
-    0,
-    0.22,
-    0.86,
-    {
-     "rec": [
-      null,
-      45
-     ],
-     "receptions": [
-      null,
-      3.4
-     ]
-    }
-   ],
-   [
-    "Cade Keith",
-    1,
-    "TE",
-    0.2,
-    0,
-    0.16,
-    0.82,
-    {
-     "rec": [
-      null,
-      38
-     ],
-     "receptions": [
-      null,
-      3.0
-     ]
-    }
-   ],
-   [
-    "DJ Darling",
-    1,
-    "WR",
-    0.13,
-    0,
-    0.1,
-    0.72,
-    {
-     "rec": [
-      null,
-      23
-     ],
-     "receptions": [
-      null,
-      1.2
-     ]
-    }
-   ]
-  ],
   "cfb-wyo-tul": [
    [
     "Tyler Hughes",
@@ -12234,25 +4361,6 @@
     }
    ],
    [
-    "Anthony Brown-Stephens",
-    1,
-    "WR",
-    0.15,
-    0,
-    0.12,
-    0.78,
-    {
-     "rec": [
-      null,
-      28
-     ],
-     "receptions": [
-      null,
-      2.7
-     ]
-    }
-   ],
-   [
     "Bredell Richardson",
     1,
     "WR",
@@ -12326,7 +4434,34 @@
      ],
      "rec": [
       null,
-      1
+      10
+     ],
+     "receptions": [
+      null,
+      1.1
+     ]
+    }
+   ],
+   [
+    "Javion Kinnard",
+    0,
+    "RB",
+    0.06,
+    0.33,
+    0.08,
+    0.7,
+    {
+     "rush": [
+      null,
+      68
+     ],
+     "rec": [
+      null,
+      8
+     ],
+     "receptions": [
+      null,
+      0.9
      ]
     }
    ],
@@ -12334,75 +4469,18 @@
     "Nathan Acevedo",
     0,
     "WR",
-    0.24,
+    0.34,
     0,
-    0.2,
+    0.3,
     0.85,
     {
      "rec": [
       null,
-      36
+      58
      ],
      "receptions": [
       null,
-      3.1
-     ]
-    }
-   ],
-   [
-    "Jaylon Hawkins",
-    0,
-    "WR",
-    0.22,
-    0,
-    0.18,
-    0.84,
-    {
-     "rec": [
-      null,
-      44
-     ],
-     "receptions": [
-      null,
-      2.7
-     ]
-    }
-   ],
-   [
-    "Jordan Napier",
-    0,
-    "WR",
-    0.1,
-    0,
-    0.08,
-    0.72,
-    {
-     "rec": [
-      null,
-      16
-     ],
-     "receptions": [
-      null,
-      1.7
-     ]
-    }
-   ],
-   [
-    "Bert Emanuel Jr.",
-    0,
-    "WR",
-    0.11,
-    0,
-    0.1,
-    0.74,
-    {
-     "rec": [
-      null,
-      20
-     ],
-     "receptions": [
-      null,
-      1.6
+      4.6
      ]
     }
    ],
@@ -12522,14 +4600,14 @@
    ]
   ]
  },
- "sharpSrc": "Lines refreshed Wed Dec 23, 2026 morning CT: NBA via BetMGM (openings FanDuel first-tracked); NFL Week 16 via bet365 / SportsbookReview / VegasInsider (Dec 23); CFB bowls Dec 23-24 consensus. DraftKings spread bet % published for all 16 NFL games (EducatedBets Dec 23 snapshot) \u2014 six games flag 80%+ of bets on one side: CIN 87%, CAR 82%, CLE 92%, NE 94%, SF 83%, DET 85%. Circa splits published only for HOU-PHI (PHI 97% of spread money) and GB-CHI (CHI 95% of money). NBA bet/money splits and Circa splits were not published for this board; bowl splits not published. NHL: no games Wed Dec 23 \u2014 league holiday break Dec 23-25, play resumes Dec 26.",
+ "sharpSrc": "Lines refreshed Thu Dec 24, 2026 morning CT: NFL Week 16 via VegasOdds/BetOnline cross-checked with betwatch.io consensus (Dec 24) and DraftKings lines on the splits boards; CFB bowls via DraftKings (Dec 24). DraftKings spread bet % published for all 16 NFL games - 80%+ of bets flags: NE 95% of bets at NYJ, CLE 90% at BAL (Circa money 94% the other way on BAL - reverse setup), DET 86%, CIN 85% (91% of money), SF 84%, CAR 81-82%. TB at ATL is the sharp-money outlier the other way: TB 34% of bets but 83% of money. NBA: NO games Thu Dec 24 (league Christmas Eve rest day, verified) - the 5-game Christmas slate is Dec 25. NHL: no games Dec 24 (Christmas break Dec 23-25, resumes Dec 26). CBB: no AP Top 25 games Dec 24 (verified). Bowl bet/money splits not published.",
  "sharp": {
-  "nba-hou-phi": {
-   "ls": 6.5,
-   "lt": 224.5,
+  "nfl-hou-phi": {
+   "ls": 7,
+   "lt": 35.5,
    "sp": [
-    null,
-    null
+    48,
+    52
    ],
    "tot": [
     null,
@@ -12540,16 +4618,16 @@
     null
    ],
    "circa": null,
-   "openSp": 3.5,
-   "openTot": 227.5,
-   "note": "Houston Rockets (21-8) at Philadelphia 76ers (19-10). Philadelphia +6.5, total 224.5, ML Houston -235 / Philadelphia +195. BIG move toward Houston: Philadelphia opened +3.5 and is now +6.5, and the total has dropped from 227.5 to 224.5. Injuries: Houston is without Jabari Smith Jr. (ankle); Tari Eason (toe) and Marcus Smart (back) are questionable. Philadelphia is without LeBron James (back), Joel Embiid (ankle) and Ariel Hukporti (Achilles). Bet/money splits, Circa splits, BPM and posted player props not published in the Dec 23 morning sources \u2014 the pool runs on usage/minutes and season-average projections with BPM left neutral (not published). No 80%+ bets flag is verified for the NBA today."
+   "openSp": 6.5,
+   "openTot": 42.5,
+   "note": "Total crashed: opened 42.5, board 36.5, now 35.5 at DraftKings/betwatch consensus (BetOnline 36). Spread steady HOU -7 (opened -6.5, peaked -8.5 on Milton news). DK ML -338/+272 (betwatch Dec 24 7:56 AM ET); BetOnline -350/+280. FINAL report (Wed Dec 23): HOU OUT: OG Ed Ingram (ankle), TE Marlin Klein (concussion), LB Henry To'oTo'o, DT Tommy Togiai; WR Tank Dell (abdomen) QUESTIONABLE. PHI OUT: RB Saquon Barkley (neck/IR per splits board), QB Joe Milton III (ankle, IR), WR Darius Cooper (knee), RB Will Shipley, CB Riq Woolen, DT Byron Young; DT Jalen Carter, DB Jonathan Jones, CB Kelee Ringo QUESTIONABLE. PHI QB is Tanner McKee with Milton out. Splits (DraftKings, Dec 24 morning): educatedbets DK Dec 24 5:15 AM ET spread bets/money; wiseguy DK spread money HOU 56%. Circa spread money: PHI 99% / HOU 1% - extreme reverse split vs DK. Darius Cooper (OUT) removed from the Eagles pool."
   },
   "nfl-gb-chi": {
    "ls": -3.5,
-   "lt": 48.5,
+   "lt": 48,
    "sp": [
-    36,
-    64
+    38,
+    62
    ],
    "tot": [
     null,
@@ -12562,14 +4640,14 @@
    "circa": null,
    "openSp": -4.5,
    "openTot": null,
-   "note": "Spread flat; TOTAL -1.0 to 48.5; ML toward GB. GB: Josh Jacobs limited (illness/finger), Christian Watson limited (quad, new); IR Kraft/Musgrave/Reed/Cooper. CHI: Colston Loveland limited (MCL, chance to play), Kyler Gordon expected out; IR Kmet/Bush. Splits (DraftKings, Dec 23 morning): DK CHI 64% bets / 63% money; Circa money CHI 95% (WiseguyTeam)"
+   "note": "Spread steady CHI -3.5 (opened -4.5). Total 48.5 -> 48. ML essentially unchanged. Bears secondary banged up (per CBS/lifeeds midweek). No QB news for Love/Williams in sources checked; final statuses not yet published (Fri game). Splits (DraftKings, Dec 24 morning): educatedbets DK Dec 24; Covers Wed: CHI 63% bets / 63% handle DK. Circa spread money CHI 90%. DK total money: Over 74%."
   },
   "nfl-buf-den": {
    "ls": 3,
    "lt": 52.5,
    "sp": [
-    73,
-    27
+    69,
+    31
    ],
    "tot": [
     null,
@@ -12582,14 +4660,14 @@
    "circa": null,
    "openSp": 3.5,
    "openTot": 47.5,
-   "note": "DEN +3.5 -> +3 (BUF -3); TOTAL +1.0 to 52.5; ML flat. BUF: Greg Rousseau limited (knee, inactive last 2), Landon Jackson DNP (concussion). DEN: Alex Singleton DNP, Jonathon Cooper DNP, McGlinchey limited (all ankle). Splits (DraftKings, Dec 23 morning): DK BUF 73% bets / 70% money; Circa not published"
+   "note": "No spread/total move vs board. Total up 5 from open 47.5 earlier in week. DK ML -177/+149. BUF: DL Greg Gaines (ankle), DL Landon Jackson (concussion), TE Keleki Latu (thumb) missed Wed practice. DEN: DT room illness - D.J. Jones, Tyler Onyedim, Malcolm Roach missed Wed (illness). Splits (DraftKings, Dec 24 morning): educatedbets DK Dec 24; Covers: BUF >70% tickets and handle DK (71% bets / 72% handle). DK spread money BUF 77%, ML money BUF 87% (wiseguy)."
   },
   "nfl-lar-sea": {
    "ls": -3.5,
    "lt": 40.5,
    "sp": [
-    64,
-    36
+    58,
+    42
    ],
    "tot": [
     null,
@@ -12602,14 +4680,14 @@
    "circa": null,
    "openSp": -5.5,
    "openTot": null,
-   "note": "Matches board; ML slightly toward LAR at some books. LAR: Puka Nacua IR (MCL surgery, OUT - not in pool, correct); Davante Adams designated to return from IR, limited, possible reduced snaps (not in pool); Myles Garrett DNP. SEA: Zach Charbonnet DNP (concussion) - in pool, QUESTIONABLE; DeMarcus Lawrence returning/full. Splits (DraftKings, Dec 23 morning): DK LAR +3.5 64% bets / 75% money; Circa not published"
+   "note": "No move vs board. Spread down from open SEA -5.5 earlier in week. DK ML LAR +174 / SEA -208. LAR: WR Davante Adams RULED OUT (limited Tue/Wed, will not return this week). SEA: RB Zach Charbonnet (concussion) and CB Josh Jobe (knee) missed Wed practice. Splits (DraftKings, Dec 24 morning): educatedbets DK Dec 24. Covers: LAR bulk of spread bets/handle as road dog DK. Circa spread money LAR 86%, Circa ML money LAR 97% vs DK ML tickets SEA 71%."
   },
   "nfl-cin-ind": {
-   "ls": 7,
+   "ls": 7.5,
    "lt": 53.5,
    "sp": [
-    87,
-    13
+    85,
+    15
    ],
    "tot": [
     null,
@@ -12622,7 +4700,7 @@
    "circa": null,
    "openSp": null,
    "openTot": null,
-   "note": "IND +7.5 -> +7; total flat; ML toward IND. CIN: Joe Burrow limited (ribs) - in pool; Chase Brown limited (ankle), Rapoport 'in real doubt' - in pool, QUESTIONABLE. IND: Sauce Gardner IR (neck, season), Grover Stewart IR, Alec Pierce IR/out. Splits (DraftKings, Dec 23 morning): DK CIN -7 87% bets / 77% money - 80%+ FLAG on CIN"
+   "note": "DK/betwatch moved CIN to -7.5 (board -7; BetOnline still -7). Total steady 53.5. DK ML -371/+296 vs board -340/+275. CIN QB Joe Burrow QUESTIONABLE (per wiseguy splits board + depth-chart roundup: one of five QBs on ESPN injury report). Anthony Richardson is IND QB on board pool. Splits (DraftKings, Dec 24 morning): educatedbets DK Dec 24: CIN 85% bets / 91% money. Covers Wed DK: CIN 85% bets / 79% handle; DK total: Over 53.5 >90% of handle, 54% of tickets. Circa spread money CIN 70%."
   },
   "nfl-wsh-min": {
    "ls": -7,
@@ -12642,11 +4720,171 @@
    "circa": null,
    "openSp": null,
    "openTot": null,
-   "note": "MIN -6.5 -> -7; TOTAL +1.0 to 42.5; ML strengthened to MIN (range WSH +255/+263, MIN -315/-334). WSH: Stefon Diggs DNP (knee/foot) - in pool, QUESTIONABLE; Treylon Burks longshot; IR McLaurin/Tunsil/Payne; Jayden Daniels full. MIN: Aaron Jones limited, Hockenson limited (chest) - in pool. Splits (DraftKings, Dec 23 morning): DK MIN 72% bets / 92% money - money divergence, bets under 80%; Circa not published"
+   "note": "No spread/total move vs board. DK ML +266/-329 vs board +255/-315. WSH WR Treylon Burks DOUBTFUL (wiseguy). MIN QB Kirk Cousins per board pool; no new QB news in sources checked. Splits (DraftKings, Dec 24 morning): educatedbets/Covers DK: MIN 72% bets / 91% handle. DK ML tickets MIN 95% (wiseguy). Circa spread money MIN 99%, but Circa ML money WSH 64%."
   },
   "nfl-tb-atl": {
    "ls": 3,
    "lt": 42.5,
+   "sp": [
+    34,
+    66
+   ],
+   "tot": [
+    null,
+    null
+   ],
+   "ml": [
+    null,
+    null
+   ],
+   "circa": null,
+   "openSp": null,
+   "openTot": null,
+   "note": "No move vs board (opened TB -3.5). DK ML -153/+129 matches board. ATL QB: depth chart lists Daniel Jones / Andy Dalton (scoresandstats, ESPN depth charts Dec 23) - Jones is the listed starter, Dalton next; Michael Penix Jr. on IR. Board pool already carries Dalton; no Dec 24 report in sources checked naming a change - treat Jones-vs-Dalton as UNCONFIRMED, final report not in yet. TB: RB Bucky Irving (ankle/personal) DNP Wed, doubtful per wiseguy; LB Alex Anzalone DNP; OT Justin Skule, S Antoine Winfield Jr. limited. ATL: RB Bijan Robinson (knee) missed Wed practice, WR Drake London questionable (concussion) per depth roundup; WR Olamide Zaccheaus (illness) DNP Wed. Splits (DraftKings, Dec 24 morning): DK via educatedbets/wiseguy Dec 24: TB 34% bets / 83% money - biggest bets-vs-money gap of the week (+49/50 pts). ATL 66% of bets. Circa spread money TB 61%. ATL QB still unconfirmed Dec 24 morning (Daniel Jones / Andy Dalton both listed; Penix on IR) - pool carries Dalton pending confirmation. Bucky Irving doubtful; Bijan Robinson missed Wed practice."
+  },
+  "nfl-car-pit": {
+   "ls": 3,
+   "lt": 42.5,
+   "sp": [
+    81,
+    19
+   ],
+   "tot": [
+    null,
+    null
+   ],
+   "ml": [
+    null,
+    null
+   ],
+   "circa": null,
+   "openSp": null,
+   "openTot": null,
+   "note": "Favorite flipped earlier in week (PIT opened -1.5, now CAR -3). DK total 42.5 matches board; BetOnline shows 43.5. DK ML -156/+132. PIT QB Mason Rudolph OUT - Will Howard starts (per board pool + wiseguy). No other headline statuses in sources checked. Splits (DraftKings, Dec 24 morning): educatedbets DK: CAR 81% bets / 85% money; wiseguy: CAR 82% DK tickets, DK spread money CAR 87%, ML money CAR 95%. Circa spread money CAR 59%."
+  },
+  "nfl-cle-bal": {
+   "ls": -3,
+   "lt": 41,
+   "sp": [
+    90,
+    10
+   ],
+   "tot": [
+    null,
+    null
+   ],
+   "ml": [
+    null,
+    null
+   ],
+   "circa": null,
+   "openSp": null,
+   "openTot": null,
+   "note": "BAL -2.5 -> -3 and total 40.5 -> 41 vs board (BetOnline ML CLE +148 / BAL -168; DK ML +131/-155 per wiseguy). Steam Wed: 4 books moved Ravens -2.5 to -3. BAL WR Rashod Bateman OUT (wiseguy). BAL QB is Jacoby Brissett per board pool (Lamar Jackson IR per fantasy rankings). CLE QB Shedeur Sanders per pool. Splits (DraftKings, Dec 24 morning): educatedbets DK Dec 24: CLE 90% bets / 81% money. CLEATZ Dec 23: Browns +3 92% bets / 97% handle. Circa spread money is the other way: BAL 94%."
+  },
+  "nfl-lac-mia": {
+   "ls": 4.5,
+   "lt": 41.5,
+   "sp": [
+    52,
+    48
+   ],
+   "tot": [
+    null,
+    null
+   ],
+   "ml": [
+    null,
+    null
+   ],
+   "circa": null,
+   "openSp": null,
+   "openTot": null,
+   "note": "Spread/total unchanged vs board at DK (wiseguy DK line LAC -4.5); BetOnline has LAC -4 / total 40.5. DK ML -211/+176 vs board -199/+167. MIA QB: depth chart Malik Willis / Kyle McCord (ESPN depth charts Dec 23) - Willis listed starter, McCord next; Willis FULL practice Wed with groin issue listed (sportswire). Board pool carries both (Willis QB1, McCord small share) - consistent. MIA Wed: S Zayne Anderson, CB Julius Brents, WR Jalen Reagor, OG Jonah Savaiinaea DNP; RB Ollie Gordon II (ankle), S Dante Trader Jr., RB Jaylen Wright limited. LAC WR Tre' Harris questionable (back). Splits (DraftKings, Dec 24 morning): wiseguy DK: LAC 52% tickets / 85% spread money; DK ML money LAC 99%. CLEATZ: LAC 49% bets / 86% handle. Circa spread money MIA 53%."
+  },
+  "nfl-ne-nyj": {
+   "ls": -2.5,
+   "lt": 40.5,
+   "sp": [
+    95,
+    5
+   ],
+   "tot": [
+    null,
+    null
+   ],
+   "ml": [
+    null,
+    null
+   ],
+   "circa": null,
+   "openSp": null,
+   "openTot": null,
+   "note": "NYJ -1.5 -> -2.5 vs board (opened -1, touched -3 Wed). Total steady 40.5. BetOnline ML NE +122 / NYJ -142. NE QB Drake Maye OUT - Tommy DeVito starts (board pool already carries DeVito; DeVito also flagged INJ in fantasy rankings). NYJ QB Geno Smith per pool. Splits (DraftKings, Dec 24 morning): wiseguy Dec 24: NE +2.5 is the most-bet spread side of the week - 95% of tickets / 99% of money (DK). NY Post Wed: DK 95% tickets / 99% money on NE; BetMGM 81% tickets / 79% money. Circa spread money NE 51%."
+  },
+  "nfl-ari-no": {
+   "ls": -6.5,
+   "lt": 44.5,
+   "sp": [
+    43,
+    57
+   ],
+   "tot": [
+    null,
+    null
+   ],
+   "ml": [
+    null,
+    null
+   ],
+   "circa": null,
+   "openSp": null,
+   "openTot": null,
+   "note": "NO -6 -> -6.5 vs board (opened -3.5/-4.5). Total steady. DK ML ARI +227 / NO -276. NO QB Tyler Shough OUT (IR) - Spencer Rattler starts per board pool. ARI QB Kedon Slovis flagged INJ in fantasy rankings; board pool carries Carson Beck - starter unconfirmed in sources checked. Splits (DraftKings, Dec 24 morning): educatedbets DK: NO 57% bets / 72% money. wiseguy DK spread money NO 72%; Circa spread money NO 99%. DK total money listed 100% Over (wiseguy, small-sample early read)."
+  },
+  "nfl-ten-lv": {
+   "ls": -3,
+   "lt": 51.5,
+   "sp": [
+    37,
+    63
+   ],
+   "tot": [
+    null,
+    null
+   ],
+   "ml": [
+    null,
+    null
+   ],
+   "circa": null,
+   "openSp": null,
+   "openTot": null,
+   "note": "LV -2.5 -> -3 at DK vs board (BetOnline still -2.5, ML TEN +127 / LV -147). Total steady 51.5. DK ML +132/-157. not published in sources checked Dec 24 morning Splits (DraftKings, Dec 24 morning): wiseguy DK: LV 63% tickets / 75% spread money; Circa LV 64%. DK total money Over 99%."
+  },
+  "nfl-sf-kc": {
+   "ls": 3,
+   "lt": 46.5,
+   "sp": [
+    84,
+    16
+   ],
+   "tot": [
+    null,
+    null
+   ],
+   "ml": [
+    null,
+    null
+   ],
+   "circa": null,
+   "openSp": null,
+   "openTot": null,
+   "note": "SF now -3 at BetOnline (board: SF -2.5, home spread +2.5) and total 47.5 -> 46.5. BetOnline ML SF -175 / KC +153. DK line SF -3, ML -177/+149 (wiseguy). NOTE: board pool has Mahomes/Walker on KC - this is the SNF-window 4:25 PM ET game per VegasOdds. SF RB Isaac Guerendo OUT (wiseguy). No other headline statuses in sources checked. Splits (DraftKings, Dec 24 morning): wiseguy/CLEATZ DK: SF 84% bets / 84% money. Circa spread money KC 72% (at KC +3.5)."
+  },
+  "nfl-jax-dal": {
+   "ls": 4,
+   "lt": 55,
    "sp": [
     72,
     28
@@ -12662,174 +4900,14 @@
    "circa": null,
    "openSp": null,
    "openTot": null,
-   "note": "TB -2.5 -> -3 (board home spread +2.5 -> +3); total flat; ML toward ATL (TB -150/-153). TB: Bucky Irving TBD (ankle/personal, inactive Wk15) - in pool; Wirfs TBD, Winfield Jr. TBD. ATL: Bijan Robinson day-to-day (knee, nothing structural), Drake London concussion protocol; Michael Penix Jr. IR - reports say Daniel Jones to start over Andy Dalton at QB. Splits (DraftKings, Dec 23 morning): DK ATL +3 72% bets but only 15% money; TB -3 28% bets / 85% money (+57 gap, biggest sharp-money gap of week); Circa not published Reports say Daniel Jones may start over Andy Dalton for Atlanta \u2014 unconfirmed at refresh time; pool unchanged pending confirmation."
-  },
-  "nfl-car-pit": {
-   "ls": 3,
-   "lt": 42.5,
-   "sp": [
-    82,
-    18
-   ],
-   "tot": [
-    null,
-    null
-   ],
-   "ml": [
-    null,
-    null
-   ],
-   "circa": null,
-   "openSp": null,
-   "openTot": null,
-   "note": "CAR favored more: board PIT home +1.5 -> CAR -3 at PIT (home spread +3); TOTAL -1.0 to 42.5 (some books 43.5->42.5, range CAR -1.5 to -3). PIT: QB Mason Rudolph OUT (Grade 3 hamstring, multiple weeks) - Will Howard starts. Keeanu Benton TBD (leg, boot/crutches). CAR: Jaycee Horn and Ikem Ekwonu designated to return / look ready; Taylor Moton IR. Splits (DraftKings, Dec 23 morning): DK CAR -3 82% bets / 95% money - 80%+ FLAG on CAR; Circa not published QB change: Mason Rudolph OUT, Will Howard starts (pool updated)."
-  },
-  "nfl-cle-bal": {
-   "ls": -2.5,
-   "lt": 40.5,
-   "sp": [
-    92,
-    8
-   ],
-   "tot": [
-    null,
-    null
-   ],
-   "ml": [
-    null,
-    null
-   ],
-   "circa": null,
-   "openSp": null,
-   "openTot": null,
-   "note": "Essentially matches board (VegasInsider -3 is only 0.5 outlier). BAL: Lamar Jackson IR (thumb surgery) and Tyler Huntley IR - Jacoby Brissett starts (already in pool, correct); Wiggins/Rosengarten concussion TBD. CLE: Quinshon Judkins TBD (concussion, inactive last 2) - in pool; Shedeur Sanders starter. Splits (DraftKings, Dec 23 morning): DK CLE +3 92% bets / 96% money - 80%+ FLAG on CLE (SportsBettingDime Dec 21: CLE 89% of ATS money, consistent); Circa not published"
-  },
-  "nfl-lac-mia": {
-   "ls": 4.5,
-   "lt": 41.5,
-   "sp": [
-    49,
-    51
-   ],
-   "tot": [
-    null,
-    null
-   ],
-   "ml": [
-    null,
-    null
-   ],
-   "circa": null,
-   "openSp": null,
-   "openTot": null,
-   "note": "Spread/total match board; ML toward MIA at VegasInsider (Covers/BetMGM -225/+188 closer to board). MIA: De'Von Achane IR (ACL, season - not in pool, correct), Malik Washington IR, Zach Sieler IR; Jaylen Wright day-to-day. LAC: Kimani Vidal TBD (MCL) - in pool; Slater/Biadasz IR; Daiyan Henley TBD. Splits (DraftKings, Dec 23 morning): DK LAC -4.5 49% bets / 86% money - sharp-money divergence, NOT a bets flag; Circa not published QB update Dec 23: Malik Willis activated and CONFIRMED starting Dec 27 (head coach Jeff Hafley); Kyle McCord reverts to QB2 - pool re-based to Willis (pass 155 / rush 30), McCord mop-up only. MIA RBs: Ollie Gordon II (ankle, limited Dec 23, trending active) and Jaylen Wright (shoulder, questionable) both pooled at shaded projections; Achane IR (torn ACL) correctly out. Tyreek Hill cut (failed physical) and removed from pool."
-  },
-  "nfl-ne-nyj": {
-   "ls": -1.5,
-   "lt": 40.5,
-   "sp": [
-    94,
-    6
-   ],
-   "tot": [
-    null,
-    null
-   ],
-   "ml": [
-    null,
-    null
-   ],
-   "circa": null,
-   "openSp": null,
-   "openTot": null,
-   "note": "BIGGEST MOVE vs board: NYJ -3.5 -> -1.5 (VegasInsider) to -2.5 (other books); ML moved sharply toward NE (NE +107/+111, NYJ -126/-132); total flat. NE: QB Drake Maye OUT (fractured fibula) - Tommy DeVito starts, 5th straight (already in pool, correct); A.J. Brown IR, Landry PUP, Onwenu IR; Henderson TBD. NYJ: only Dylan Parham (knee) TBD listed major. Splits (DraftKings, Dec 23 morning): DK NE +1.5 94% bets / 99% money - 80%+ FLAG on NE, most lopsided side of week (corroborated 90-94% bets); Circa not published"
-  },
-  "nfl-ari-no": {
-   "ls": -6,
-   "lt": 44.5,
-   "sp": [
-    57,
-    43
-   ],
-   "tot": [
-    null,
-    null
-   ],
-   "ml": [
-    null,
-    null
-   ],
-   "circa": null,
-   "openSp": null,
-   "openTot": null,
-   "note": "NO -5.5 -> -6 / -6.5; total and ML match board. NO: QB Tyler Shough OUT (shoulder AC) - Spencer Rattler starts (already in pool, correct). ARI: QB Kedon Slovis will NOT start (abdomen/day-to-day, coach said not injury-related) - Carson Beck starts; IR Conner/Wilson/Paris Johnson/Minshew. Splits (DraftKings, Dec 23 morning): DK ARI +6 57% bets / 55% money - near even, no flag; Circa not published QB change: Carson Beck starts over Kedon Slovis (pool updated)."
-  },
-  "nfl-ten-lv": {
-   "ls": -2.5,
-   "lt": 51.5,
-   "sp": [
-    50,
-    50
-   ],
-   "tot": [
-    null,
-    null
-   ],
-   "ml": [
-    null,
-    null
-   ],
-   "circa": null,
-   "openSp": null,
-   "openTot": null,
-   "note": "NO MOVE - matches board on all three markets. LV: Maxx Crosby TBD (shoulder, imaging), Jack Bech TBD (concussion). TEN: Carnell Tate week-to-week (ankle) - in pool, QUESTIONABLE; IR Wan'Dale Robinson/Chimere Dike. Splits (DraftKings, Dec 23 morning): DK dead even TEN 50% bets / 43% money, LV 50%/57%; Circa not published"
-  },
-  "nfl-sf-kc": {
-   "ls": 2.5,
-   "lt": 47.5,
-   "sp": [
-    83,
-    17
-   ],
-   "tot": [
-    null,
-    null
-   ],
-   "ml": [
-    null,
-    null
-   ],
-   "circa": null,
-   "openSp": null,
-   "openTot": null,
-   "note": "SPLIT MARKET: bet365/SBR exactly board (no move); VegasInsider/AskKelly show SF -3, total 46.5, ML SF -181/KC +152. Report as range SF -2.5 to -3, total 46.5-47.5. SF: Ricky Pearsall IR (season) - IN POOL, material; Mike Evans TBD (Achilles), Deebo Samuel TBD (shoulder). KC: Anudike-Uzomah TBD, Jaylon Moore TBD; IR Simmons/Thornton. Splits (DraftKings, Dec 23 morning): DK SF -3 83% bets / 83% money - 80%+ FLAG on SF; Circa not published Ricky Pearsall (IR, season) removed from the pool. Market split: bet365/SBR match this line; VegasInsider showed SF -3 / total 46.5."
-  },
-  "nfl-jax-dal": {
-   "ls": 3.5,
-   "lt": 54.5,
-   "sp": [
-    64,
-    36
-   ],
-   "tot": [
-    null,
-    null
-   ],
-   "ml": [
-    null,
-    null
-   ],
-   "circa": null,
-   "openSp": null,
-   "openTot": null,
-   "note": "NO MOVE - matches board exactly on all three. JAX: Trevor Lawrence TBD (concussion protocol, missed Wk15; team optimistic, expected back at practice) - pool carries Quinn Ewers only, watch: if Lawrence returns pool needs him. OL: Walker Little, Anton Harrison, Van Lanen all IR. DAL: Jake Ferguson TBD (knee, inactive Wk15) - in pool; Bland IR. Splits (DraftKings, Dec 23 morning): DK JAX -3.5 64% bets / 80% money - bets under 80%, no bets flag; Circa not published Trevor Lawrence (concussion) optimistic to return; pool carries Quinn Ewers \u2014 recheck before kickoff."
+   "note": "JAX -3.5 -> -4 (BetOnline) and total 54.5 -> 55 vs board. DK still JAX -3.5, ML -198/+165 (wiseguy). JAX QB Trevor Lawrence: CONFLICTING reports - official Wed report lists Lawrence (concussion) FULL practice, no game designation yet (thesportswire); ESPN depth roundup lists him QUESTIONABLE (concussion) with Quinn Ewers next; sportradar lists Lawrence OUT and Ewers also flagged questionable by wiseguy. Board pool carries Ewers as QB1. Status UNRESOLVED as of Dec 24 morning - final report pending. JAX also without top 3 OTs (Anton Harrison, Walker Little, Cole Van Lanen) per Jaguars analyst preview. DAL TE Jake Ferguson to IR / questionable knee-MCL in roundups - conflicting; treat as doubtful at best. Splits (DraftKings, Dec 24 morning): wiseguy DK: JAX 72% tickets / 84% spread money; DK ML money JAX 79%; DK total money Over 88%. Circa spread money DAL 78%. Trevor Lawrence status CONFLICTING Dec 24 (full practice/no designation vs ESPN questionable-concussion vs one source OUT) - pool carries Quinn Ewers; recheck before kickoff."
   },
   "nfl-nyg-det": {
-   "ls": -5.5,
-   "lt": 50.5,
+   "ls": -6,
+   "lt": 50,
    "sp": [
-    15,
-    85
+    14,
+    86
    ],
    "tot": [
     null,
@@ -12842,370 +4920,110 @@
    "circa": null,
    "openSp": null,
    "openTot": null,
-   "note": "DET -6.5 -> -5.5; TOTAL +1.0 to 50.5; ML toward NYG (bet365 +210/-260). DET: Amon-Ra St. Brown TBD (ribs, may go to game time) - in pool, QUESTIONABLE; Isiah Pacheco TBD; IR Hutchinson (ACL, season), Penei Sewell, Jack Campbell. NYG: Jaxson Dart IR (knee surgery) - J.J. McCarthy starter (already in pool, correct). Splits (DraftKings, Dec 23 morning): DK DET -5.5 85% bets / 92% money - 80%+ FLAG on DET (CLEATZ Dec 22: 86% bets at -6, consistent); Circa not published"
-  },
-  "nba-det-atl": {
-   "ls": -1.5,
-   "lt": 219.5,
-   "sp": [
-    null,
-    null
-   ],
-   "tot": [
-    null,
-    null
-   ],
-   "ml": [
-    null,
-    null
-   ],
-   "circa": null,
-   "openSp": -1.5,
-   "openTot": 217.5,
-   "note": "Detroit Pistons (17-12) at Atlanta Hawks (17-11), State Farm Arena. Atlanta -1.5 (opened -1.5), total 219.5 (opened 217.5), ML Detroit +105 / Atlanta -130. Injuries: Cade Cunningham and Jalen Duren OUT for Detroit; Jalen Johnson and CJ McCollum OUT for Atlanta \u2014 all excluded from the pools. Bet/money splits and Circa splits were not published in sources for this board \u2014 splits set to null, Circa null. BPM and posted player props not published \u2014 pools run on usage/minutes and 2026-27 season-average projections (rounded to nearest 0.5) with BPM left null. No 80%+ bets flag is verified for these games."
-  },
-  "nba-cha-orl": {
-   "ls": -3.5,
-   "lt": 208.5,
-   "sp": [
-    null,
-    null
-   ],
-   "tot": [
-    null,
-    null
-   ],
-   "ml": [
-    null,
-    null
-   ],
-   "circa": null,
-   "openSp": -2.5,
-   "openTot": 205.5,
-   "note": "Charlotte Hornets (10-18) at Orlando Magic (15-13), Kia Center. Orlando -3.5 (opened -2.5), total 208.5 (opened 205.5), ML Charlotte +130 / Orlando -155. Injuries: Kon Knueppel and Moussa Diabate OUT for Charlotte; Franz Wagner and Paolo Banchero OUT for Orlando \u2014 all excluded from the pools. Bet/money splits and Circa splits were not published in sources for this board \u2014 splits set to null, Circa null. BPM and posted player props not published \u2014 pools run on usage/minutes and 2026-27 season-average projections (rounded to nearest 0.5) with BPM left null. No 80%+ bets flag is verified for these games."
-  },
-  "nba-cle-was": {
-   "ls": 7.5,
-   "lt": 227.5,
-   "sp": [
-    null,
-    null
-   ],
-   "tot": [
-    null,
-    null
-   ],
-   "ml": [
-    null,
-    null
-   ],
-   "circa": null,
-   "openSp": 7.5,
-   "openTot": 226.5,
-   "note": "Cleveland Cavaliers (13-17) at Washington Wizards (11-19), Capital One Arena. Washington +7.5 (home spread 7.5, opened 7.5), total 227.5 (opened 226.5), ML Cleveland -300 / Washington +250. Injuries: Nae'Qwan Tomlin OUT for Cleveland, Peyton Watson and Jaylon Tyson questionable; Jamir Watkins, Justin Champagnie and Tristan Vukcevic OUT for Washington. Trae Young and Anthony Davis are both on Washington in 2026-27. Bet/money splits and Circa splits were not published in sources for this board \u2014 splits set to null, Circa null. BPM and posted player props not published \u2014 pools run on usage/minutes and 2026-27 season-average projections (rounded to nearest 0.5) with BPM left null. No 80%+ bets flag is verified for these games."
-  },
-  "nba-por-bos": {
-   "ls": -9.5,
-   "lt": 216.5,
-   "sp": [
-    null,
-    null
-   ],
-   "tot": [
-    null,
-    null
-   ],
-   "ml": [
-    null,
-    null
-   ],
-   "circa": null,
-   "openSp": -9.5,
-   "openTot": 218.5,
-   "note": "Portland Trail Blazers (17-12) at Boston Celtics (21-8), TD Garden. Boston -9.5 (opened -9.5), total 216.5 (opened 218.5), ML Portland +320 / Boston -400. Injuries: Damian Lillard, Shaedon Sharpe and Vit Krejci OUT for Portland, Ja Morant DOUBTFUL (nose) and excluded from the pool, Robert Williams III questionable and included; Boston has no rotation player OUT \u2014 Neemias Queta probable (knee) and included. Bet/money splits and Circa splits were not published in sources for this board \u2014 splits set to null, Circa null. BPM and posted player props not published \u2014 pools run on usage/minutes and 2026-27 season-average projections (rounded to nearest 0.5) with BPM left null. No 80%+ bets flag is verified for these games."
-  },
-  "nba-sas-bkn": {
-   "ls": 11.5,
-   "lt": 216.5,
-   "sp": [
-    null,
-    null
-   ],
-   "tot": [
-    null,
-    null
-   ],
-   "ml": [
-    null,
-    null
-   ],
-   "circa": null,
-   "openSp": 11.5,
-   "openTot": 217.5,
-   "note": "San Antonio Spurs (25-6) at Brooklyn Nets (11-18), Barclays Center. Brooklyn +11.5 (home spread 11.5, opened 11.5), total 216.5 (opened 217.5), ML San Antonio -500 / Brooklyn +400. Injuries: De'Aaron Fox, Keldon Johnson and Jayden Quaintance OUT for San Antonio; Nolan Traore OUT for Brooklyn, Day'Ron Sharpe questionable (hip) and included. Julius Randle is on Brooklyn in 2026-27. Bet/money splits and Circa splits were not published in sources for this board \u2014 splits set to null, Circa null. BPM and posted player props not published \u2014 pools run on usage/minutes and 2026-27 season-average projections (rounded to nearest 0.5) with BPM left null. No 80%+ bets flag is verified for these games."
-  },
-  "nba-chi-mia": {
-   "ls": -8.5,
-   "lt": 237.5,
-   "sp": [
-    null,
-    null
-   ],
-   "tot": [
-    null,
-    null
-   ],
-   "ml": [
-    null,
-    null
-   ],
-   "circa": null,
-   "openSp": -8.5,
-   "openTot": 236.5,
-   "note": "Chicago Bulls (12-17) at Miami Heat (20-9). Miami -8.5, total 237.5, ML Chicago +275 / Miami -350. Spread is unchanged from the -8.5 open; the total has ticked up from 236.5 to 237.5. Injuries: Chicago is without Jalen Smith (calf) and Caleb Wilson (hand), and Noa Essengue (hip) is questionable. Miami's only questionable name is Andrew Wiggins (back). Bet/money splits, Circa splits, BPM and posted player props not published in the Dec 23 morning sources \u2014 the pool runs on usage/minutes and season-average projections with BPM left neutral (not published). No 80%+ bets flag is verified for the NBA today."
-  },
-  "nba-uta-nyk": {
-   "ls": -8.5,
-   "lt": 223.5,
-   "sp": [
-    null,
-    null
-   ],
-   "tot": [
-    null,
-    null
-   ],
-   "ml": [
-    null,
-    null
-   ],
-   "circa": null,
-   "openSp": -8.5,
-   "openTot": 221.5,
-   "note": "Utah Jazz (7-23) at New York Knicks (15-14). New York -8.5, total 223.5, ML Utah +240 / New York -300. Spread is unchanged from the -8.5 open; the total is up from 221.5 to 223.5. Injuries: Utah is without Darryn Peterson (groin) and Josh Green (ankle). New York is missing Jordan Clarkson (foot), Landry Shamet (calf), Miles McBride (groin) and Mohamed Diawara (calf), and Jalen Brunson (wrist) is questionable after missing Monday. Bet/money splits, Circa splits, BPM and posted player props not published in the Dec 23 morning sources \u2014 the pool runs on usage/minutes and season-average projections with BPM left neutral (not published). No 80%+ bets flag is verified for the NBA today."
-  },
-  "nba-tor-mem": {
-   "ls": -6.5,
-   "lt": 217.5,
-   "sp": [
-    null,
-    null
-   ],
-   "tot": [
-    null,
-    null
-   ],
-   "ml": [
-    null,
-    null
-   ],
-   "circa": null,
-   "openSp": -6.5,
-   "openTot": 217.5,
-   "note": "Toronto Raptors (12-17) at Memphis Grizzlies (20-11). Memphis -6.5, total 217.5, ML Toronto +225 / Memphis -275. No move: Memphis opened -6.5 with a 217.5 total and both numbers are unchanged. Injuries: Toronto is without Scottie Barnes (knee), Jakob Poeltl (oblique), Kawhi Leonard (knee surgery) and Trayce Jackson-Davis (ankle). Memphis is without Ty Jerome (hamstring), GG Jackson (foot), Karim Lopez (hamstring), Quinten Post (ankle) and Richie Saunders (knee); Jaylen Wells (neck) is doubtful and Cedric Coward (neck) is questionable. Bet/money splits, Circa splits, BPM and posted player props not published in the Dec 23 morning sources \u2014 the pool runs on usage/minutes and season-average projections with BPM left neutral (not published). No 80%+ bets flag is verified for the NBA today."
-  },
-  "nba-min-mil": {
-   "ls": 10.5,
-   "lt": 228.5,
-   "sp": [
-    null,
-    null
-   ],
-   "tot": [
-    null,
-    null
-   ],
-   "ml": [
-    null,
-    null
-   ],
-   "circa": null,
-   "openSp": 9.5,
-   "openTot": 229.5,
-   "note": "Minnesota Timberwolves (20-10) at Milwaukee Bucks (5-26). Milwaukee +10.5, total 228.5, ML Minnesota -450 / Milwaukee +350. The line has moved toward Minnesota: Milwaukee opened +9.5 and is now +10.5, and the total has dipped from 229.5 to 228.5. Injuries: Minnesota is without Anthony Edwards (knee surgery), Donte DiVincenzo (Achilles) and Joan Beringer (knee); Bones Hyland (ankle) and Terrence Shannon Jr. (wrist) are questionable. Milwaukee is without Myles Turner (knee), Caris LeVert (knee), Jaime Jaquez Jr. (ankle) and Kyle Kuzma (adductor); Tyler Herro (back spasms) and Nate Ament (back) are questionable. Bet/money splits, Circa splits, BPM and posted player props not published in the Dec 23 morning sources \u2014 the pool runs on usage/minutes and season-average projections with BPM left neutral (not published). No 80%+ bets flag is verified for the NBA today."
-  },
-  "nba-okc-nop": {
-   "ls": -1.5,
-   "lt": 226.5,
-   "sp": [
-    null,
-    null
-   ],
-   "tot": [
-    null,
-    null
-   ],
-   "ml": [
-    null,
-    null
-   ],
-   "circa": null,
-   "openSp": -1.5,
-   "openTot": 224.5,
-   "note": "Oklahoma City Thunder (15-14) at New Orleans Pelicans (8-23), Smoothie King Center. New Orleans -1.5, total 226.5 (opened 224.5, up 2), ML Oklahoma City -105 / New Orleans -115. Injuries dominate OKC: Jalen Williams, Chet Holmgren, Cason Wallace, Ajay Mitchell, Alex Caruso, Jaylin Williams and Thomas Sorber are ALL OUT \u2014 excluded from the pool; Shai Gilgeous-Alexander (30.9 ppg) carries a thin Thunder rotation. New Orleans: Bennedict Mathurin OUT, Karlo Matkovic questionable (Achilles). Bet/money splits and Circa splits were not published in sources for this board \u2014 sp/tot/ml splits and Circa left null. BPM and posted player props not published \u2014 pools run on usage/minutes and season-average projections (prop lines null, BPM null)."
-  },
-  "nba-ind-phx": {
-   "ls": -3.5,
-   "lt": 224.5,
-   "sp": [
-    null,
-    null
-   ],
-   "tot": [
-    null,
-    null
-   ],
-   "ml": [
-    null,
-    null
-   ],
-   "circa": null,
-   "openSp": -2.5,
-   "openTot": 224.5,
-   "note": "Indiana Pacers at Phoenix Suns. Phoenix -3.5 (opened -2.5), total 224.5 (unchanged), ML Indiana +125 / Phoenix -150. Indiana: Tyrese Haliburton, Ben Sheppard and Quenton Jackson OUT \u2014 excluded; Ivica Zubac, T.J. McConnell, Braden Smith and Johnny Furphy questionable (kept in pool where rotation-relevant). Phoenix: Dillon Brooks, Koa Peat and Mark Williams OUT \u2014 excluded; Collin Gillespie questionable (ankle), Miles Bridges questionable (foot/ankle). Bet/money splits and Circa splits were not published in sources for this board \u2014 sp/tot/ml splits and Circa left null. BPM and posted player props not published \u2014 pools run on usage/minutes and season-average projections (prop lines null, BPM null)."
-  },
-  "nba-den-lal": {
-   "ls": -4.5,
-   "lt": 233.5,
-   "sp": [
-    null,
-    null
-   ],
-   "tot": [
-    null,
-    null
-   ],
-   "ml": [
-    null,
-    null
-   ],
-   "circa": null,
-   "openSp": -4.5,
-   "openTot": 236.5,
-   "note": "Denver Nuggets at Los Angeles Lakers. Los Angeles -4.5 (unchanged), total 233.5 (opened 236.5, down 3), ML Denver +160 / Los Angeles -200. Star duel: Nikola Jokic/Jamal Murray vs Luka Doncic (36.4 ppg)/Austin Reaves. Denver nearly clean \u2014 only Trevon Brazile OUT (thumb, excluded). Lakers: Adou Thiero questionable (face). Note the Dec 16-17 trade: Aaron Gordon is now a Clipper; Rui Hachimura, Derrick Jones Jr. and Kris Dunn are now Nuggets and are in Denver's pool. Bet/money splits and Circa splits were not published in sources for this board \u2014 sp/tot/ml splits and Circa left null. BPM and posted player props not published \u2014 pools run on usage/minutes and season-average projections (prop lines null, BPM null)."
-  },
-  "nba-dal-sac": {
-   "ls": 5.5,
-   "lt": 226.5,
-   "sp": [
-    null,
-    null
-   ],
-   "tot": [
-    null,
-    null
-   ],
-   "ml": [
-    null,
-    null
-   ],
-   "circa": null,
-   "openSp": 5.5,
-   "openTot": 225.5,
-   "note": "Dallas Mavericks at Sacramento Kings. Sacramento +5.5 at home (Dallas -5.5 road favorite, unchanged), total 226.5 (opened 225.5), ML Dallas -235 / Sacramento +190. Dallas: Kyrie Irving, Dereck Lively II, P.J. Washington, Jett Howard and Tarik Biberovic OUT \u2014 excluded; Anthony Davis is no longer a Maverick (Washington). Cooper Flagg (26.6 ppg) leads Dallas. Sacramento: Ben Simmons and Keegan Murray OUT, Leaky Black doubtful \u2014 excluded; Domantas Sabonis questionable (thigh, kept in pool), Daeqwon Plowden questionable. Darius Acuff Jr. (24.7 ppg) leads Sacramento. Bet/money splits and Circa splits were not published in sources for this board \u2014 sp/tot/ml splits and Circa left null. BPM and posted player props not published \u2014 pools run on usage/minutes and season-average projections (prop lines null, BPM null)."
-  },
-  "nba-gsw-lac": {
-   "ls": 4.5,
-   "lt": 226.5,
-   "sp": [
-    null,
-    null
-   ],
-   "tot": [
-    null,
-    null
-   ],
-   "ml": [
-    null,
-    null
-   ],
-   "circa": null,
-   "openSp": 4.5,
-   "openTot": 225.5,
-   "note": "Golden State Warriors at LA Clippers, Intuit Dome. LA Clippers +4.5 at home (Golden State -4.5 road favorite, unchanged), total 226.5 (opened 225.5), ML Golden State -185 / LA Clippers +155. Golden State is gutted: Stephen Curry, Draymond Green, Al Horford, De'Anthony Melton, Jimmy Butler III, Kristaps Porzingis and Moses Moody are ALL OUT \u2014 excluded; the pool is built from who actually played Dec 22 vs Dallas (Podziemski, Yaxel Lendeborg, Gui Santos, Charles Bassey, etc.). Clippers: Bradley Beal, Isaiah Jackson, Jordan Miller and Keaton Wagler OUT \u2014 excluded; Aaron Gordon (acquired from Denver Dec 17, debuted Dec 21) game-time/available. Brandon Ingram and Darius Garland lead LA. Bet/money splits and Circa splits were not published in sources for this board \u2014 sp/tot/ml splits and Circa left null. BPM and posted player props not published \u2014 pools run on usage/minutes and season-average projections (prop lines null, BPM null)."
-  },
-  "cfb-ula-jvst": {
-   "ls": 2.5,
-   "lt": 48.5,
-   "sp": [
-    null,
-    null
-   ],
-   "tot": [
-    null,
-    null
-   ],
-   "ml": [
-    null,
-    null
-   ],
-   "circa": null,
-   "openSp": null,
-   "openTot": null,
-   "note": "Spread flat at most books (LA -2.5; DK -3, BetMGM -3.5, BetOnline -3/-170 total 49 are outliers); total flat to +0.5; ML flat to slightly LA. Action Network: opened JVST -2.5, flipped on Creel news; total opened 53.5. JVST QB Caden Creel OUT (transfer portal, coach confirmed Dec 15) - Jack Moran starts (pool correct). JVST: DC Brian Williams hired by Memphis; CB Tre'Quon Fegans Q, RT Cam Stancil Q. Louisiana portal: TE Caden Jensen, CB Brent Gordon Jr., RB JJ Garner, DT Ashton Wright. Bowl bet/money splits were not published in sources checked Dec 23 morning."
-  },
-  "cfb-utsa-af": {
-   "ls": -9.5,
-   "lt": 54.5,
-   "sp": [
-    null,
-    null
-   ],
-   "tot": [
-    null,
-    null
-   ],
-   "ml": [
-    null,
-    null
-   ],
-   "circa": null,
-   "openSp": null,
-   "openTot": null,
-   "note": "Spread flat to -10 (BetMGM/DK -10, BetOnline -10/-370); total flat; ML toward AF (-309 -> -365/-375). Opened AF -7.5 / 53.5 (BetOnline). UTSA HC Jeff Traylor -> Baylor; DC Jess Loepp interim; OC Rick Bowie -> Marshall but calling plays. AF OC Mike Thiessen -> San Jose State, staying for bowl. UTSA portal: Breland, Hurth, Peterson, Upshaw Jr., Eddy Smith; WR Amador II and DJ Allen Jr. not on bowl depth chart/Q. QB Owen McCown committed to play. RB Will Henderson III: conflicting reports (portal vs remains available, portal players may play) - availability UNCONFIRMED. AF: QB Liam Szarka out (season), DT Noah Daniels out, Hodges/Fletcher off depth chart; Ashford/Drain/Conti return reports conflict - unconfirmed. Bowl bet/money splits were not published in sources checked Dec 23 morning."
-  },
-  "cfb-stan-orsu": {
-   "ls": -1.5,
-   "lt": 64.5,
-   "sp": [
-    null,
-    null
-   ],
-   "tot": [
-    null,
-    null
-   ],
-   "ml": [
-    null,
-    null
-   ],
-   "circa": null,
-   "openSp": null,
-   "openTot": null,
-   "note": "Essentially flat (FanDuel/SportsbookWire match board; DK via SI ORSU -2.5 total 65.5 outlier; Pinnacle ORSU -1 total 65; BetOnline flipped Stanford -1.5 open -> ORSU -1, total 66->64). ORSU QB Braden Atkinson transfer portal + throwing-hand injury, missed final 3, unlikely to play - Maalik Murphy (started final 3) expected starter. Pool already carries Murphy, NOT Atkinson - correct. ORSU OC Mitch Dahlen -> Miami, staying. Stanford DC Kris Richard fired, interim DC. Stanford no portal opt-outs per FantasyPoints; RB Micah Ford availability conditional in VSIN only, not confirmed out. Bowl bet/money splits were not published in sources checked Dec 23 morning."
-  },
-  "cfb-lib-nm": {
-   "ls": 3.5,
-   "lt": 44.5,
-   "sp": [
-    null,
-    null
-   ],
-   "tot": [
-    null,
-    null
-   ],
-   "ml": [
-    null,
-    null
-   ],
-   "circa": null,
-   "openSp": null,
-   "openTot": null,
-   "note": "Spread flat (Liberty -3.5 everywhere); total flat to +1.0 (44.5 FanDuel, 43.5 DK/Hard Rock); ML flat to slightly Liberty (best NM +155 = board). BetOnline opened Liberty -2 / 42.5. New Mexico HC Jason Eck -> TCU, OC Schleusner also out, Spence Nowinsky interim. NM RB Scottre Humphrey OUT (injured in title game, 766 yds/14 TD) - NOT in pool, correct; QB Toa Fa'avae portal - NOT in pool, correct; Luke Moga starts (in pool). Liberty: no portal opt-outs listed; RB Kam Davis (14 TD) injury status uncertain, coach optimistic he plays - in pool, QUESTIONABLE. Bowl bet/money splits were not published in sources checked Dec 23 morning."
+   "note": "DET -5.5 -> -6 at DK/Circa (BetOnline -5.5) and total 50.5 -> 50 vs board. DK ML NYG +215 / DET -261. Steam Wed night: Lions -5.5 to -6 at 3 books. Giants/Lions first official reports due Thu Dec 24 - not in yet at run time. NYG QB Jaxson Dart on IR (wiseguy) - J.J. McCarthy is NYG QB per board pool. DET: no headline statuses published yet (report due Thu). Splits (DraftKings, Dec 24 morning): wiseguy DK: DET 86% tickets / 88% spread money; DK ML tickets DET 90%. CLEATZ Dec 23: Lions -5.5 86% bets / 92% handle. Circa spread money DET 95% but Circa ML money NYG 93%."
   },
   "cfb-wyo-tul": {
    "ls": 1.5,
+   "lt": 45.5,
+   "sp": [
+    null,
+    null
+   ],
+   "tot": [
+    null,
+    null
+   ],
+   "ml": [
+    null,
+    null
+   ],
+   "circa": null,
+   "openSp": null,
+   "openTot": null,
+   "note": "Opened WYO -2.5 / 45.5; now WYO -1.5, total 45.5 DK (46.5 consensus). WYO QB Tyler Hughes SET TO RETURN (fractured forearm Nov 7, missed final 3; school Dec 7: back at practice, on track). WYO portal-out (coach Sawvel: no announced transfers play): RB Samuel Harris, DE Esaia Bogar (team-high 5.5 sacks), RT Braylon Jenkins, LB Gary Rutherford, S Jaden DaCosta, S Brooklyn Cheek; RB Markell Holman uncertain (family funeral, listed out by SBR); TE Jake Wilson questionable. TUL: WR Anthony Brown-Stephens OUT (not with team), EDGE Warren Roberts Jr. OUT, QB Kadin Semonza portal (Trace Johnson starts), LT Ryan Mickow out for season, C/RG John Bock II out/questionable. Bowl bet/money splits were not published in sources checked Dec 24 morning. Anthony Brown-Stephens (OUT) removed from the Tulane pool."
+  },
+  "cfb-sdsu-unlv": {
+   "ls": -3,
+   "lt": 50.5,
+   "sp": [
+    null,
+    null
+   ],
+   "tot": [
+    null,
+    null
+   ],
+   "ml": [
+    null,
+    null
+   ],
+   "circa": null,
+   "openSp": null,
+   "openTot": null,
+   "note": "Opened UNLV -2.5 / 51.5; now UNLV -3, total 50.5. Board was -2.5 / 50.5 / [+120,-140]. SDSU OUT: WR/KR Jaylon Hawkins (portal; 3 kick-return TDs), WR Jordan Napier (leading receiver, expected to miss), LG Kalan Ellis, TE Jackson Ford, S Josh Hunter (season), WR Bert Emanuel Jr. (season). SDSU RBs Javion Kinnard (930 yds) and Lucky Sutton (711) both go; QB Stone Saunders starts. UNLV OUT: LB/EDGE Elias Rudolph (portal opt-out), DL Kal-El Togafau (portal), DL Lucas Conti, S Tre Fulton. UNLV QB Jackson Arnold (Mountain West Offensive POY) plays. Bowl bet/money splits were not published in sources checked Dec 24 morning. Jaylon Hawkins, Jordan Napier and Bert Emanuel Jr. (all OUT) removed from the SDSU pool."
+  },
+  "cfb-uva-nu": {
+   "ls": -2.5,
+   "lt": 43.5,
+   "sp": [
+    null,
+    null
+   ],
+   "tot": [
+    null,
+    null
+   ],
+   "ml": [
+    null,
+    null
+   ],
+   "circa": null,
+   "openSp": null,
+   "openTot": null,
+   "note": "Opened NU -1.5 (FanDuel Dec 6); DK now NU -2.5, total 43.5. NU: OC Chip Kelly left for Oregon (new play-caller); QB Aidan Chiles QUESTIONABLE (missed final 4, upper body); CB Josh Fussell, DL Migo Jackson questionable. UVA OUT: DL Cazeem Moore (ineligible), CB Omillio Agard (ACL), LB Maddox Marcellus, DT Jason Hammond, LB Landon Danley, WR Rico Flores, IOL Drake Metcalf; portal: S Keke Adams, RB Noah Vaughn. POOL NOT PUBLISHED: Pool gap: no published player prop lines or verified current-roster usage/target-share data for this bowl were available from sources checked Dec 24 morning (Covers/SBR opt-out trackers carry availability only). Game header and lines are carried per the full-slate rule; pool must be built from a verified roster/usage source before sims run - do NOT carry prior-season names. Bowl bet/money splits were not published in sources checked Dec 24 morning."
+  },
+  "cfb-jmu-pitt": {
+   "ls": 4.5,
+   "lt": 51.5,
+   "sp": [
+    null,
+    null
+   ],
+   "tot": [
+    null,
+    null
+   ],
+   "ml": [
+    null,
+    null
+   ],
+   "circa": null,
+   "openSp": null,
+   "openTot": null,
+   "note": "Opened PITT -1.5 (FanDuel Dec 6); flipped - DK now JMU -4.5 (home spread +4.5), total 51.5. PITT QB Mason Heintschel OUT (torn ACL); also DC Cory Sanders, RG BJ Williams, DE Isaiah Neal out per SBR tracker. JMU OUT: LT DJ Fox, WR Michael Scott, WR Braeden Wisloski, TE Ke'Untae Mosley; RB George Pettaway questionable/out (conflicting tracker reads); WR Arrion Concepcion portal. POOL NOT PUBLISHED: Pool gap: no published player prop lines or verified current-roster usage/target-share data for this bowl were available from sources checked Dec 24 morning (Covers/SBR opt-out trackers carry availability only). Game header and lines are carried per the full-slate rule; pool must be built from a verified roster/usage source before sims run - do NOT carry prior-season names. Bowl bet/money splits were not published in sources checked Dec 24 morning."
+  },
+  "cfb-ill-unc": {
+   "ls": -6.5,
+   "lt": 47.5,
+   "sp": [
+    null,
+    null
+   ],
+   "tot": [
+    null,
+    null
+   ],
+   "ml": [
+    null,
+    null
+   ],
+   "circa": null,
+   "openSp": null,
+   "openTot": null,
+   "note": "Opened UNC -2.5 (FanDuel Dec 6); DK now UNC -6.5, total 47.5. ILL: QB Katin Houser OPT-OUT (NFL Draft/injury), WR Collin Dixon opted out (NFL Draft), CB Xavier Scott out, DB Matthew Bailey out, QB Michael Clayton II portal (out, confirmed Dec 22). UNC: OC Bobby Petrino out; QB Billy Edwards Jr. questionable, TE Jelani Thurman questionable; DE Melkart Abou Jaoude probably sits; WR Jordan Shipp says he will play. POOL NOT PUBLISHED: Pool gap: no published player prop lines or verified current-roster usage/target-share data for this bowl were available from sources checked Dec 24 morning (Covers/SBR opt-out trackers carry availability only). Game header and lines are carried per the full-slate rule; pool must be built from a verified roster/usage source before sims run - do NOT carry prior-season names. Bowl bet/money splits were not published in sources checked Dec 24 morning."
+  },
+  "cfb-mrsh-cmu": {
+   "ls": 3.5,
    "lt": 46.5,
    "sp": [
     null,
@@ -13222,11 +5040,11 @@
    "circa": null,
    "openSp": null,
    "openTot": null,
-   "note": "Spread 1 pt toward Tulane: WYO -2.5 -> -1.5 at BetMGM/DK/FanDuel (some books still -2.5); total flat; ML slightly toward Tulane. Opened WYO -2.5 / 45.5. Wyoming: coach Sawvel - no portal entrant plays; portal includes 5 starters (RT Braylon Jenkins, RB Samuel Harris, DE Bogar, LB Rutherford, S DaCosta, S Cheek also injured), 15 total. QB Tyler Hughes (fractured forearm, missed final 3.5) back at practice, expected to start (in pool). Tulane: LT Ryan Mickow out (season), C/RG John Bock II Q, QB Kadin Semonza / WR Brown-Stephens / EDGE Roberts Jr. portal. On3 'full strength' claim contradicted by trackers - do not rely on it. Bowl bet/money splits were not published in sources checked Dec 23 morning."
+   "note": "Opened CMU -1.5 (FanDuel Dec 6); flipped - DK now MRSH -3.5, total 46.5. CMU: QB Jadyn Glasser out, WR Nasir Williams out, QB Angel Flores questionable (ankle, possible emergency option only); DL Korver Demma, LB Victor Earl, DL Hunter Zirkle, DL James Reinbold, DL Joey VanWetzinga, WR Tommy McIntosh all out (season-ending). MRSH: OC Rod Smith fired in Nov (interim OC Gunter Brewer); no confirmed player opt-outs in trackers checked. POOL NOT PUBLISHED: Pool gap: no published player prop lines or verified current-roster usage/target-share data for this bowl were available from sources checked Dec 24 morning (Covers/SBR opt-out trackers carry availability only). Game header and lines are carried per the full-slate rule; pool must be built from a verified roster/usage source before sims run - do NOT carry prior-season names. Bowl bet/money splits were not published in sources checked Dec 24 morning."
   },
-  "cfb-sdsu-unlv": {
-   "ls": -2.5,
-   "lt": 50.5,
+  "cfb-minn-ucf": {
+   "ls": -3,
+   "lt": 41.5,
    "sp": [
     null,
     null
@@ -13242,75 +5060,11 @@
    "circa": null,
    "openSp": null,
    "openTot": null,
-   "note": "Spread and ML essentially flat (UNLV -137 to -148 range); total flat at most books (51.5 Pinnacle/VSiN only). Opened UNLV -1/-2, total 52/51.5 -> 50.5. SDSU heavier portal hit: WR/KR Jaylon Hawkins, WR Jordan Napier, CB Mike Lindsay, TE Jackson Ford, S Jelani McLaughlin portal (coach: portal announcers won't play); LG Kalan Ellis left team; S Josh Hunter and WR Bert Emanuel Jr. season-ending injuries. UNLV portal: Togafau, Conti, Rudolph. QB Jackson Arnold and RB Jai'Den Thomas only potential portal - both expected to play (both in pool). Bowl bet/money splits were not published in sources checked Dec 23 morning."
-  },
-  "nfl-hou-phi": {
-   "ls": 7,
-   "lt": 36.5,
-   "sp": [
-    49,
-    51
-   ],
-   "tot": [
-    null,
-    null
-   ],
-   "ml": [
-    null,
-    null
-   ],
-   "circa": null,
-   "openSp": 6.5,
-   "openTot": 42.5,
-   "note": "DK splits (evening Dec 23): spread HOU -7, HOU 49% bets / 71% money, PHI 51% / 29%; total 35.5-36.5, Over 60% bets / 52% money; ML HOU 74% bets / 60% money. Circa: PHI 97% of spread money vs HOU 3% (HOU 28% of bets) - books need HOU to cover. Line: opened HOU -6.5 / total 42.5, spread peaked HOU -8.5 on the Milton injury news, back to -7; total collapsed 42.5 to 35.5-36.5 on the rain forecast."
+   "note": "Opened MINN -1.5 (FanDuel Dec 6); flipped - DK now UCF -3, total 41.5. MINN: QB Drake Lindsey OUT (transfer portal, announced Nov 30) - backup starts; OC Greg Harbaugh Jr. fired in Nov (Luke Schleusner hired Dec 14, bowl play-caller TBD); CB John Nestor and C/G Greg Johnson declared for NFL Draft (bowl status TBD/unlikely). UCF: CB Antione Jackson OUT (portal, first-team All-Big 12), EDGE Isaiah Nixon OUT, S Demari Henderson questionable. POOL NOT PUBLISHED: Pool gap: no published player prop lines or verified current-roster usage/target-share data for this bowl were available from sources checked Dec 24 morning (Covers/SBR opt-out trackers carry availability only). Game header and lines are carried per the full-slate rule; pool must be built from a verified roster/usage source before sims run - do NOT carry prior-season names. Bowl bet/money splits were not published in sources checked Dec 24 morning."
   }
  },
- "weatherSrc": "Kickoff forecasts pulled Wed Dec 23, 2026 morning CT from Weather.com (snapshot: Wed Dec 23, 2026, morning CT), football only (NFL + CFB), sorted worst-first on the board. HIGH impact: Texans-Eagles (97% rain, Flood Watch), Chargers-Dolphins (60% thunderstorms), Packers-Bears (30F, feels 17F, wind 20 mph), UTSA-Air Force Armed Forces Bowl (wind 19 gusting 32 at kickoff, hourly-verified). Moderate: Rams-Seahawks, Panthers-Steelers, Browns-Ravens. Frisco Bowl verified INDOOR (Ford Center at The Star). Exact-hour kickoff forecasts are not yet published for Dec 24-28 games \u2014 those entries use verified Day/Night segment values and gusts are marked not published (null) rather than estimated; Dec 23 bowls are hourly-verified. Re-check before betting the later games.",
+ "weatherSrc": "Kickoff forecasts pulled Thu Dec 24, 2026 morning CT (NWS-based kickoff forecasts via fantasytools.ai / FantasyDailies Open-Meteo kickoff hour; bowl listings via MET Norway), football only (NFL + CFB), sorted worst-first on the board. Published with same-segment temp+feelsLike pairs: Panthers-Steelers (37F/feels 32F, Low), Browns-Ravens (45F/feels 38F), Patriots-Jets (47F/feels 40F), 49ers-Chiefs (46F/feels 37F, gusts 22 - Moderate); six NFL games Indoor/roof-closed. NOT PUBLISHED this run (no same-segment feelsLike sourced Dec 24 morning, per the QA weather rule - values below are temp-only and carry NO sim trim): Texans-Eagles tonight (57F, NW 10 gusting 22, 99% rain, Flood Watch - would be High), Packers-Bears (30F, gusts 29 - would be High), Bills-Broncos (53F), Rams-Seahawks (44F), Chargers-Dolphins (78F, thunderstorms possible - would be Moderate), and all 7 bowls (Wyoming-Tulane 32F clear; SDSU-UNLV 76F showers; Dec 26 bowls 40-56F; Cactus Bowl Tempe segment not sourceable at all). Re-check before betting those games.",
  "weather": {
-  "nfl-hou-phi": {
-   "venue": "Lincoln Financial Field, Philadelphia",
-   "roof": "outdoor",
-   "temp": 59,
-   "feels": 59,
-   "wind": 10,
-   "gust": 18,
-   "precip": 97,
-   "cond": "Rain \u2014 Flood Watch in effect",
-   "detail": "Weather snapshot: Wed Dec 23, 2026, morning CT (Weather.com). HIGH impact. Thu Dec 24 night segment: low 35F (day high 66F), precip 100% (~0.57 in night, thunderstorms/day 0.55 in), wind WNW 13 mph night / S 19 mph day, gusts not published in daily segment. Flood Watch Wed night-Fri morning. Exact-hour kickoff forecast not yet published - Day/Night segment values. High passing trim applies; totals/QB passing/receiving legs weather-exposed. [Dec 23 night QA correction: temp/feels re-sourced as a same-segment game-time pair.]"
-  },
-  "nfl-gb-chi": {
-   "venue": "Soldier Field, Chicago",
-   "roof": "outdoor",
-   "temp": 30,
-   "feels": 17,
-   "wind": 20,
-   "gust": null,
-   "precip": 0,
-   "cond": "Mostly sunny, cold and windy",
-   "detail": "Weather snapshot: Wed Dec 23, 2026, morning CT (Weather.com). HIGH impact. Fri Dec 25 day segment: high 35F, feels-like 6F as published, wind WSW 19 mph, gusts not published, precip 0%. Extreme cold + near-20 mph wind trims passing/kicking. Segment-level only. [Dec 23 night QA correction: temp/feels re-sourced as a same-segment game-time pair.]"
-  },
-  "nfl-buf-den": {
-   "venue": "Empower Field at Mile High, Denver",
-   "roof": "outdoor",
-   "temp": 52,
-   "feels": 52,
-   "wind": 3,
-   "gust": 9,
-   "precip": 0,
-   "cond": "Partly cloudy",
-   "detail": "Weather snapshot: Wed Dec 23, 2026, morning CT (Weather.com). LOW impact. Fri Dec 25 day segment: high 52F, wind WSW 7 mph, gusts not published, precip 0%. NWS Denver corroborates low-50s, light winds, POP 0. Segment-level only. [Dec 23 night QA correction: temp/feels re-sourced as a same-segment game-time pair.]"
-  },
-  "nfl-lar-sea": {
-   "venue": "Lumen Field, Seattle",
-   "roof": "outdoor",
-   "temp": 44,
-   "feels": 37,
-   "wind": 11,
-   "gust": 23,
-   "precip": 7,
-   "cond": "Cloudy",
-   "detail": "Weather snapshot: Wed Dec 23, 2026, morning CT (Weather.com). MODERATE impact. Fri Dec 25 night segment: low 41F (day high 48F), wind ESE 9 mph (day S 11), gusts not published, precip 40% night / 50% PM showers day. NWS Seattle corroborates Fri afternoon ~45F, rain likely. Segment-level only. [Dec 23 night QA correction: temp/feels re-sourced as a same-segment game-time pair.]"
-  },
   "nfl-cin-ind": {
    "venue": "Lucas Oil Stadium, Indianapolis",
    "roof": "dome",
@@ -13320,7 +5074,7 @@
    "gust": 0,
    "precip": 0,
    "cond": "Indoor",
-   "detail": "Dome game - weather does not apply and no adjustment is made."
+   "detail": "Retractable roof, climate controlled per FlurrySports/CLEATZ Week 16 weather boards. Indoor - no weather impact."
   },
   "nfl-wsh-min": {
    "venue": "U.S. Bank Stadium, Minneapolis",
@@ -13331,7 +5085,7 @@
    "gust": 0,
    "precip": 0,
    "cond": "Indoor",
-   "detail": "Dome game - weather does not apply and no adjustment is made."
+   "detail": "Fixed dome. Indoor - no weather impact."
   },
   "nfl-tb-atl": {
    "venue": "Mercedes-Benz Stadium, Atlanta",
@@ -13342,51 +5096,40 @@
    "gust": 0,
    "precip": 0,
    "cond": "Indoor",
-   "detail": "Dome game - weather does not apply and no adjustment is made."
+   "detail": "FlurrySports/sportspredictapp list roof closed for this game. Indoor - no weather impact. (Outside forecast 44F/rain is irrelevant with roof closed.)"
   },
   "nfl-car-pit": {
    "venue": "Acrisure Stadium, Pittsburgh",
    "roof": "outdoor",
-   "temp": 44,
-   "feels": 38,
-   "wind": 8,
-   "gust": 13,
-   "precip": 14,
-   "cond": "Cloudy",
-   "detail": "Weather snapshot: Wed Dec 23, 2026, morning CT (Weather.com). MODERATE impact. Sun Dec 27 day segment: high 44F, feels 30F, wind ENE 5 mph, gusts not published, precip 40% PM showers. Segment-level only. [Dec 23 night QA correction: temp/feels re-sourced as a same-segment game-time pair.]"
+   "temp": 37,
+   "feels": 32,
+   "wind": 4,
+   "gust": 10,
+   "precip": 19,
+   "cond": "Light drizzle / overcast",
+   "detail": "Same-source kickoff pair (FantasyDailies, updated Dec 24, Open-Meteo kickoff hour): temp 37F, feelsLike 32F, wind 4 mph NNW gusts 10, precip 19% light drizzle. Cold but calm - no passing trim; note only."
   },
   "nfl-cle-bal": {
    "venue": "M&T Bank Stadium, Baltimore",
    "roof": "outdoor",
-   "temp": 49,
-   "feels": 49,
-   "wind": 5,
-   "gust": null,
-   "precip": 40,
-   "cond": "PM showers",
-   "detail": "Weather snapshot: Wed Dec 23, 2026, morning CT (Weather.com). MODERATE impact. Sun Dec 27 day segment: high 48F, feels 34F, wind E 5 mph, gusts not published, precip 40% PM showers. Segment-level only. [Dec 23 night QA correction: temp/feels re-sourced as a same-segment game-time pair.]"
-  },
-  "nfl-lac-mia": {
-   "venue": "Hard Rock Stadium, Miami Gardens",
-   "roof": "outdoor",
-   "temp": 77,
-   "feels": 81,
-   "wind": 7,
-   "gust": null,
-   "precip": 60,
-   "cond": "Thunderstorms",
-   "detail": "Weather snapshot: Wed Dec 23, 2026, morning CT (Weather.com). HIGH impact. Sun Dec 27 day segment: high 76F, feels 80F, wind S 7 mph, gusts not published, precip 80% (~0.23 in), thunderstorms. Segment-level only, exact-hour not yet published. [Dec 23 night QA correction: temp/feels re-sourced as a same-segment game-time pair.]"
+   "temp": 45,
+   "feels": 38,
+   "wind": 8,
+   "gust": 18,
+   "precip": 2,
+   "cond": "Overcast",
+   "detail": "Same-source kickoff pair (FantasyDailies Dec 24): temp 45F, feelsLike 38F, wind 8 mph SSW gusts 18, precip 2% overcast. No weather flag."
   },
   "nfl-ne-nyj": {
    "venue": "MetLife Stadium, East Rutherford",
    "roof": "outdoor",
-   "temp": 50,
-   "feels": 50,
-   "wind": 6,
-   "gust": null,
-   "precip": 20,
-   "cond": "Cloudy",
-   "detail": "Weather snapshot: Wed Dec 23, 2026, morning CT (Weather.com). LOW impact. Sun Dec 27 day segment: high 49F, wind ENE 5 mph, gusts not published, precip 20% (80% rain is the night segment, after the game). Segment-level only. [Dec 23 night QA correction: temp/feels re-sourced as a same-segment game-time pair.]"
+   "temp": 47,
+   "feels": 40,
+   "wind": 7,
+   "gust": 15,
+   "precip": 0,
+   "cond": "Overcast",
+   "detail": "Same-source kickoff pair (FantasyDailies Dec 24): temp 47F, feelsLike 40F, wind 7 mph SW gusts 15, precip 0%. No factor."
   },
   "nfl-ari-no": {
    "venue": "Caesars Superdome, New Orleans",
@@ -13397,7 +5140,7 @@
    "gust": 0,
    "precip": 0,
    "cond": "Indoor",
-   "detail": "Dome game - weather does not apply and no adjustment is made."
+   "detail": "Dome. Indoor - no weather impact."
   },
   "nfl-ten-lv": {
    "venue": "Allegiant Stadium, Las Vegas",
@@ -13408,29 +5151,29 @@
    "gust": 0,
    "precip": 0,
    "cond": "Indoor",
-   "detail": "Dome game - weather does not apply and no adjustment is made."
+   "detail": "Fixed-roof stadium. Indoor - no weather impact."
   },
   "nfl-sf-kc": {
-   "venue": "Arrowhead Stadium, Kansas City",
+   "venue": "GEHA Field at Arrowhead Stadium, Kansas City",
    "roof": "outdoor",
-   "temp": 44,
-   "feels": 34,
+   "temp": 46,
+   "feels": 37,
    "wind": 11,
-   "gust": 23,
+   "gust": 22,
    "precip": 0,
-   "cond": "Sunny",
-   "detail": "Weather snapshot: Wed Dec 23, 2026, morning CT (Weather.com). LOW impact. Sun Dec 27 day segment: high 47F, wind SW 7 mph, gusts not published, precip 10%. Segment-level only. [Dec 23 night QA correction: temp/feels re-sourced as a same-segment game-time pair.]"
+   "cond": "Overcast",
+   "detail": "Same-source kickoff pair (FantasyDailies Dec 24): temp 46F, feelsLike 37F, wind 11 mph SSE gusts 22, precip 0%. Gusts to 22 can nudge deep throws and long field goals - Moderate watch, no full passing trim. CLEATZ lists a wind watch (gusts 29 in their read)."
   },
   "nfl-jax-dal": {
    "venue": "AT&T Stadium, Arlington",
-   "roof": "retractable",
+   "roof": "dome",
    "temp": 70,
    "feels": 70,
    "wind": 0,
    "gust": 0,
    "precip": 0,
    "cond": "Indoor",
-   "detail": "Weather snapshot: Wed Dec 23, 2026, morning CT (Weather.com). Indoor / retractable - no roof status reported in sources checked; treated Indoor. If roof open, Arlington Dec 27 night segment: low 36F, clear, wind SSE 6 mph - Low."
+   "detail": "sportspredictapp lists roof closed. Indoor - no weather impact."
   },
   "nfl-nyg-det": {
    "venue": "Ford Field, Detroit",
@@ -13441,73 +5184,7 @@
    "gust": 0,
    "precip": 0,
    "cond": "Indoor",
-   "detail": "Dome game - weather does not apply and no adjustment is made."
-  },
-  "cfb-ula-jvst": {
-   "venue": "Caesars Superdome, New Orleans (New Orleans Bowl)",
-   "roof": "dome",
-   "temp": 70,
-   "feels": 70,
-   "wind": 0,
-   "gust": 0,
-   "precip": 0,
-   "cond": "Indoor",
-   "detail": "Dome game - weather does not apply and no adjustment is made."
-  },
-  "cfb-utsa-af": {
-   "venue": "Amon G. Carter Stadium, Fort Worth (Armed Forces Bowl)",
-   "roof": "outdoor",
-   "temp": 46,
-   "feels": 39,
-   "wind": 19,
-   "gust": 32,
-   "precip": 0,
-   "cond": "Mostly sunny, windy",
-   "detail": "Weather snapshot: Wed Dec 23, 2026, morning CT (Weather.com). HIGH impact (wind). Wed Dec 23 4:00 PM CT HOURLY VERIFIED: 46F, feels 39F, wind NNW 19 mph gusting 32 mph, precip 0%; 3 PM was NNW 20 / gusts 33, Wind Advisory until 3 PM CT. Passing/kicking legs exposed."
-  },
-  "cfb-stan-orsu": {
-   "venue": "Snapdragon Stadium, San Diego (Poinsettia Bowl)",
-   "roof": "outdoor",
-   "temp": 61,
-   "feels": 54,
-   "wind": 6,
-   "gust": null,
-   "precip": 0,
-   "cond": "Sunny",
-   "detail": "Weather snapshot: Wed Dec 23, 2026, morning CT (Weather.com). LOW impact. Wed Dec 23 4:00 PM PT HOURLY VERIFIED: 62F, wind NW 6 mph, precip 0%, sunny; 5 PM PT 59F clear. Feels-like and gusts not published in hourly snippet. [Dec 23 night QA correction: temp/feels re-sourced as a same-segment game-time pair.]"
-  },
-  "cfb-lib-nm": {
-   "venue": "Ford Center at The Star, Frisco",
-   "roof": "dome",
-   "temp": 70,
-   "feels": 70,
-   "wind": 0,
-   "gust": 0,
-   "precip": 0,
-   "cond": "Indoor",
-   "detail": "Venue verified Wed Dec 23, 2026: the 2026 Frisco Bowl is at Ford Center at The Star (indoor) while Toyota Stadium is under renovation \u2014 second straight year indoors. Dome game \u2014 weather does not apply and no adjustment is made."
-  },
-  "cfb-wyo-tul": {
-   "venue": "University Stadium, Albuquerque (New Mexico Bowl)",
-   "roof": "outdoor",
-   "temp": 32,
-   "feels": 25,
-   "wind": 8,
-   "gust": null,
-   "precip": 0,
-   "cond": "Sunny, cold",
-   "detail": "Weather snapshot: Wed Dec 23, 2026, morning CT (Weather.com). LOW impact. Thu Dec 24 day segment: high 40F, wind NW 8 mph, gusts not published, precip 0%, sunny. Cold Weather Advisory Wed night-Thu 8 AM MT precedes kickoff. Segment-level only. [Dec 23 night QA correction: temp/feels re-sourced as a same-segment game-time pair.]"
-  },
-  "cfb-sdsu-unlv": {
-   "venue": "Clarence T.C. Ching Athletics Complex, Honolulu (Hawaii Bowl)",
-   "roof": "outdoor",
-   "temp": 80,
-   "feels": 72,
-   "wind": 13,
-   "gust": null,
-   "precip": 10,
-   "cond": "Partly cloudy",
-   "detail": "Weather snapshot: Wed Dec 23, 2026, morning CT (Weather.com). LOW impact. Thu Dec 24 day segment (2 PM HST kickoff): high 80F, wind NE 13 mph, gusts not published, precip 10% (40% showers-early is night segment, after kickoff). Segment-level only."
+   "detail": "Dome. Indoor - no weather impact."
   }
  },
  "results": [
@@ -14566,6 +6243,289 @@
    "finalH": 82,
    "pick": "USC",
    "pickProb": 0.928
+  },
+  {
+   "date": "Wed Dec 23, 2026",
+   "sport": "nba",
+   "away": "DET",
+   "home": "ATL",
+   "spread": -1.5,
+   "total": 219.5,
+   "finalA": 102,
+   "finalH": 129,
+   "pick": "ATL",
+   "pickProb": 0.537,
+   "pickMl": -130
+  },
+  {
+   "date": "Wed Dec 23, 2026",
+   "sport": "nba",
+   "away": "CHA",
+   "home": "ORL",
+   "spread": -3.5,
+   "total": 208.5,
+   "finalA": 129,
+   "finalH": 114,
+   "pick": "ORL",
+   "pickProb": 0.583,
+   "pickMl": -155,
+   "closeMl": -164
+  },
+  {
+   "date": "Wed Dec 23, 2026",
+   "sport": "nba",
+   "away": "CLE",
+   "home": "WAS",
+   "spread": 7.5,
+   "total": 227.5,
+   "finalA": 125,
+   "finalH": 112,
+   "pick": "CLE",
+   "pickProb": 0.724,
+   "pickMl": -300,
+   "closeMl": -420
+  },
+  {
+   "date": "Wed Dec 23, 2026",
+   "sport": "nba",
+   "away": "POR",
+   "home": "BOS",
+   "spread": -9.5,
+   "total": 216.5,
+   "finalA": 104,
+   "finalH": 107,
+   "pick": "BOS",
+   "pickProb": 0.771,
+   "pickMl": -400,
+   "closeMl": -463
+  },
+  {
+   "date": "Wed Dec 23, 2026",
+   "sport": "nba",
+   "away": "SAS",
+   "home": "BKN",
+   "spread": 11.5,
+   "total": 216.5,
+   "finalA": 94,
+   "finalH": 90,
+   "pick": "SAS",
+   "pickProb": 0.806,
+   "pickMl": -500,
+   "closeMl": -510
+  },
+  {
+   "date": "Wed Dec 23, 2026",
+   "sport": "nba",
+   "away": "CHI",
+   "home": "MIA",
+   "spread": -8.5,
+   "total": 237.5,
+   "finalA": 143,
+   "finalH": 110,
+   "pick": "MIA",
+   "pickProb": 0.745,
+   "pickMl": -350,
+   "closeMl": -340
+  },
+  {
+   "date": "Wed Dec 23, 2026",
+   "sport": "nba",
+   "away": "UTA",
+   "home": "NYK",
+   "spread": -8.5,
+   "total": 223.5,
+   "finalA": 127,
+   "finalH": 114,
+   "pick": "NYK",
+   "pickProb": 0.718,
+   "pickMl": -300,
+   "closeMl": -308
+  },
+  {
+   "date": "Wed Dec 23, 2026",
+   "sport": "nba",
+   "away": "HOU",
+   "home": "PHI",
+   "spread": 6.5,
+   "total": 224.5,
+   "finalA": 124,
+   "finalH": 97,
+   "pick": "HOU",
+   "pickProb": 0.674,
+   "pickMl": -235
+  },
+  {
+   "date": "Wed Dec 23, 2026",
+   "sport": "nba",
+   "away": "TOR",
+   "home": "MEM",
+   "spread": -6.5,
+   "total": 217.5,
+   "finalA": 104,
+   "finalH": 141,
+   "pick": "MEM",
+   "pickProb": 0.704,
+   "pickMl": -275,
+   "closeMl": -235
+  },
+  {
+   "date": "Wed Dec 23, 2026",
+   "sport": "nba",
+   "away": "MIN",
+   "home": "MIL",
+   "spread": 10.5,
+   "total": 228.5,
+   "finalA": 104,
+   "finalH": 96,
+   "pick": "MIN",
+   "pickProb": 0.786,
+   "pickMl": -450
+  },
+  {
+   "date": "Wed Dec 23, 2026",
+   "sport": "nba",
+   "away": "OKC",
+   "home": "NOP",
+   "spread": -1.5,
+   "total": 226.5,
+   "finalA": 108,
+   "finalH": 98,
+   "pick": "NOP",
+   "pickProb": 0.511,
+   "pickMl": -115
+  },
+  {
+   "date": "Wed Dec 23, 2026",
+   "sport": "nba",
+   "away": "IND",
+   "home": "PHX",
+   "spread": -3.5,
+   "total": 224.5,
+   "finalA": 111,
+   "finalH": 82,
+   "pick": "PHX",
+   "pickProb": 0.574,
+   "pickMl": -150
+  },
+  {
+   "date": "Wed Dec 23, 2026",
+   "sport": "nba",
+   "away": "DEN",
+   "home": "LAL",
+   "spread": -4.5,
+   "total": 233.5,
+   "finalA": 132,
+   "finalH": 110,
+   "pick": "LAL",
+   "pickProb": 0.634,
+   "pickMl": -200
+  },
+  {
+   "date": "Wed Dec 23, 2026",
+   "sport": "nba",
+   "away": "DAL",
+   "home": "SAC",
+   "spread": 5.5,
+   "total": 226.5,
+   "finalA": 117,
+   "finalH": 111,
+   "pick": "DAL",
+   "pickProb": 0.67,
+   "pickMl": -235,
+   "closeMl": -274
+  },
+  {
+   "date": "Wed Dec 23, 2026",
+   "sport": "nba",
+   "away": "GSW",
+   "home": "LAC",
+   "spread": 4.5,
+   "total": 226.5,
+   "finalA": 109,
+   "finalH": 114,
+   "pick": "GSW",
+   "pickProb": 0.623,
+   "pickMl": -185
+  },
+  {
+   "date": "Wed Dec 23, 2026",
+   "sport": "cfb",
+   "away": "LA",
+   "home": "JVST",
+   "spread": 2.5,
+   "total": 48.5,
+   "finalA": 31,
+   "finalH": 25,
+   "pick": "LA",
+   "pickProb": 0.574,
+   "pickMl": -150
+  },
+  {
+   "date": "Wed Dec 23, 2026",
+   "sport": "cfb",
+   "away": "UTSA",
+   "home": "AF",
+   "spread": -9.5,
+   "total": 54.5,
+   "finalA": 7,
+   "finalH": 31,
+   "pick": "AF",
+   "pickProb": 0.751,
+   "pickMl": -365
+  },
+  {
+   "date": "Wed Dec 23, 2026",
+   "sport": "cfb",
+   "away": "STAN",
+   "home": "ORSU",
+   "spread": -1.5,
+   "total": 64.5,
+   "finalA": 50,
+   "finalH": 35,
+   "pick": "ORSU",
+   "pickProb": 0.522,
+   "pickMl": -120
+  },
+  {
+   "date": "Wed Dec 23, 2026",
+   "sport": "cfb",
+   "away": "LIB",
+   "home": "NM",
+   "spread": 3.5,
+   "total": 44.5,
+   "finalA": 20,
+   "finalH": 34,
+   "pick": "LIB",
+   "pickProb": 0.602,
+   "pickMl": -170
+  },
+  {
+   "date": "Wed Dec 23, 2026",
+   "sport": "cbb",
+   "away": "GTWN",
+   "home": "UCONN",
+   "spread": -15.5,
+   "total": 148.5,
+   "finalA": 63,
+   "finalH": 87,
+   "pick": "UCONN",
+   "pickProb": 0.879,
+   "pickMl": -1420,
+   "simTotal": 146.4
+  },
+  {
+   "date": "Wed Dec 23, 2026",
+   "sport": "cbb",
+   "away": "SJU",
+   "home": "HALL",
+   "spread": 8.5,
+   "total": 142.5,
+   "finalA": 75,
+   "finalH": 68,
+   "pick": "SJU",
+   "pickProb": 0.722,
+   "pickMl": -339,
+   "simTotal": 149.3
   }
  ],
  "q1Slips": [
@@ -14591,6 +6551,32 @@
      "19-yd catch in Q1"
     ]
    ]
+  }
+ ],
+ "edges": [
+  {
+   "game": "nfl-tb-atl",
+   "matchup": "TB @ ATL",
+   "pick": "TB",
+   "simProb": 0.616,
+   "mktProb": 0.582,
+   "gap": 3.4
+  },
+  {
+   "game": "nfl-cle-bal",
+   "matchup": "CLE @ BAL",
+   "pick": "BAL",
+   "simProb": 0.616,
+   "mktProb": 0.584,
+   "gap": 3.2
+  },
+  {
+   "game": "nfl-ari-no",
+   "matchup": "ARI @ NO",
+   "pick": "NO",
+   "simProb": 0.738,
+   "mktProb": 0.706,
+   "gap": 3.2
   }
  ]
 }
