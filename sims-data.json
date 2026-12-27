@@ -1,5 +1,5 @@
 {
- "updatedAt": "Sun Dec 27, 2026, 7:00 AM CT",
+ "updatedAt": "Sun Dec 27, 2026, 3:50 PM CT",
  "games": [
   {
    "id": "nfl-tb-atl",
@@ -129,11 +129,11 @@
    "home": "DAL",
    "hn": "Cowboys",
    "when": "Sun Dec 27 \u00b7 7:20 PM CT \u00b7 Week 16",
-   "spread": 3.5,
-   "total": 54.5,
+   "spread": 3,
+   "total": 56.5,
    "ml": [
-    -182,
-    153
+    -174,
+    146
    ]
   },
   {
@@ -147,8 +147,8 @@
    "spread": -6,
    "total": 50.5,
    "ml": [
-    234,
-    -286
+    236,
+    -289
    ]
   },
   {
@@ -159,11 +159,11 @@
    "home": "VT",
    "hn": "Hokies",
    "when": "Mon Dec 28 \u00b7 1:00 PM CT \u00b7 Military Bowl",
-   "spread": -1.5,
-   "total": 45.5,
+   "spread": 2.5,
+   "total": 44.5,
    "ml": [
-    100,
-    -120
+    -140,
+    120
    ]
   },
   {
@@ -177,8 +177,8 @@
    "spread": -7,
    "total": 51.5,
    "ml": [
-    205,
-    -250
+    215,
+    -260
    ]
   },
   {
@@ -189,7 +189,7 @@
    "home": "SC",
    "hn": "Gamecocks",
    "when": "Tue Dec 29 \u00b7 1:00 PM CT \u00b7 Birmingham Bowl",
-   "spread": -15.5,
+   "spread": -14.5,
    "total": 46.5,
    "ml": [
     470,
@@ -220,10 +220,10 @@
    "hn": "Ducks",
    "when": "Tue Dec 29 \u00b7 8:00 PM CT \u00b7 Alamo Bowl",
    "spread": -3,
-   "total": 57.5,
+   "total": 60.5,
    "ml": [
-    140,
-    -166
+    143,
+    -165
    ]
   },
   {
@@ -428,11 +428,11 @@
    "goalies": {
     "away": {
      "name": "Joseph Woll",
-     "status": "projected"
+     "status": "confirmed"
     },
     "home": {
-     "name": "Drew Commesso",
-     "status": "projected"
+     "name": "Spencer Knight",
+     "status": "confirmed"
     }
    }
   },
@@ -462,7 +462,7 @@
     },
     "home": {
      "name": "Joel Hofer",
-     "status": "projected"
+     "status": "confirmed"
     }
    }
   },
@@ -477,8 +477,8 @@
    "spread": 1.5,
    "total": 6.0,
    "ml": [
-    -172,
-    155
+    -177,
+    150
    ],
    "xg": [
     3.42,
@@ -488,7 +488,7 @@
    "goalies": {
     "away": {
      "name": "Devon Levi",
-     "status": "projected"
+     "status": "confirmed"
     },
     "home": {
      "name": "Jet Greaves",
@@ -507,8 +507,8 @@
    "spread": 1.5,
    "total": 5.5,
    "ml": [
-    -185,
-    165
+    -189,
+    162
    ],
    "xg": [
     3.29,
@@ -518,7 +518,7 @@
    "goalies": {
     "away": {
      "name": "Linus Ullmark",
-     "status": "projected"
+     "status": "confirmed"
     },
     "home": {
      "name": "Semyon Varlamov",
@@ -548,10 +548,10 @@
    "goalies": {
     "away": {
      "name": "Jake Oettinger",
-     "status": "projected"
+     "status": "confirmed"
     },
     "home": {
-     "name": "Jakub Dobes",
+     "name": "Jacob Fowler",
      "status": "projected"
     }
    }
@@ -567,8 +567,8 @@
    "spread": -1.5,
    "total": 6.5,
    "ml": [
-    173,
-    -195
+    165,
+    -197
    ],
    "xg": [
     2.48,
@@ -581,7 +581,7 @@
      "status": "projected"
     },
     "home": {
-     "name": "Connor Hellebuyck",
+     "name": "Jake Allen",
      "status": "projected"
     }
    }
@@ -597,8 +597,8 @@
    "spread": 1.5,
    "total": 6.5,
    "ml": [
-    -170,
-    155
+    -176,
+    146
    ],
    "xg": [
     3.89,
@@ -3434,10 +3434,7 @@
       38.5
      ]
     },
-    {
-     "inj": "Q",
-     "injNote": "Questionable - mid back soreness (official report via SportsChatPlace/ND Horizon, Dec 27); Reuters Dec 27 says expected to miss a third straight game - reports lean out, code held at Q per conflict rule."
-    }
+    null
    ],
    [
     "Trae Young",
@@ -3494,8 +3491,8 @@
      ]
     },
     {
-     "inj": "Q",
-     "injNote": "Questionable - right groin soreness (official report via SportsChatPlace, Dec 27); missed Dec 26 vs Portland."
+     "inj": "OUT",
+     "injNote": "Out - right groin soreness, 2nd straight game out (TalkBasket official report + Wizards via RotoBaller, Dec 27 afternoon)."
     }
    ],
    [
@@ -3893,7 +3890,10 @@
       28.0
      ]
     },
-    null
+    {
+     "inj": "OUT",
+     "injNote": "Out - patellar tendinopathy (RotoBaller, Dec 27 afternoon)."
+    }
    ],
    [
     "Brandon Miller",
@@ -3950,8 +3950,8 @@
      ]
     },
     {
-     "inj": "Q",
-     "injNote": "Questionable/day-to-day - upgraded Out to Day-To-Day (CornerWire Dec 27 edition, data through Dec 26)."
+     "inj": "OUT",
+     "injNote": "Out - left groin strain (TalkBasket/RotoBaller, Dec 27 afternoon); was Questionable this morning."
     }
    ],
    [
@@ -4827,10 +4827,7 @@
       21.0
      ]
     },
-    {
-     "inj": "Q",
-     "injNote": "Questionable - left hamstring soreness (FantasyEdge / league 12:00 AM ET report via Tome Collective, Dec 27)."
-    }
+    null
    ],
    [
     "Ryan Rollins",
@@ -5876,7 +5873,10 @@
       13.0
      ]
     },
-    null
+    {
+     "inj": "OUT",
+     "injNote": "Out - rest (Trail Blazers PR via RotoBaller, Dec 27)."
+    }
    ],
    [
     "Jayson Kent",
@@ -6045,8 +6045,8 @@
      ]
     },
     {
-     "inj": "Q",
-     "injNote": "Questionable/day-to-day - left ankle, Out to Day-To-Day move for Detroit (CypherOdds, Dec 27)."
+     "inj": "OUT",
+     "injNote": "Out - ankle (TalkBasket, Dec 27 afternoon); was Questionable this morning."
     }
    ],
    [
@@ -6386,8 +6386,8 @@
      ]
     },
     {
-     "inj": "Q",
-     "injNote": "Doubtful - left ankle sprain (Reuters, Dec 27: Spurs listed him Doubtful vs Hawks). Doubtful carried in note per Dec 24 contract; code is Q."
+     "inj": "OUT",
+     "injNote": "Out - left ankle sprain (FantasyEdge/TalkBasket, Dec 27 afternoon); was Doubtful this morning."
     }
    ],
    [
@@ -6614,7 +6614,10 @@
       30.5
      ]
     },
-    null
+    {
+     "inj": "OUT",
+     "injNote": "Out - personal reasons (TalkBasket, Dec 27 afternoon, latest change on Pacers report)."
+    }
    ],
    [
     "Andrew Nembhard",
@@ -8521,7 +8524,7 @@
    ]
   ]
  },
- "sharpSrc": "DraftKings splits via EducatedBets, Dec 27, 2026 7:46 AM ET (NFL) / 5:17 AM ET (Army-VT); lines DraftKings via SportsFBI updated Dec 27 7:56 AM ET (NFL), DraftKings via AgentBets/ESPN Dec 26-27 (CFB); Circa note via VSiN late Sat Dec 26 (SF-KC only) | NBA: Lines: FanDuel via GetOdds stored feed, snapshot read 2026-12-27 12:50 UTC (median capture age 6 min), cross-checked vs Betwatch consensus Dec 27 7:55 AM ET (all 12 match on spread/total within 0.5; MLs within normal book variance - FanDuel values used). Openers: FantasyAlarm Dec 27 5:43 AM ET + EducatedBets open notes. Splits: DraftKings spread via EducatedBets updated Dec 27 7:46 AM ET; ML/total money via WiseGuyTeam DK board retrieved Dec 27 7:48 AM ET (updated 7:43 AM ET). Circa splits published only for OKC-HOU (spread money), BKN-NYK (ML money) and MIN-GSW (ML money) in that board - noted per game, otherwise not published. 80%+ BETS FLAGS (spread): SAC 83% (vs UTA) and OKC 81% (at HOU, money the other way - 91% on HOU). No other spread side reaches 80% of bets; several money-only extremes (MIL spread money 95%, PHI ML money 99%, SAS ML ~99% tickets/money in WiseGuyTeam read) are noted per game and are NOT bets flags.",
+ "sharpSrc": "Afternoon Dec 27, 2026 ~3:50 PM CT: DraftKings splits via EducatedBets 4:32 PM ET (JAX-DAL, NYG-DET); lines DK via Statsniper/Action Network (JAX-DAL), FreddyWills DK (NYG-DET), OneTab/GetOddy/Godds consensus (CFB bowls); NBA injuries TalkBasket official report 3:00 PM ET + FantasyEdge 3:23 PM ET + RotoBaller; NHL goalies Propaholics 4:46 PM ET check + NHL.com lineups + 5v5/DailyFaceoff feed. Goalie changes: CHI Knight confirmed (not Commesso), MTL Fowler expected over Dobes, NJ Allen expected over Hellebuyck (backup, B2B) - Fowler/Allen NOT confirmed. CBJ Greaves vs Talbot conflicted - left projected. NBA lines not re-verified with a splits source this run - morning NBA lines carried; injuries updated. BETTR/@gckmarket liability not returned this run.",
  "sharp": {
   "nfl-tb-atl": {
    "ls": 3.5,
@@ -8684,11 +8687,11 @@
    "note": "FLAG 80%+ BETS: SF 81% bets/77% money (EducatedBets DK Dec 27 7:46 AM ET; game page 4:26 AM ET had 81/79). CIRCA DIVERGENCE: at Circa, KC drew 89% of money on 42% of bets (VSiN, late Sat) - books disagree sharply, treat DK flag with that caveat. DK spread SF -3 (BetMGM unmoved at -3; some books -2.5), total 48.5 -> 46.5. KICKOFF TIME CORRECTION: 3:25 PM CT (4:25 PM ET), prior board wrongly listed 12:00 PM CT. Mike Evans OUT, Deebo Samuel OUT (SF, removed Dec 26)."
   },
   "nfl-jax-dal": {
-   "ls": 3.5,
-   "lt": 54.5,
+   "ls": 3,
+   "lt": 56.5,
    "sp": [
-    76,
-    76
+    79,
+    86
    ],
    "tot": [
     null,
@@ -8701,7 +8704,7 @@
    "circa": null,
    "openSp": 3.5,
    "openTot": 54.5,
-   "note": "Dec 27 AM (EducatedBets DK): JAX 76% bets/76% money (game page 4:51 AM ET had money 84 - eased to 76 by 7:46 AM). No 80%+ bets flag. BetMGM JAX -4 -> -3.5. Travis Hunter Q (thumb); Lawrence cleared, no designation."
+   "note": "Dec 27 PM (EducatedBets DK, 4:32 PM ET): JAX 79% bets/86% money at JAX -3; ML JAX 81%/84%; Over 56.5 72%/79%. DK JAX -3 (-118), total 56.5 (up from 54.5 AM), ML -174/+146; other books -3.5. No 80%+ bets flag on spread (79%). Inactives due ~5:50 PM CT; Hunter Q (thumb), Lawrence cleared."
   },
   "nfl-nyg-det": {
    "ls": -6,
@@ -8721,11 +8724,11 @@
    "circa": null,
    "openSp": -6.5,
    "openTot": 49.5,
-   "note": "FLAG 80%+ BETS: DET 85% bets/90% money (EducatedBets DK Dec 27 7:46 AM ET; NYG 15%/10%) - flag persists. Amon-Ra St. Brown Q (ribs, GTD Mon, optimistic). DK total 49.5 -> 50.5."
+   "note": "FLAG 80%+ MONEY: DET 80-81% money, 79% bets (EducatedBets DK Dec 27 PM; AM read was 85%/90% on NYG-side complement). DK DET -6, total 50.5, ML +236/-289 - no major move. Amon-Ra St. Brown Q (broken rib, GTD Mon). NYG top 3 CBs out (Adebo, Banks, Newsome IR), confirmed Sat."
   },
   "cfb-army-vt": {
-   "ls": -1.5,
-   "lt": 45.5,
+   "ls": 2.5,
+   "lt": 44.5,
    "sp": [
     61,
     82
@@ -8741,7 +8744,7 @@
    "circa": null,
    "openSp": -3.5,
    "openTot": 50.5,
-   "note": "Dec 27 AM (EducatedBets, DraftKings, 5:17 AM ET): Army 61% bets/82% money - money-heavy, no 80%+ bets flag. DK line VT -1.5, total 45.5 (DK/BetMGM Dec 27; some books 46.5 - variance noted), ML +100/-120 (DK). Opened VT -3.5/50.5 (ESPN/DK). POOL GAP: no CFB pools built - game-level only."
+   "note": "Dec 27 PM: line FLIPPED - Army now -1.5 (DK, OneTab) to -2.5 (GetOddy 3:32 PM ET), total 44-44.5, ML ~-140/+120. Exact spread varies by book (-1.5 vs -2.5 unverified to one book). Driver: Annapolis storm Mon (see weather). AM splits were Army 61% bets/82% money."
   },
   "cfb-duke-ariz": {
    "ls": -7,
@@ -8761,10 +8764,10 @@
    "circa": null,
    "openSp": -6.5,
    "openTot": 50.5,
-   "note": "STALE-CARRY LABEL: fresh Dec 27 DK splits for this game not published in sources checked; last verified splits CLEATZ Dec 26 4:55 AM ET (multi-book): Duke +5.5 60% bets/96% money - money-heavy, no 80%+ bets flag. Line moved since: DK now ARIZ -7, total 51.5, ML +205/-250 (DraftKings via AgentBets Dec 27 9:00 AM UTC); books range -6.5 to -7. POOL GAP: game-level only."
+   "note": "Dec 27 PM: ARIZ -7 (DK) / -7.5 (FD), total 50.5-51.5, ML +215/-260 - no major move. A -9.5 print from one source conflicts and was NOT used. No major opt-outs; Arizona QB Noah Fifita plans to play."
   },
   "cfb-ecu-sc": {
-   "ls": -15.5,
+   "ls": -14.5,
    "lt": 46.5,
    "sp": [
     null,
@@ -8781,7 +8784,7 @@
    "circa": null,
    "openSp": -11.5,
    "openTot": 45.5,
-   "note": "Dec 27: DK splits not published in sources checked - sp marked not published. Line: SC -15.5, total 46.5, ML +470/-650 (ESPN/DraftKings Dec 26 9:33 AM ET); opened SC -11.5/45.5 - 4-point move to SC. POOL GAP: game-level only."
+   "note": "Dec 27 PM: SC -15.5 -> -14.5, total 46.5-47.5, ML +470/-650 unchanged. NEW Sat: SC leading WR Mazeo Bennett and EDGE Anthony Addison opted out (Beamer, Dec 26); ECU QB Emory Williams opted out Dec 23, Mitch Griffis starts."
   },
   "cfb-okst-clem": {
    "ls": -2.5,
@@ -8805,7 +8808,7 @@
   },
   "cfb-hou-ore": {
    "ls": -3,
-   "lt": 57.5,
+   "lt": 60.5,
    "sp": [
     null,
     null
@@ -8821,7 +8824,7 @@
    "circa": null,
    "openSp": -4,
    "openTot": 55.5,
-   "note": "Dec 27: DK splits not published in sources checked - sp marked not published. Line: ORE -3, total 57.5, ML +140/-166 (ESPN/DraftKings Dec 26; SharpFootball consensus Dec 25 8:25 PM ET ML +140/-164); opened ORE -4/55.5. OneTab showed total 60.5 outlier Dec 26 - variance noted, DK 57.5 kept. No. 18 Houston at No. 17 Oregon. POOL GAP: game-level only."
+   "note": "Dec 27 PM: total 57.5 -> 60.5 (OneTab/GetOddy/Godds agree), ORE -3 to -3.5, ML +143/-165. Houston QB Conner Weigman OUT (OC Shawn Bell, Sun Dec 27 via DucksWire) - freshman Keisean Henderson starts. Oregon QB Dante Moore out (known), Dylan Raiola starts."
   },
   "nba-okc-hou": {
    "ls": -16.5,
@@ -9064,7 +9067,7 @@
    "note": "Grizzlies (MEM) at Lakers (LAL). CURRENT (FanDuel via GetOdds, snapshot Dec 27 12:50 UTC): home spread -2.5, total 220.5, ML 116/-136. Open (FantasyAlarm/EducatedBets openers): home -2.5, total 220.5. SPLITS: spread = DraftKings via EducatedBets Dec 27 7:46 AM ET (away [bets,money] in sp); ML/total money = DraftKings via WiseGuyTeam Dec 27 7:43 AM ET (bets % not cleanly published in that table for ML/total - left null, not invented). No 80%+ bets flag (MEM spread 64/51). Total money Over 93% (WiseGuyTeam, at 221.5 there; board total 220.5 FanDuel). ML money LAL 69%. Doncic Doubtful (quad) for LAL. MEM on second night of a back-to-back (won at LAC Dec 26); Memphis had not submitted its Dec 27 report at the 7 AM ET league-report check (SaintPicks) - MEM pool flags are therefore unverified for today beyond the carried (clean) Dec 26 status."
   }
  },
- "weatherSrc": "Fresh Sun Dec 27, 2026 ~7:00 AM CT: Open-Meteo hourly (temp + feelsLike same segment) cross-checked vs NWS-based game-weather boards; domes Indoor. Football only.",
+ "weatherSrc": "Fresh Sun Dec 27, 2026 ~3:50 PM CT: Open-Meteo hourly (temp + feelsLike same segment) for all remaining outdoor NFL/CFB games; domes Indoor. Military Bowl (Annapolis Mon) is a HIGH-impact storm game. Football only.",
  "weather": {
   "nfl-tb-atl": {
    "cond": "Indoor",
@@ -9163,7 +9166,7 @@
    "precip": 0,
    "roof": "dome",
    "venue": "AT&T Stadium, Arlington",
-   "detail": "Indoor - no weather impact. Retractable roof; boards list it climate-controlled for this game. Snapshot Sun Dec 27, 2026 ~7:00 AM CT."
+   "detail": "Indoor/roof - previews treat AT&T Stadium roof as closed for this game; outside Arlington at 7 PM CT Sun: clear, 49F/feels 43F (Open-Meteo same-segment, fresh Dec 27 PM pull), wind 4 mph, precip 0%. No weather impact."
   },
   "nfl-nyg-det": {
    "cond": "Indoor",
@@ -9177,26 +9180,26 @@
    "detail": "Indoor - no weather impact. Fixed dome. Mon Dec 28 night game. Snapshot Sun Dec 27, 2026 ~7:00 AM CT."
   },
   "cfb-army-vt": {
-   "cond": "Light rain, heavy wind",
-   "temp": 43,
-   "feels": 31,
-   "wind": 22,
+   "cond": "Rain, heavy wind",
+   "temp": 45,
+   "feels": 33,
+   "wind": 23,
    "gust": 52,
-   "precip": 100,
+   "precip": 92,
    "roof": "outdoor",
    "venue": "Navy-Marine Corps Memorial Stadium, Annapolis, MD (Military Bowl)",
-   "detail": "FRESH same-segment pair (Open-Meteo hourly, temperature_2m + apparent_temperature at the kickoff hour, pulled Sun Dec 27, 2026 ~7:00 AM CT), cross-checked vs NWS-based game-weather boards (fantasytools.ai / FlurrySports / cleatz, NWS NDFD issued Sun 5:00 AM ET). Temp 43F, feelsLike 31F at the 2:00 PM ET Mon Dec 28 kickoff, wind 22 mph gusting 52, precip 100% (light rain, code 61). Independently corroborated: cfbweather.com kickoff forecast 43F/feels 31F, 22 mph gusting 53, 87% rain; NWS via koogaprops/oddsbay: rain, high near 47F, north wind 21-25 mph gusting to 55, 2-3 in of rain possible, High Wind Watch + Flood Watch Monday. HIGH impact - major passing/kicking trim; the clear weather game of the board."
+   "detail": "FRESH Open-Meteo same-segment pair, Mon Dec 28 2:00 PM ET kickoff hour, pulled Dec 27 PM: temp 44.6F, feelsLike 32.6F, wind 23 mph gusting 52, precip prob 92% (rain in adjacent hours). Weather.com: Storm Warning + High Wind Warning Mon 6 AM-7 PM ET, Flood Watch, ~1.06in rain. HIGH impact - worst weather game on the board; total fell and line flipped to Army."
   },
   "cfb-duke-ariz": {
-   "cond": "Partly cloudy",
-   "temp": 65,
-   "feels": 61,
-   "wind": 12,
-   "gust": 17,
-   "precip": 1,
+   "cond": "Overcast",
+   "temp": 70,
+   "feels": 68,
+   "wind": 8,
+   "gust": 11,
+   "precip": 0,
    "roof": "outdoor",
    "venue": "Snapdragon Stadium, San Diego, CA (Holiday Bowl)",
-   "detail": "FRESH same-segment pair (Open-Meteo hourly, temperature_2m + apparent_temperature at the kickoff hour, pulled Sun Dec 27, 2026 ~7:00 AM CT), cross-checked vs NWS-based game-weather boards (fantasytools.ai / FlurrySports / cleatz, NWS NDFD issued Sun 5:00 AM ET). Temp 65F, feelsLike 61F at the 5:00 PM ET / 2:00 PM PT Mon Dec 28 kickoff, wind 12 mph gusting 17, precip 1%. odds.../Open-Meteo summary agrees (dry, ~65F, wind up to 12 mph). LOW impact - no weather factor."
+   "detail": "FRESH Open-Meteo same-segment pair, Mon Dec 28 2:00 PM PT kickoff hour, pulled Dec 27 PM: temp 69.6F, feelsLike 68F, wind 8 mph gusting 11, precip 0%. LOW impact."
   },
   "cfb-hou-ore": {
    "cond": "Indoor",
@@ -9210,26 +9213,26 @@
    "detail": "Indoor - no weather impact. Fixed dome. Tue Dec 29, 9:00 PM ET, No. 18 Houston vs No. 17 Oregon. PROVISIONAL game id: not on the Dec 26 board; board builder to confirm. Snapshot Sun Dec 27, 2026 ~7:00 AM CT."
   },
   "cfb-ecu-sc": {
-   "cond": "Clear",
-   "temp": 51,
+   "cond": "Overcast",
+   "temp": 49,
    "feels": 41,
-   "wind": 13,
-   "gust": 20,
+   "wind": 10,
+   "gust": 16,
    "precip": 0,
    "roof": "outdoor",
    "venue": "Protective Stadium, Birmingham, AL (Birmingham Bowl)",
-   "detail": "FRESH same-segment pair (Open-Meteo hourly, temperature_2m + apparent_temperature at the kickoff hour, pulled Sun Dec 27, 2026 ~7:00 AM CT), cross-checked vs NWS-based game-weather boards (fantasytools.ai / FlurrySports / cleatz, NWS NDFD issued Sun 5:00 AM ET). Temp 51F, feelsLike 41F at the 1:00 PM CT Tue Dec 29 kickoff, wind 13 mph gusting 20, precip 0%, clear. LOW impact - breeze is the only note. PROVISIONAL game id: this Dec 29 bowl was not on the Dec 26 board; board builder to confirm team order/abbreviations (NCAA.com: East Carolina vs South Carolina, 2:00 PM ET)."
+   "detail": "FRESH Open-Meteo same-segment pair, Tue Dec 29 1:00 PM CT kickoff hour, pulled Dec 27 PM: temp 48.9F, feelsLike 41.3F, wind 10 mph gusting 16, precip 0%. LOW impact."
   },
   "cfb-okst-clem": {
    "cond": "Clear",
    "temp": 61,
-   "feels": 54,
-   "wind": 10,
-   "gust": 13,
+   "feels": 52,
+   "wind": 12,
+   "gust": 17,
    "precip": 0,
    "roof": "outdoor",
    "venue": "Camping World Stadium, Orlando, FL (Pop-Tarts Bowl)",
-   "detail": "FRESH same-segment pair (Open-Meteo hourly, temperature_2m + apparent_temperature at the kickoff hour, pulled Sun Dec 27, 2026 ~7:00 AM CT), cross-checked vs NWS-based game-weather boards (fantasytools.ai / FlurrySports / cleatz, NWS NDFD issued Sun 5:00 AM ET). Temp 61F, feelsLike 54F at the 5:30 PM ET Tue Dec 29 kickoff, wind 10 mph gusting 13, precip 0%, clear. LOW impact - no weather factor. PROVISIONAL game id: not on the Dec 26 board; board builder to confirm team order/abbreviations (NCAA.com: Clemson vs Oklahoma State)."
+   "detail": "FRESH Open-Meteo same-segment pair, Tue Dec 29 5:00 PM ET kickoff hour, pulled Dec 27 PM: temp 60.5F, feelsLike 52.2F, wind 12 mph gusting 17, precip 0%. LOW impact."
   }
  },
  "results": [
@@ -11122,24 +11125,24 @@
    "matchup": "NYR @ STL",
    "pick": "STL",
    "simProb": 0.644,
-   "mktProb": 0.547,
-   "gap": 9.7
+   "mktProb": 0.561,
+   "gap": 8.3
   },
   {
    "game": "nhl-phi-chi",
    "matchup": "PHI @ CHI",
    "pick": "PHI",
    "simProb": 0.647,
-   "mktProb": 0.583,
-   "gap": 6.4
+   "mktProb": 0.6,
+   "gap": 4.7
   },
   {
    "game": "nhl-dal-mtl",
    "matchup": "DAL @ MTL",
    "pick": "DAL",
    "simProb": 0.591,
-   "mktProb": 0.529,
-   "gap": 6.2
+   "mktProb": 0.545,
+   "gap": 4.6
   }
  ]
 }
